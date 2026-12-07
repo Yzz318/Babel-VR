@@ -51,7 +51,7 @@ public static class SetupVillageControlsUI
         // A1 body-motion block sits in the free lower-left area, clear of the Grip leader line.
         VRControlsUIBuilder.Text(board, "A1 Label", new Rect(160f, 548f, 430f, 44f), "A1 lava trial only", 34f, true);
         VRControlsUIBuilder.Text(board, "Leap and Glide", new Rect(160f, 596f, 430f, 110f),
-            "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1", 28f);
+            "Hop in place to leap\nSwing both arms down to flap\nThumbstick move is off in A1", 28f);
         VRControlsUIBuilder.Line(board, new Vector2(85, 565), new Vector2(95, 570),
             new Vector2(100, 580), new Vector2(95, 590), new Vector2(85, 595),
             new Vector2(75, 590), new Vector2(70, 580), new Vector2(75, 570), new Vector2(85, 565));

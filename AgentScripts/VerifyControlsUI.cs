@@ -52,7 +52,10 @@ public static class VerifyControlsUI
             if(name.StartsWith("03")||name.StartsWith("04")){
                 string key=name.StartsWith("03")?"Instructions":"Bow controls";
                 string raw=original.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name==key).text;
-                Check(input.controlsBoard.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Scene instructions").text==raw,"Scene instructions copied verbatim: "+name);
+                var shown=input.controlsBoard.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Scene instructions").text;
+                // A1 switched from arm-spread glide to arm-flap (2026-12-08); its old board text is retired.
+                if(name.StartsWith("03"))Check(shown.Contains("flap")&&!shown.Contains("glide"),"A1 help describes arm flapping: "+name);
+                else Check(shown==raw,"Scene instructions copied verbatim: "+name);
             }
             reports.Add(new{scene=name,defaultHidden=true,originalContent=true});
         }}finally{EditorSceneManager.RestoreSceneManagerSetup(setup);}

@@ -165,7 +165,7 @@
         },
         {
           "name": "Scene instructions",
-          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+          "text": "Hop in place to leap\nSwing both arms down to flap\nThumbstick move is off in A1"
         }
       ],
       "images": [
@@ -188,7 +188,7 @@
       ]
     },
     "hidden": true,
-    "sceneHint": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1",
+    "sceneHint": "Hop in place to leap\nSwing both arms down to flap\nThumbstick move is off in A1",
     "originalsPreserved": 1
   },
   {
@@ -261,7 +261,7 @@
         },
         {
           "name": "Scene instructions",
-          "text": "Hop in place to leap\nSpread your arms to glide\nMake sure your play area is clear"
+          "text": "Hop in place to leap\nSwing both arms down together to flap, up to 3 times\nThe target shows how many flaps you need\nKeep your play area clear"
         }
       ],
       "images": [
@@ -284,7 +284,7 @@
       ]
     },
     "hidden": true,
-    "sceneHint": "Hop in place to leap\nSpread your arms to glide\nMake sure your play area is clear",
+    "sceneHint": "Hop in place to leap\nSwing both arms down together to flap, up to 3 times\nThe target shows how many flaps you need\nKeep your play area clear",
     "originalsPreserved": 1
   },
   {

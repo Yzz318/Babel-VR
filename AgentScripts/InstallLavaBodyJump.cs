@@ -79,7 +79,7 @@ public static class InstallLavaBodyJump
             new Vector2(1149,428),new Vector2(51,431),new Vector2(48,54));
         VRControlsUIBuilder.Text(plaque,"Heading",new Rect(90,82,1020,76),"LEAP WITH YOUR BODY",52,true);
         VRControlsUIBuilder.Text(plaque,"Instructions",new Rect(315,185,795,205),
-            "Hop in place to leap\nSpread your arms to glide\nMake sure your play area is clear",38);
+            "Hop in place to leap\nSwing both arms down to flap\nMake sure your play area is clear",38);
         VRControlsUIBuilder.Line(plaque,new Vector2(177,190),new Vector2(192,196),
             new Vector2(198,211),new Vector2(192,226),new Vector2(177,232),
             new Vector2(162,226),new Vector2(156,211),new Vector2(162,196),new Vector2(177,190));

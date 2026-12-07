@@ -22,6 +22,13 @@ public static class InstallNarrativeInput
     static T[] All<T>(Scene s)where T:Component=>s.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<T>(true)).ToArray();
     static object Content(Transform t)=>new{text=t.GetComponentsInChildren<TMP_Text>(true).Select(x=>new{x.name,x.text}).ToArray(),images=t.GetComponentsInChildren<UnityEngine.UI.RawImage>(true).Select(i=>new{i.name,texture=AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(i.texture))}).ToArray()};
     static Transform Group(Transform parent,string name){var g=new GameObject(name);g.transform.SetParent(parent,false);return g.transform;}
+    // Rebuild one scene only, e.g. Museum() for 01; Main() rebuilds all six.
+    static string only;
+    const string OldGlide="Spread your arms to glide",NewFlap="Swing both arms down to flap";
+    const string A1Hop="Hop in place to leap\nSwing both arms down together to flap, up to 3 times\nThe target shows how many flaps you need\nKeep your play area clear";
+    public static object Museum()=>Only("01_Museum_FinalRender");
+    public static object A1()=>Only("02_Village_Blockout","03_LavaPillar_Blockout");
+    static object Only(params string[] names){object last=null;try{foreach(var n in names){only=n;last=Main();}return last;}finally{only=null;}}
     public static object Main()
     {
         if(EditorApplication.isPlayingOrWillChangePlaymode)throw new Exception("Edit Mode required");
@@ -30,6 +37,7 @@ public static class InstallNarrativeInput
         var source=All<Canvas>(village).Single(c=>c.name=="Village Controls Guide").transform;
         var reports=new List<object>();
         foreach(var name in Names){
+            if(only!=null&&name!=only)continue;
             bool close=name!="02_Village_Blockout";
             var s=close?EditorSceneManager.OpenScene("Assets/Scenes/"+name+".unity",OpenSceneMode.Additive):village;
             SceneManager.SetActiveScene(s);var input=All<NarrativePlayerInput>(s).Single();
@@ -40,11 +48,11 @@ public static class InstallNarrativeInput
             if(boss!=null&&originalBoss!=null){boss.prompt=originalBoss;originalBoss.transform.SetParent(boss.transform,true);originalBoss.gameObject.SetActive(true);}
             string heading="",body="";
             if(name.StartsWith("01")){heading="THE MUSEUM";body="Walk up to the painting.";}
-            else if(name.StartsWith("02")){heading=source.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="A1 Label").text;body=source.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Leap and Glide").text;}
+            else if(name.StartsWith("02")){heading=source.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="A1 Label").text;body=source.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Leap and Glide").text.Replace(OldGlide,NewFlap);}
             else if(name.StartsWith("03")){
                 var original=All<Canvas>(s).Single(c=>c.name=="Body hop | paper instructions");
                 heading=original.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Heading").text;
-                body=original.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Instructions").text;
+                body=A1Hop; // A1 changed from arm-spread glide to arm-flap (LavaBodyJump, 2026-12-08)
             }else if(name.StartsWith("04")){heading="ARCHERY TRIAL";body=All<TMP_Text>(s).Single(t=>t.name=="Bow controls").text;}
             var previous=input.transform.Find(Display);if(previous!=null)Object.DestroyImmediate(previous.gameObject);
             var view=Group(input.transform,Display);input.controlsBoard=view;
@@ -73,7 +81,10 @@ public static class InstallNarrativeInput
             if(close)EditorSceneManager.CloseScene(s,true);
         }
         SceneManager.SetActiveScene(village);Directory.CreateDirectory("Design/Babel_Blockout/ControlsUI");
-        File.WriteAllText("Design/Babel_Blockout/ControlsUI/Contents.json",Newtonsoft.Json.JsonConvert.SerializeObject(reports,Newtonsoft.Json.Formatting.Indented));
+        const string json="Design/Babel_Blockout/ControlsUI/Contents.json";
+        var merged=Newtonsoft.Json.Linq.JArray.FromObject(reports);
+        if(only!=null&&File.Exists(json)){var all=Newtonsoft.Json.Linq.JArray.Parse(File.ReadAllText(json));foreach(var j in all.ToList())if((string)j["scene"]==only)all.Remove(j);foreach(var r in merged)all.Add(r);merged=new Newtonsoft.Json.Linq.JArray(all.OrderBy(j=>Array.IndexOf(Names,(string)j["scene"])));}
+        File.WriteAllText(json,merged.ToString(Newtonsoft.Json.Formatting.Indented));
         return new{passed=true,scenes=reports};
     }
 }

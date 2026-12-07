@@ -15,6 +15,7 @@ namespace BabelBlockout.Narrative
         public DialoguePresenter presenter;
         public Transform viewer, trigger, farewellStand, replayStand;
         public GameObject presence, giftVisual;
+        public FragmentPickup poolPickup; // When set, the old fly guides the player to the pool instead of handing Pool_01 over.
         public BossChaseController boss;
         public Behaviour[] victoryGates;
         public Shader fadeShader;
@@ -40,9 +41,16 @@ namespace BabelBlockout.Narrative
             if(!museum.presenter.ScriptRunning)museum.Replay();
             return true;
         }
-        void Start(){if(role==ScriptSpeaker.God&&TrialProgress.HasBossFragment&&!TrialProgress.WorldReunited)BeginGod();}
-        void OnEnable(){presenter.ScriptCompleted+=Completed;}
-        void OnDisable(){presenter.ScriptCompleted-=Completed;}
+        void Start()
+        {
+            if(role==ScriptSpeaker.God&&TrialProgress.HasBossFragment&&!TrialProgress.WorldReunited)BeginGod();
+            if(role==ScriptSpeaker.OldFly&&poolPickup!=null){
+                bool pending=TrialProgress.DialogueSeen("script:oldUnknown:done")&&!TrialProgress.HasPoolFragment;
+                if(pending)GuideToPool();else SetPoolPickup(false);
+            }
+        }
+        void OnEnable(){presenter.ScriptCompleted+=Completed;TrialProgress.FragmentCollected+=FragmentCollected;}
+        void OnDisable(){presenter.ScriptCompleted-=Completed;TrialProgress.FragmentCollected-=FragmentCollected;}
         void OnDestroy(){if(museum==this)museum=null;}
         void Update()
         {
@@ -93,7 +101,8 @@ namespace BabelBlockout.Narrative
         void Completed(string section)
         {
             if(section=="oldUnknown"){
-                StartCoroutine(GiveCrystal());
+                if(poolPickup==null)StartCoroutine(GiveCrystal());
+                else if(!TrialProgress.HasPoolFragment)GuideToPool();
             }
             else if(section=="oldEnglish"){
                 if(TrialProgress.TowerFragmentsRestored)TrialProgress.RevealTruth();
@@ -106,6 +115,24 @@ namespace BabelBlockout.Narrative
                 TrialProgress.CollectExitKey();TrialProgress.CompleteGame();
                 Travel("Assets/Scenes/01_Museum_FinalRender.unity",TrialProgress.MuseumReturnArrivalId);
             }
+        }
+        void GuideToPool()
+        {
+            SetPoolPickup(true);
+            var guide=presenter.actor;if(guide==null)return;
+            guide.pointTarget=poolPickup.transform;guide.WalkToPool();
+        }
+        void SetPoolPickup(bool on)
+        {
+            poolPickup.enabled=on;
+            if(!on&&poolPickup.visual!=null)poolPickup.visual.gameObject.SetActive(false);
+            if(poolPickup.prompt!=null)poolPickup.prompt.gameObject.SetActive(on);
+        }
+        void FragmentCollected(string id)
+        {
+            if(role!=ScriptSpeaker.OldFly||poolPickup==null||id!=TrialProgress.PoolFragment||giving)return;
+            if(presenter.actor!=null)presenter.actor.SetGesture(NpcGesture.Celebrate);
+            lastSection="oldEnglish";presenter.BeginScript(book,lastSection);
         }
         IEnumerator GiveCrystal()
         {

@@ -24,15 +24,28 @@ namespace BabelBlockout.LavaBody
         [Header("Aim and flight")]
         [Range(5, 80)] public float aimHalfAngle = 35f;
         public float maximumDistance = 5.25f;
-        public float flightSeconds = .65f, arcHeight = .85f, unassistedRange = 2.1f;
+        public float flightSeconds = .9f, arcHeight = .85f, unassistedRange = 2.1f;
         public float safeInset = .38f;
-        [Header("Arm glide")]
-        public float handSpan = 1.05f, shoulderBelowHead = .28f, shoulderTolerance = .28f;
-        public float lateralReach = .42f, armForwardTolerance = .42f;
-        public float glideBudget = .55f, glideClockRate = .22f, glideSpeedMultiplier = 2.6f, steeringSpeed = .45f;
+        [Header("Arm flap (both hands swing down together)")]
+        [Tooltip("Downward hand speed relative to the head, m/s.")]
+        public float flapDownSpeed = 1.2f;
+        [Tooltip("Minimum downward travel of each hand in one stroke, m.")]
+        public float flapMinStroke = .15f;
+        [Tooltip("Both hands must reach flap speed within this many seconds of each other.")]
+        public float flapSyncWindow = .15f;
+        public float flapCooldown = .2f;
+        [Min(0)] public int maxFlaps = 3;
+        [Tooltip("Extra horizontal reach per flap, m.")]
+        public float flapReach = .6f;
+        [Tooltip("Extra airtime per flap, s.")]
+        public float flapTime = .4f;
+        [Tooltip("A faster stroke scales reach up to this factor.")]
+        public float flapStrengthMax = 1.3f;
+        [Tooltip("Upward impulse per flap, m/s.")]
+        public float flapLift = 1f;
         [Header("Room scale safety")]
         public float edgeWarningInset = .28f, edgeFallTolerance = .12f;
-        [Header("Editor: H = simulated hop, G = hold arms open")]
+        [Header("Editor: H = simulated hop, G = one simulated flap")]
         public bool editorKeys = true;
         public bool debugDisplay;
 
@@ -41,22 +54,40 @@ namespace BabelBlockout.LavaBody
         public Vector3 PreviewPoint { get; private set; }
         public float BaselineHeight { get; private set; }
         public float HeadVerticalSpeed { get; private set; }
-        public float RemainingGlide { get; private set; }
+        // Remaining flaps for this leap; kept under the old name for LavaTrialFlight.
+        public float RemainingGlide => Mathf.Max(0, maxFlaps - FlapsUsed);
+        public int FlapsUsed { get; private set; }
+        public int TotalFlaps { get; private set; }
+        // Every recognised two-hand down-swing, including ones on the ground that add no reach.
+        public int FlapGestures { get; private set; }
+        public int PreviewFlapsNeeded { get; private set; }
         public bool IsFlying { get; private set; }
-        public bool IsGliding { get; private set; }
+        // True briefly after each flap; drives the a1-glide tutorial and existing glide checks.
+        public bool IsGliding => IsFlying && Time.time - lastFlapTime < .35f;
         public bool EdgeWarning { get; private set; }
         public bool LaunchedThisFrame { get; private set; }
-        public bool CanLand => !IsFlying || falling || clock >= flightSeconds * .65f;
+        public bool CanLand => !IsFlying || falling || phase >= .65f;
         public int DetectedHops { get; private set; }
-        public int GlideFrames { get; private set; }
         public float VerticalVelocity { get; private set; }
         public bool PoseInjected => injected;
 
         Vector3 sensedHead, sensedLeft, sensedRight;
         Quaternion sensedRotation;
         bool injected, handsTracked, initialized, falling;
-        float lastHeight, cooldown, stableTime, clock, progress, distance, keyboardStart = -10, previousY;
-        Vector3 start, targetOffset, steeringOffset;
+        float lastHeight, cooldown, stableTime, phase, covered, bonusReach, bonusTime, lift, liftVelocity, keyboardStart = -10, previousY;
+        float lastFlapTime = -10, lastFlapEvent = -10;
+        bool keyboardFlap;
+        Vector3 start, targetOffset;
+        // Time-based stroke tracking, independent of frame rate.
+        sealed class HandStroke
+        {
+            public readonly System.Collections.Generic.List<Vector2> samples = new System.Collections.Generic.List<Vector2>();
+            public bool armed = true; public float low = float.MaxValue, searchFrom = float.MinValue, fireTime = -10, speed;
+            public void Reset() { samples.Clear(); armed = true; low = float.MaxValue; searchFrom = float.MinValue; fireTime = -10; }
+        }
+        readonly HandStroke leftStroke = new HandStroke(), rightStroke = new HandStroke();
+        AudioSource flapAudio;
+        AudioClip flapClip;
         LavaTrialFlight flight;
         Material vignetteMaterial;
 
@@ -66,7 +97,7 @@ namespace BabelBlockout.LavaBody
             injected = true; sensedHead = head; sensedRotation = rotation;
             sensedLeft = left; sensedRight = right; handsTracked = trackedHands;
         }
-        public void ClearPoseInjection() { injected = false; initialized = false; }
+        public void ClearPoseInjection() { injected = false; initialized = false; leftStroke.Reset(); rightStroke.Reset(); }
 
         void Awake() { flight = GetComponent<LavaTrialFlight>(); }
         void OnEnable() { initialized = false; cooldown = landingCooldown; }
@@ -77,7 +108,7 @@ namespace BabelBlockout.LavaBody
             if (aimArrow) aimArrow.gameObject.SetActive(false);
             if (vignette) vignette.gameObject.SetActive(false);
         }
-        void OnDestroy() { if (vignetteMaterial) Destroy(vignetteMaterial); }
+        void OnDestroy() { if (vignetteMaterial) Destroy(vignetteMaterial); if (flapClip) Destroy(flapClip); }
 
         // Called by LavaTrialFlight after simulator/tracking updates, before capsule evaluation.
         public void PreparePose()
@@ -109,13 +140,7 @@ namespace BabelBlockout.LavaBody
                 float t = Time.time - keyboardStart;
                 // Sensed only: avoids fighting the Simulator's tracked-pose driver.
                 if (t >= 0 && t < .24f) sensedHead.y += .12f * Mathf.Sin(t / .24f * Mathf.PI);
-                if (Keyboard.current.gKey.isPressed)
-                {
-                    var right = sensedRotation * Vector3.right; right.y = 0; right.Normalize();
-                    var shoulder = sensedHead - Vector3.up * shoulderBelowHead;
-                    sensedLeft = shoulder - right * .65f; sensedRight = shoulder + right * .65f;
-                    handsTracked = true;
-                }
+                if (Keyboard.current.gKey.wasPressedThisFrame) keyboardFlap = true;
             }
         }
 
@@ -125,11 +150,11 @@ namespace BabelBlockout.LavaBody
             if (!initialized)
             {
                 BaselineHeight = lastHeight = sensedHead.y; initialized = true;
-                RemainingGlide = glideBudget;
             }
             HeadVerticalSpeed = (sensedHead.y - lastHeight) / Mathf.Max(.001f, dt);
             lastHeight = sensedHead.y;
             cooldown = Mathf.Max(0, cooldown - dt);
+            DetectFlap(dt);
             bool grounded = flight.IsGrounded && !IsFlying;
             if (grounded)
             {
@@ -152,31 +177,29 @@ namespace BabelBlockout.LavaBody
 
             if (IsFlying && !falling)
             {
-                IsGliding = FlightTarget && clock >= flightSeconds * .5f && ArmsOpen() && RemainingGlide > 0;
-                float glideDt = IsGliding ? Mathf.Min(dt, RemainingGlide) : 0;
-                if (glideDt > 0) { RemainingGlide -= glideDt; GlideFrames++; }
-                clock += dt - glideDt * (1 - glideClockRate);
-                progress += (dt + glideDt * (glideSpeedMultiplier - 1)) * (unassistedRange / flightSeconds) / Mathf.Max(.01f, distance);
-                float t = Mathf.Clamp01(clock / flightSeconds);
-                if (IsGliding)
-                {
-                    var heading = Flat(origin.Camera.transform.forward);
-                    var course = Flat(TargetPoint - start);
-                    steeringOffset = Vector3.ClampMagnitude(steeringOffset + (heading - course) * (steeringSpeed * dt), .3f);
-                }
-                var target = TargetPoint + steeringOffset;
-                var desired = Vector3.Lerp(start, target, Mathf.Min(1, progress));
-                desired.y = Mathf.Lerp(start.y, target.y, t) + 4 * arcHeight * t * (1 - t);
+                float total = flightSeconds + bonusTime;
+                phase += dt / total;
+                var target = TargetPoint;
+                var flat = target - start; flat.y = 0;
+                float distance = flat.magnitude;
+                // Constant horizontal speed that lands exactly at the reachable distance at the end of the airtime.
+                float goal = FlightTarget ? Mathf.Min(distance, unassistedRange + bonusReach) : 0;
+                float remaining = Mathf.Max(dt, (1 - phase) * total);
+                covered += (goal - covered) * Mathf.Clamp01(dt / remaining);
+                var desired = start + (distance > .001f ? flat / distance : Vector3.zero) * covered;
+                float t = Mathf.Clamp01(phase);
+                liftVelocity -= 6f * dt; lift += liftVelocity * dt;
+                if (lift < 0) { lift = 0; liftVelocity = Mathf.Max(0, liftVelocity); }
+                desired.y = Mathf.Lerp(start.y, target.y, t) + 4 * arcHeight * t * (1 - t) + lift;
                 if (!FlightTarget) desired.y = start.y + .2f * 4 * t * (1 - t);
                 VerticalVelocity = (desired.y - previousY) / dt; previousY = desired.y;
                 DrawFeedback();
-                if (clock >= flightSeconds) { falling = true; VerticalVelocity = -1f; }
+                if (phase >= 1) { falling = true; VerticalVelocity = -1f; }
                 return desired - Foot;
             }
-            IsGliding = false;
             if (grounded)
             {
-                RemainingGlide = glideBudget; VerticalVelocity = 0;
+                VerticalVelocity = 0;
                 DrawFeedback();
                 return carry + Vector3.down * .04f;
             }
@@ -222,32 +245,91 @@ namespace BabelBlockout.LavaBody
                 float score = d + angle * .065f;
                 if (score < best) { best = score; PreviewTarget = surface; PreviewPoint = point; }
             }
+            PreviewFlapsNeeded = PreviewTarget ? FlapsNeeded(Vector3.ProjectOnPlane(PreviewPoint - Foot, Vector3.up).magnitude) : 0;
         }
         void Launch(BoxCollider current)
         {
             start = Foot; previousY = start.y; FlightTarget = PreviewTarget;
             targetOffset = current ? start - current.bounds.center : Vector3.zero; targetOffset.y = 0;
-            distance = Vector3.ProjectOnPlane(TargetPoint - start, Vector3.up).magnitude;
-            clock = progress = 0; steeringOffset = Vector3.zero;
+            phase = covered = bonusReach = bonusTime = lift = liftVelocity = 0; FlapsUsed = 0;
             IsFlying = LaunchedThisFrame = true; falling = false;
             DetectedHops++; EdgeWarning = false;
         }
-        bool ArmsOpen()
+        public int FlapsNeeded(float distance) =>
+            distance <= unassistedRange ? 0 : Mathf.CeilToInt((distance - unassistedRange) / Mathf.Max(.01f, flapReach) - .001f);
+
+        void DetectFlap(float dt)
         {
-            if (!handsTracked) return false;
-            var right = Flat(sensedRotation * Vector3.right);
-            var forward = Flat(sensedRotation * Vector3.forward);
-            var l = sensedLeft - sensedHead; var r = sensedRight - sensedHead;
-            return Vector3.ProjectOnPlane(sensedLeft-sensedRight, Vector3.up).magnitude >= handSpan &&
-                Vector3.Dot(l,right) <= -lateralReach && Vector3.Dot(r,right) >= lateralReach &&
-                Mathf.Abs(l.y+shoulderBelowHead) <= shoulderTolerance && Mathf.Abs(r.y+shoulderBelowHead) <= shoulderTolerance &&
-                Mathf.Abs(Vector3.Dot(l,forward)) <= armForwardTolerance && Mathf.Abs(Vector3.Dot(r,forward)) <= armForwardTolerance;
+            bool tracked = handsTracked;
+            if (tracked)
+            {
+                TrackHand(leftStroke, sensedLeft.y - sensedHead.y);
+                TrackHand(rightStroke, sensedRight.y - sensedHead.y);
+            }
+            float now = Time.time;
+            bool paired = tracked && leftStroke.fireTime > -5 && rightStroke.fireTime > -5 &&
+                Mathf.Abs(leftStroke.fireTime - rightStroke.fireTime) <= flapSyncWindow &&
+                now - Mathf.Min(leftStroke.fireTime, rightStroke.fireTime) <= flapSyncWindow + .05f;
+            float strength = 1;
+            if (paired)
+            {
+                strength = Mathf.Clamp(Mathf.Min(leftStroke.speed, rightStroke.speed) / flapDownSpeed, 1, flapStrengthMax);
+                leftStroke.fireTime = rightStroke.fireTime = -10; // consume this stroke pair
+            }
+            else if (keyboardFlap) paired = true;
+            keyboardFlap = false;
+            if (!paired || now - lastFlapEvent < flapCooldown) return;
+            lastFlapEvent = now; FlapGestures++;
+            if (!IsFlying || falling || !FlightTarget || FlapsUsed >= maxFlaps) return;
+            FlapsUsed++; TotalFlaps++; lastFlapTime = now;
+            bonusReach += flapReach * strength; bonusTime += flapTime;
+            liftVelocity += flapLift;
+            FlapFeedback();
         }
-        void BeginFall() { IsFlying = falling = true; IsGliding = false; PreviewTarget = null; }
+        void TrackHand(HandStroke h, float y)
+        {
+            float now = Time.time;
+            h.samples.Add(new Vector2(now, y));
+            while (h.samples.Count > 0 && now - h.samples[0].x > .4f) h.samples.RemoveAt(0);
+            if (!h.armed)
+            {
+                // Re-arm only after the hand comes back up, so one long swing counts once.
+                if (y < h.low) { h.low = y; h.searchFrom = now; }
+                if (y >= h.low + .05f) h.armed = true; else return;
+            }
+            float top = float.MinValue, topTime = now;
+            foreach (var p in h.samples) if (p.x >= h.searchFrom && p.y > top) top = p.y;
+            foreach (var p in h.samples) if (p.x >= h.searchFrom && p.y >= top - .01f) topTime = p.x; // leaving the top
+            float drop = top - y, duration = now - topTime;
+            if (drop >= flapMinStroke && duration > 0 && drop / duration >= flapDownSpeed)
+            {
+                h.armed = false; h.low = y; h.searchFrom = now;
+                h.fireTime = now; h.speed = drop / duration;
+            }
+        }
+        void FlapFeedback()
+        {
+            foreach (var node in new[] { XRNode.LeftHand, XRNode.RightHand })
+            {
+                var d = InputDevices.GetDeviceAtXRNode(node);
+                if (d.TryGetHapticCapabilities(out var c) && c.supportsImpulse) d.SendHapticImpulse(0, .45f, .07f);
+            }
+            if (!flapAudio)
+            {
+                flapAudio = gameObject.AddComponent<AudioSource>(); flapAudio.playOnAwake = false; flapAudio.spatialBlend = 0;
+                // Short generated paper "whoosh" so no extra asset is needed.
+                const int rate = 22050, n = 3300; flapClip = AudioClip.Create("A1 flap", n, 1, rate, false);
+                var data = new float[n]; var rng = new System.Random(7); float lp = 0;
+                for (int i = 0; i < n; i++) { lp = Mathf.Lerp(lp, (float)rng.NextDouble() * 2 - 1, .18f); data[i] = lp * .5f * Mathf.Sin(Mathf.PI * i / n); }
+                flapClip.SetData(data, 0);
+            }
+            flapAudio.pitch = .9f + .1f * FlapsUsed; flapAudio.PlayOneShot(flapClip);
+        }
+        void BeginFall() { IsFlying = falling = true; PreviewTarget = null; }
         public void Landed()
         {
-            IsFlying = falling = IsGliding = false; cooldown = landingCooldown;
-            RemainingGlide = glideBudget; FlightTarget = null;
+            IsFlying = falling = false; cooldown = landingCooldown;
+            FlapsUsed = 0; lift = liftVelocity = 0; FlightTarget = null;
         }
         public void ResetTracking()
         {
@@ -262,7 +344,7 @@ namespace BabelBlockout.LavaBody
                 aimRing.enabled = preview;
                 if (preview)
                 {
-                    bool far = Vector3.Distance(Foot, PreviewPoint) > unassistedRange;
+                    bool far = PreviewFlapsNeeded > 0;
                     aimRing.startColor = aimRing.endColor = far ? new Color(1,.67f,.15f) : new Color(.32f,1,.75f);
                     Ring(aimRing, PreviewPoint + Vector3.up * .035f, .33f);
                 }
@@ -277,7 +359,8 @@ namespace BabelBlockout.LavaBody
                 targetLabel.gameObject.SetActive(preview);
                 if (preview) { targetLabel.transform.position = PreviewPoint + Vector3.up * .48f;
                     targetLabel.transform.rotation = Quaternion.LookRotation(targetLabel.transform.position-origin.Camera.transform.position);
-                    targetLabel.text = Vector3.Distance(Foot, PreviewPoint)>unassistedRange ? "SPREAD ARMS TO REACH" : "HOP TO LEAP"; }
+                    targetLabel.text = PreviewFlapsNeeded == 0 ? "HOP TO LEAP" :
+                        PreviewFlapsNeeded > maxFlaps ? "STEP CLOSER" : "HOP + FLAP \u00d7" + PreviewFlapsNeeded; }
             }
             if (edgeRing)
             {
@@ -298,7 +381,7 @@ namespace BabelBlockout.LavaBody
         void OnGUI()
         {
             if (!debugDisplay) return;
-            GUI.Label(new Rect(15,15,650,90), $"A1 BODY | baseline {BaselineHeight:F2}m rise {sensedHead.y-BaselineHeight:F3}m vy {HeadVerticalSpeed:F2}m/s\nTarget {(PreviewTarget ? PreviewTarget.transform.parent.name : "none")} | glide {RemainingGlide:F2}s | edge {EdgeWarning}\nEditor: H hop / hold G spread arms");
+            GUI.Label(new Rect(15,15,650,90), $"A1 BODY | baseline {BaselineHeight:F2}m rise {sensedHead.y-BaselineHeight:F3}m vy {HeadVerticalSpeed:F2}m/s\nTarget {(PreviewTarget ? PreviewTarget.transform.parent.name : "none")} | flaps {FlapsUsed}/{maxFlaps} need {PreviewFlapsNeeded} | edge {EdgeWarning}\nEditor: H hop / G flap");
         }
     }
 }
