@@ -17,7 +17,7 @@ public static class InstallGodFly
     const string Village = "Assets/Scenes/02_Village_Blockout.unity", Boss = "Assets/Scenes/Boss.unity";
     const string MaterialFolder = "Assets/BabelBlockout/Narrative/Materials/GodFly";
     const string RigName = "Cutout paper guide rig", GodRigName = "God fly | gold cutout rig";
-    const float Scale = 1.5f;
+    const float Scale = 1.5f, Hover = .25f;
     static readonly Color Tint = new Color(1.35f, 1.12f, .55f, 1);
 
     static string PathFrom(Transform root, Transform t)
@@ -43,6 +43,15 @@ public static class InstallGodFly
         var god = boss.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<ScriptDialogueActor>(true)).Single(a => a.role == ScriptSpeaker.God);
         if (oldRig == null || oldGuide == null || god.presence == null) return "Old fly rig or God presence missing";
 
+        // God appears where the summit crystal sits, hovering slightly above the floor under it.
+        var crystal = boss.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<BabelBlockout.Boss.BossGoalCrystal>(true)).FirstOrDefault();
+        if (crystal == null) return "Summit crystal (BossGoalCrystal) missing";
+        var stand = crystal.transform.position;
+        float floorY = float.NaN, best = float.PositiveInfinity;
+        foreach (var hit in Physics.RaycastAll(stand + Vector3.up * 3, Vector3.down, 8, ~0, QueryTriggerInteraction.Ignore))
+            if (!hit.transform.IsChildOf(crystal.transform) && !hit.transform.IsChildOf(god.transform) && hit.distance < best) { best = hit.distance; floorY = hit.point.y; }
+        if (!float.IsNaN(floorY)) stand.y = floorY + Hover;
+        god.transform.position = stand;
         var presence = god.presence.transform;
         // Replace the light-pillar primitives and any earlier fly copy; keep the presence light.
         foreach (Transform child in presence.Cast<Transform>().ToArray()) Object.DestroyImmediate(child.gameObject);
@@ -110,6 +119,6 @@ public static class InstallGodFly
         EditorSceneManager.SaveScene(boss);
         AssetDatabase.SaveAssets();
         EditorSceneManager.CloseScene(village, true);
-        return new { passed = true, scale = Scale, materials = tinted.Count, missingTextures, height = bounds.max.y - god.transform.position.y, bubbleY = lp.y };
+        return new { passed = true, position = god.transform.position, crystal = crystal.transform.position, scale = Scale, materials = tinted.Count, missingTextures, height = bounds.max.y - god.transform.position.y, bubbleY = lp.y };
     }
 }
