@@ -17,8 +17,8 @@ namespace BabelBlockout.LavaBody
         public TMPro.TMP_Text targetLabel;
         public Renderer vignette;
         [Header("Physical hop (tracking-space metres)")]
-        [Min(.01f)] public float riseThreshold = .06f;
-        [Min(.1f)] public float upwardSpeedThreshold = .9f;
+        [Min(.01f)] public float riseThreshold = .04f;
+        [Min(.1f)] public float upwardSpeedThreshold = .65f;
         [Min(.1f)] public float landingCooldown = .4f;
         public float baselineFollowSpeed = .12f;
         [Header("Aim and flight")]
@@ -165,9 +165,15 @@ namespace BabelBlockout.LavaBody
                 else
                 {
                     UpdatePreview(surface);
-                    bool stable = Mathf.Abs(HeadVerticalSpeed) < .18f && Mathf.Abs(sensedHead.y - BaselineHeight) < .035f;
-                    stableTime = stable ? stableTime + dt : 0;
-                    if (stableTime > .25f) BaselineHeight = Mathf.Lerp(BaselineHeight, sensedHead.y, baselineFollowSpeed * dt);
+                    stableTime = Mathf.Abs(HeadVerticalSpeed) < .18f ? stableTime + dt : 0;
+                    float drift = sensedHead.y - BaselineHeight;
+                    // Standing taller than the baseline: follow quickly so a high first sample never makes hops hard.
+                    // Lower than the baseline: follow only after a long still stance, so crouch-then-stand is not a hop.
+                    if (stableTime > .25f)
+                    {
+                        float rate = drift > .035f ? 3f : drift > -.035f ? Mathf.Max(baselineFollowSpeed, 1f) : stableTime > 2f ? .5f : 0f;
+                        BaselineHeight = Mathf.Lerp(BaselineHeight, sensedHead.y, Mathf.Clamp01(rate * dt));
+                    }
                     // A rise from a crouch must still pass ABOVE the standing baseline at upward speed.
                     if (cooldown <= 0 && HeadVerticalSpeed >= upwardSpeedThreshold && sensedHead.y - BaselineHeight >= riseThreshold)
                         Launch(surface);

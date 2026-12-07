@@ -46,11 +46,12 @@ public static class InstallNarrativeInput
             var boss=All<BossChaseController>(s).SingleOrDefault();
             var originalBoss=boss==null?null:archive.GetComponentsInChildren<TMP_Text>(true).FirstOrDefault(t=>t.name=="Instructions | room-scale only");
             if(boss!=null&&originalBoss!=null){boss.prompt=originalBoss;originalBoss.transform.SetParent(boss.transform,true);originalBoss.gameObject.SetActive(true);}
-            string heading="",body="";
+            string heading="",body="";RectTransform plaqueSource=null;
             if(name.StartsWith("01")){heading="THE MUSEUM";body="Walk up to the painting.";}
             else if(name.StartsWith("02")){heading=source.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="A1 Label").text;body=source.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Leap and Glide").text.Replace(OldGlide,NewFlap);}
             else if(name.StartsWith("03")){
-                var original=All<Canvas>(s).Single(c=>c.name=="Body hop | paper instructions");
+                var original=All<Canvas>(s).Single(c=>c.name=="Body hop | paper instructions"&&!c.transform.IsChildOf(input.transform)); // skip archived copies
+                plaqueSource=(RectTransform)original.transform; // show the entrance plaque itself (stick figure + text) in the Y help
                 heading=original.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Heading").text;
                 body=A1Hop; // A1 changed from arm-spread glide to arm-flap (LavaBodyJump, 2026-12-08)
             }else if(name.StartsWith("04")){heading="ARCHERY TRIAL";body=All<TMP_Text>(s).Single(t=>t.name=="Bow controls").text;}
@@ -64,7 +65,16 @@ public static class InstallNarrativeInput
             foreach(var text in general.GetComponentsInChildren<TMP_Text>(true))if(text.name=="A1 Label"||text.name=="Leap and Glide")text.gameObject.SetActive(false);
             foreach(var rect in general.GetComponentsInChildren<RectTransform>(true))
                 if(rect.name.StartsWith("Callout Line")&&rect.anchoredPosition.x<160&&rect.anchoredPosition.y< -535)rect.gameObject.SetActive(false);
-            if(body.Length>0){
+            if(plaqueSource!=null){
+                var copy=Object.Instantiate(plaqueSource.gameObject,view,false).GetComponent<RectTransform>();copy.name="Scene help";
+                copy.localRotation=Quaternion.identity;copy.localScale=Vector3.one*(.78f/copy.rect.width); // same width as the general column (user, 2026-12-08)
+                copy.localPosition=new Vector3(.41f,0,0)-Vector3.Scale(copy.rect.center,copy.localScale);
+                general.localPosition=new Vector3(-.41f,0,0)-Vector3.Scale(general.rect.center,general.localScale);general.anchoredPosition=general.localPosition; // re-centre the wider pair
+                // Under a plain Transform, reload restores x/y from anchoredPosition (copied from the scene plaque); keep both in step.
+                copy.anchoredPosition=copy.localPosition;
+                copy.GetComponent<Canvas>().worldCamera=input.viewer.GetComponent<Camera>();copy.gameObject.SetActive(true);
+            }
+            else if(body.Length>0){
                 var pane=VRControlsUIBuilder.PrepareBoard(view,"Scene help",Vector3.zero,Quaternion.identity,.44f,new Vector2(720,808));
                 pane.localPosition=new Vector3(.4075f,0,0);pane.localRotation=Quaternion.identity;
                 VRControlsUIBuilder.Text(pane,"Scene heading",new Rect(38,28,644,90),heading,48,true);

@@ -256,12 +256,12 @@
           "text": "Cancel while aiming"
         },
         {
-          "name": "Scene heading",
+          "name": "Heading",
           "text": "LEAP WITH YOUR BODY"
         },
         {
-          "name": "Scene instructions",
-          "text": "Hop in place to leap\nSwing both arms down together to flap, up to 3 times\nThe target shows how many flaps you need\nKeep your play area clear"
+          "name": "Instructions",
+          "text": "Hop in place to leap\nSwing both arms down to flap\nMake sure your play area is clear"
         }
       ],
       "images": [

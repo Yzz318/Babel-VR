@@ -45,6 +45,8 @@ public static class InstallLavaBodyJump
         var goal=roots.SelectMany(g=>g.GetComponentsInChildren<LavaTrialGoal>(true)).Single();
         var jump=rig.GetComponent<LavaBodyJump>();if(!jump)jump=Undo.AddComponent<LavaBodyJump>(rig.gameObject);
         jump.origin=rig;
+        // Goal platform hands the thumbstick back for the walk to the return door.
+        var goalWalk=rig.GetComponent<LavaBodyGoalWalk>();if(!goalWalk)goalWalk=Undo.AddComponent<LavaBodyGoalWalk>(rig.gameObject);goalWalk.goal=goal;EditorUtility.SetDirty(goalWalk);
         var controller=rig.GetComponent<CharacterController>();Undo.RecordObject(controller,"Preserve submillimetre platform carry");
         controller.minMoveDistance=0;EditorUtility.SetDirty(controller);
         jump.leftHand=rig.GetComponentsInChildren<Transform>(true).First(t=>t.name=="Left Controller");
@@ -74,7 +76,8 @@ public static class InstallLavaBodyJump
         // Reuse the existing Canvas, replacing all cloned black-prompt children on every run.
         var plaque=VRControlsUIBuilder.PrepareBoard(root.transform,"Body hop | paper instructions",
             new Vector3(-1.2f,1.85f,3.8f),Quaternion.identity,2.65f,new Vector2(1200,480));
-        plaque.gameObject.SetActive(true);
+        // Shown only in the Y help (InstallNarrativeInput copies it); hidden in the world.
+        plaque.gameObject.SetActive(false);
         VRControlsUIBuilder.Line(plaque,new Vector2(48,54),new Vector2(1152,51),
             new Vector2(1149,428),new Vector2(51,431),new Vector2(48,54));
         VRControlsUIBuilder.Text(plaque,"Heading",new Rect(90,82,1020,76),"LEAP WITH YOUR BODY",52,true);
