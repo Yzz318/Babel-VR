@@ -73,7 +73,12 @@ namespace BabelBlockout.Narrative
         public void StopWalking(){Walking=false;}
         void Update()
         {
-            if(viewer==null||PortalSceneTransition.IsActive||Time.timeScale<=0)return;
+            if(viewer==null||Time.timeScale<=0)return;
+            if(PortalSceneTransition.IsActive){
+                // The arrival rig is repositioned under the fade, after scene Awake.
+                FaceViewer(true);
+                return;
+            }
             var playerOffset=viewer.position-transform.position;playerOffset.y=0;
             bool blocked=false;
             if(Walking&&route!=null&&waypoint<route.Length){
@@ -83,12 +88,16 @@ namespace BabelBlockout.Narrative
                     transform.position+=delta.normalized*Mathf.Min(delta.magnitude,walkSpeed*Time.deltaTime);
                 else blocked=true;
             }
-            var away=transform.position-viewer.position;away.y=0;
-            if(away.sqrMagnitude>.1f){
-                var facing=Quaternion.LookRotation(away);
-                transform.rotation=body!=null?facing:Quaternion.RotateTowards(transform.rotation,facing,turnSpeed*Time.deltaTime);
-            }
+            FaceViewer(body!=null);
             Animate(blocked?NpcGesture.Point:Walking?NpcGesture.ShortWalk:Gesture);
+        }
+        void FaceViewer(bool immediate)
+        {
+            var away=transform.position-viewer.position;away.y=0;
+            if(away.sqrMagnitude>.000001f){
+                var facing=Quaternion.LookRotation(away);
+                transform.rotation=immediate?facing:Quaternion.RotateTowards(transform.rotation,facing,turnSpeed*Time.deltaTime);
+            }
         }
         void Joint(int index,float z,float blend,float x=0,float y=0)
         {

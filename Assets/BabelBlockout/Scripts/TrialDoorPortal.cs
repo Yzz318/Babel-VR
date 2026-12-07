@@ -53,6 +53,17 @@ namespace BabelBlockout
         public void SetState(bool lit, bool passed)
         {
             if (Application.isPlaying && initialized && IsLit == lit && IsPassed == passed) return;
+            if (Application.isPlaying && !initialized &&
+                (destinationArrivalId == TrialProgress.A2ReturnArrivalId || destinationArrivalId == TrialProgress.A3ReturnArrivalId))
+            {
+                var glow = Resources.Load<GameObject>("TrialReturnGlow");
+                if (glow != null)
+                {
+                    if (activeEffects != null) activeEffects.SetActive(false);
+                    activeEffects = Instantiate(glow, transform, false);
+                    activeEffects.transform.localScale = new Vector3(opening.x, opening.y, 1f);
+                }
+            }
             bool animate = Application.isPlaying && initialized && lit && !passed && sealVisual != null;
             if (awakening != null) StopCoroutine(awakening);
             awakening = null;
