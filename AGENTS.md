@@ -5,7 +5,7 @@
 - Babel：巴別塔／古巴比倫背景的 VR 探索遊戲，目標裝置 Meta Quest 3，在 Mac 開發，建置 Android APK 安裝測試。
 - Unity `6000.6.7f1`、URP、Input System、OpenXR、XR Interaction Toolkit；版本變動時以 `ProjectSettings/ProjectVersion.txt`、`Packages/manifest.json` 為準，平時不必重讀。
 - 主線場景（`Assets/Scenes/`）：01_Museum_FinalRender 博物館 → 02_Village_Blockout 廣場 → 03_LavaPillar_Blockout（A1，A1_01 第 2 片）→ 04_Archery_Trial（A2，A2_01 第 3 片）→ 05.unity（A3，A3_01 第 4 片）→ Boss（第 5 片＋神）→ 回 02 老蒼蠅結尾 → 回 01_Museum_FinalRender 結局。Pool_01 第 1 片由老蒼蠅交付。建置用 `Quest 3 - Museum and Gardens` Build Profile，FinalRender 為起始場景。
-- 非主線：`01_Museum_Paper_VR_Test`、`03_Paper_Stage_Study`（紙藝測試）、`01_Museum_Blockout`（舊入口）、`SampleScene`（LightGarden）。除非任務指定，不碰。
+- 非主線：`01_Museum_Blockout`（舊入口）、`SampleScene`（LightGarden）。除非任務指定，不碰。
 - 程式：執行期在 `Assets/BabelBlockout/Scripts/`；最終展館建置在 `Assets/MuseumFinal/Editor/`；燈光在 `Assets/LightGarden/`。
 - 工具：`AgentScripts/` 依前綴分類：`Build*`／`Setup*`／`Install*` 會寫入或重建場景，`Verify*` 驗證，`Capture*` 截圖。檔名即用途，先 `ls` 或 `rg` 找對應檔，只讀要用的那個。
 - 文件：`Design/Babel_Blockout/`。歷史背景只在需要時讀 `開發對話摘要.md` 的相關段落（先 `rg -n '^#'` 看標題再 `sed -n` 取段），不要整份讀；主線細節在 `NarrativeOnboarding/`。
