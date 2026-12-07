@@ -71,12 +71,61 @@ namespace BabelBlockout.Narrative
         public void SetGesture(NpcGesture gesture)=>Gesture=gesture;
         public void WalkToPool(){if(!Walking&&waypoint==0)Walking=true;}
         public void StopWalking(){Walking=false;}
+
+        // Leading: walk a path at the player's own speed, waiting whenever they fall behind.
+        public const float LeadWaitDistance=4f;
+        Vector3[] lead;
+        int leadIndex;
+        float leadSpeed;
+        public bool Leading=>lead!=null;
+        public void Lead(Vector3[] path,Transform door,float speed)
+        {
+            if(path==null||path.Length==0)return;
+            lead=path;leadIndex=0;leadSpeed=Mathf.Max(.5f,speed);Walking=false;
+            if(door!=null)pointTarget=door;
+        }
+        public void PlaceAt(Vector3 position)
+        {
+            lead=null;Walking=false;
+            position.y=GroundY(position,position.y);
+            transform.position=position;
+            if(viewer!=null)FaceViewer(true);
+        }
+        float GroundY(Vector3 at,float fallback)
+        {
+            float best=float.PositiveInfinity,y=fallback;
+            foreach(var hit in Physics.RaycastAll(at+Vector3.up*1.5f,Vector3.down,6f,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore)){
+                if(hit.transform.IsChildOf(transform)||hit.collider is CharacterController)continue;
+                if(hit.distance<best){best=hit.distance;y=hit.point.y+.06f;}
+            }
+            return y;
+        }
+        bool StepLead()
+        {
+            var target=lead[leadIndex];var delta=target-transform.position;delta.y=0;
+            if(delta.magnitude<.1f){
+                if(++leadIndex>=lead.Length){lead=null;Gesture=NpcGesture.Point;return false;}
+                return true;
+            }
+            var behind=viewer.position-transform.position;behind.y=0;
+            if(behind.magnitude>LeadWaitDistance)return false;
+            var next=transform.position+delta.normalized*Mathf.Min(delta.magnitude,leadSpeed*Time.deltaTime);
+            next.y=GroundY(next,transform.position.y);
+            transform.position=next;
+            return true;
+        }
         void Update()
         {
             if(viewer==null||Time.timeScale<=0)return;
             if(PortalSceneTransition.IsActive){
                 // The arrival rig is repositioned under the fade, after scene Awake.
                 FaceViewer(true);
+                return;
+            }
+            if(lead!=null){
+                bool moving=StepLead();
+                FaceViewer(body!=null);
+                Animate(moving?NpcGesture.ShortWalk:lead!=null?NpcGesture.Wave:Gesture);
                 return;
             }
             var playerOffset=viewer.position-transform.position;playerOffset.y=0;

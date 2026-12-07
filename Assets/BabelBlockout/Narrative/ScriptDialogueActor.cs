@@ -2,6 +2,7 @@ using System.Collections;
 using BabelBlockout.Boss;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement;
 
 namespace BabelBlockout.Narrative
 {
@@ -44,22 +45,53 @@ namespace BabelBlockout.Narrative
         void Start()
         {
             if(role==ScriptSpeaker.God&&TrialProgress.HasBossFragment&&!TrialProgress.WorldReunited)BeginGod();
-            if(role==ScriptSpeaker.Tall&&TrialProgress.HasA3Fragment)StandAtTower();
+            // NPC1 greets the player back from A1, NPC2 from A3; once their words are heard they wait at the next door.
+            if(role==ScriptSpeaker.Short&&TrialProgress.HasA1Fragment&&!TrialProgress.HasA2Fragment){
+                if(!TrialProgress.DialogueSeen("script:shortEnglish:done"))MeetAtArrival(TrialProgress.A1ReturnArrivalId);
+                else StandAtDoor(NarrativeGate.A2);
+            }
+            if(role==ScriptSpeaker.Tall&&TrialProgress.HasA3Fragment){
+                if(!TrialProgress.DialogueSeen("script:tallEnglish:done"))MeetAtArrival(TrialProgress.A3ReturnArrivalId);
+                else StandAtDoor(NarrativeGate.Tower);
+            }
             if(role==ScriptSpeaker.OldFly&&poolPickup!=null){
                 bool pending=TrialProgress.DialogueSeen("script:oldUnknown:done")&&!TrialProgress.HasPoolFragment;
                 if(pending)GuideToPool();else SetPoolPickup(false);
             }
         }
-        // After A3 the tall fly waits beside the Boss portal, so the notes are handed over on the way in.
-        void StandAtTower()
+        static TrialDoorPortal Door(NarrativeGate gate)
         {
-            TrialDoorPortal tower=null;
-            foreach(var portal in FindObjectsByType<TrialDoorPortal>())if(portal.requiredGate==NarrativeGate.Tower){tower=portal;break;}
-            if(tower==null)return;
-            var stand=tower.transform.TransformPoint(new Vector3(1.6f,0,-3f));
-            if(Physics.Raycast(stand+Vector3.up*6,Vector3.down,out var hit,30,~0,QueryTriggerInteraction.Ignore))stand.y=hit.point.y+.06f;
-            var face=-tower.transform.forward;face.y=0;
-            transform.SetPositionAndRotation(stand,Quaternion.LookRotation(face));
+            foreach(var portal in FindObjectsByType<TrialDoorPortal>())if(portal.requiredGate==gate)return portal;
+            return null;
+        }
+        // Beside the door on the courtyard side, clear of the threshold.
+        static Vector3 DoorStand(TrialDoorPortal door)
+        {
+            bool tower=door.requiredGate==NarrativeGate.Tower;
+            return door.transform.TransformPoint(new Vector3(tower?1.6f:1.3f,0,tower?-3f:-1.8f));
+        }
+        void MeetAtArrival(string arrivalId)
+        {
+            var guide=presenter.actor;if(guide==null)return;
+            foreach(var point in FindObjectsByType<PortalArrivalPoint>()){
+                if(point.arrivalId!=arrivalId)continue;
+                var ahead=point.transform.forward;ahead.y=0;
+                guide.PlaceAt(point.transform.position+(ahead.sqrMagnitude>.001f?ahead.normalized:Vector3.forward)*1.8f);
+                return;
+            }
+        }
+        void StandAtDoor(NarrativeGate gate)
+        {
+            var door=Door(gate);var guide=presenter.actor;if(door==null||guide==null)return;
+            guide.PlaceAt(DoorStand(door));guide.pointTarget=door.transform;guide.SetGesture(NpcGesture.Point);
+        }
+        // Walks the proven courtyard routes at the player's own walking speed.
+        void LeadTo(NarrativeGate gate,params Vector3[] via)
+        {
+            var door=Door(gate);var guide=presenter.actor;if(door==null||guide==null)return;
+            var path=new Vector3[via.Length+1];via.CopyTo(path,0);path[via.Length]=DoorStand(door);
+            var move=FindAnyObjectByType<ContinuousMoveProvider>();
+            guide.Lead(path,door.transform,move!=null?move.moveSpeed:2f);
         }
         void OnEnable(){presenter.ScriptCompleted+=Completed;TrialProgress.FragmentCollected+=FragmentCollected;}
         void OnDisable(){presenter.ScriptCompleted-=Completed;TrialProgress.FragmentCollected-=FragmentCollected;}
@@ -122,6 +154,14 @@ namespace BabelBlockout.Narrative
             }
             else if(section=="oldEnglish"){
                 if(TrialProgress.TowerFragmentsRestored)TrialProgress.RevealTruth();
+                else if(role==ScriptSpeaker.OldFly&&TrialProgress.HasPoolFragment&&!TrialProgress.HasA1Fragment)
+                    LeadTo(NarrativeGate.A1,new Vector3(-6,0,-9),new Vector3(-16,0,-10.8f));
+            }
+            else if(section=="shortEnglish"&&role==ScriptSpeaker.Short&&TrialProgress.HasA1Fragment&&!TrialProgress.HasA2Fragment){
+                LeadTo(NarrativeGate.A2,new Vector3(-18.3f,0,.5f));
+            }
+            else if(section=="tallEnglish"&&role==ScriptSpeaker.Tall&&TrialProgress.HasA3Fragment){
+                LeadTo(NarrativeGate.Tower,new Vector3(-13,0,9),new Vector3(-5,0,-.7f),new Vector3(0,0,1),new Vector3(0,7.5f,17.4f));
             }
             else if(section=="receiveNotes" && role==ScriptSpeaker.Tall){
                 TrialProgress.ReceiveGodNotes();
