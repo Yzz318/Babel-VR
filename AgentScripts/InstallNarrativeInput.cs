@@ -67,8 +67,11 @@ public static class InstallNarrativeInput
                 if(rect.name.StartsWith("Callout Line")&&rect.anchoredPosition.x<160&&rect.anchoredPosition.y< -535)rect.gameObject.SetActive(false);
             if(plaqueSource!=null){
                 var copy=Object.Instantiate(plaqueSource.gameObject,view,false).GetComponent<RectTransform>();copy.name="Scene help";
-                copy.localRotation=Quaternion.identity;copy.localScale=Vector3.one*(.44f/copy.rect.width);
-                copy.localPosition=new Vector3(.4075f,0,0)-Vector3.Scale(copy.rect.center,copy.localScale);
+                copy.localRotation=Quaternion.identity;copy.localScale=Vector3.one*(.78f/copy.rect.width); // same width as the general column (user, 2026-12-08)
+                copy.localPosition=new Vector3(.41f,0,0)-Vector3.Scale(copy.rect.center,copy.localScale);
+                general.localPosition=new Vector3(-.41f,0,0)-Vector3.Scale(general.rect.center,general.localScale);general.anchoredPosition=general.localPosition; // re-centre the wider pair
+                // Under a plain Transform, reload restores x/y from anchoredPosition (copied from the scene plaque); keep both in step.
+                copy.anchoredPosition=copy.localPosition;
                 copy.GetComponent<Canvas>().worldCamera=input.viewer.GetComponent<Camera>();copy.gameObject.SetActive(true);
             }
             else if(body.Length>0){

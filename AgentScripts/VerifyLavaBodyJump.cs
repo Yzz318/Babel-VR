@@ -43,8 +43,8 @@ public static class VerifyLavaBodyJump
         Require(Object.FindObjectsByType<LavaMovingPlatform>().Length==4,"Four moving pillars preserved");
         var goal=Object.FindAnyObjectByType<LavaTrialGoal>();
         Require(goal && goal.flight==flight && goal.goalPlatform && goal.returnPortal && goal.shardAnchor,"Progression references preserved");
-        var plaque=GameObject.Find("Body hop | paper instructions");
-        Require(plaque && plaque.GetComponentsInChildren<TMPro.TMP_Text>().Any(t=>t.text.Contains("Make sure your play area is clear")),"English paper instructions missing");
+        var plaque=Object.FindObjectsByType<Canvas>(FindObjectsInactive.Include).FirstOrDefault(c=>c.name=="Body hop | paper instructions"&&!c.gameObject.activeSelf&&c.transform.parent==jump.aimRing.transform.parent);
+        Require(plaque && plaque.GetComponentsInChildren<TMPro.TMP_Text>(true).Any(t=>t.text.Contains("Make sure your play area is clear")),"English paper instructions missing");
         Record("Scene configuration",new{surfaces=11,moving=4,translationDisabled=true,snapTurn=true});
         if(!Application.isPlaying){var result=new{passed=true,mode="Edit Mode configuration",checks};Write("Configuration.json",result);return result;}
         Require(!TrialProgress.HasA1Fragment,"Fresh Play Mode required");

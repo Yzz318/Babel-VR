@@ -50,12 +50,12 @@ public static class VerifyControlsUI
             if(name.StartsWith("04"))Check(input.controlsBoard.GetComponentsInChildren<TMP_Text>(true).Any(t=>t.text.Contains("RESTORE 15 LOST WORDS")),"A2 keeps its bow instructions");
             var original=input.transform.Find("Controls | preserved originals");
             if(name.StartsWith("03")||name.StartsWith("04")){
-                string key=name.StartsWith("03")?"Instructions":"Bow controls";
-                string raw=original.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name==key).text;
-                var shown=input.controlsBoard.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Scene instructions").text;
-                // A1 switched from arm-spread glide to arm-flap (2026-12-08); its old board text is retired.
+                // A1 (03) shows a copy of the scene's paper hop board (2026-12-08): check it describes arm flapping.
+                var help=input.controlsBoard.Find("Scene help");
+                var shown=help.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name==(name.StartsWith("03")?"Instructions":"Scene instructions")).text;
                 if(name.StartsWith("03"))Check(shown.Contains("flap")&&!shown.Contains("glide"),"A1 help describes arm flapping: "+name);
-                else Check(shown==raw,"Scene instructions copied verbatim: "+name);
+                else{string raw=original.GetComponentsInChildren<TMP_Text>(true).Single(t=>t.name=="Bow controls").text;
+                Check(shown==raw,"Scene instructions copied verbatim: "+name);}
             }
             reports.Add(new{scene=name,defaultHidden=true,originalContent=true});
         }}finally{EditorSceneManager.RestoreSceneManagerSetup(setup);}
