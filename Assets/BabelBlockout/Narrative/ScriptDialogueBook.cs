@@ -10,11 +10,20 @@ namespace BabelBlockout.Narrative
     public sealed class ScriptDialogueBook : ScriptableObject
     {
         public string[] museum, arrival, oldUnknown, oldEnglish, shortUnknown, shortEnglish, tallUnknown, tallEnglish, god, farewell;
+        static readonly string[] receiveNotes = {
+            "The elders left us these pages. We built the tower to honor God.",
+            "Take them to God with the five shards. Let him see what we meant."
+        };
+        static readonly string[] offerNotes = {
+            "You offer the five language shards and the elder’s diary to God.",
+            "You unfold the drawing of the tower for him."
+        };
+        public Texture2D diary, drawing;
         public TMP_FontAsset primaryFont, combiningFont;
         public string[] Section(string id) => id switch {
             "museum"=>museum,"arrival"=>arrival,"oldUnknown"=>oldUnknown,"oldEnglish"=>oldEnglish,
             "shortUnknown"=>shortUnknown,"shortEnglish"=>shortEnglish,"tallUnknown"=>tallUnknown,"tallEnglish"=>tallEnglish,
-            "god"=>god,"farewell"=>farewell,_=>throw new ArgumentException(id)
+            "receiveNotes"=>receiveNotes,"offerNotes"=>offerNotes,"god"=>god,"farewell"=>farewell,_=>throw new ArgumentException(id)
         };
         public string Display(string raw)
         {

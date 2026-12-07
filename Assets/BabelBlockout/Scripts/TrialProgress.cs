@@ -20,6 +20,7 @@ namespace BabelBlockout
         public static bool HasA3Fragment => HasFragment(A3Fragment);
         public static bool HasBossFragment => HasFragment(BossFragment);
         public static bool TowerFragmentsRestored => HasPoolFragment && HasA1Fragment && HasA2Fragment && HasA3Fragment;
+        public static bool HasGodNotes { get; private set; }
         public static bool WorldReunited { get; private set; }
         public static bool IsA1Complete => HasA1Fragment;
         public static bool TruthRevealed { get; private set; }
@@ -38,7 +39,7 @@ namespace BabelBlockout
         internal static void ResetSession()
         {
             fragments.Clear(); tutorials.Clear(); dialogue.Clear();
-            TruthRevealed = ExitKey = GameCompleted = WorldReunited = false;
+            HasGodNotes = TruthRevealed = ExitKey = GameCompleted = WorldReunited = false;
             ProgressChanged = null; FragmentCollected = null;
             Narrative.NarrativeStory.ResetCache();
         }
@@ -54,6 +55,12 @@ namespace BabelBlockout
         internal static bool TryCollectA2Fragment() => TryCollectFragment(A2Fragment);
         internal static void CompleteTutorial(string id) { if (Application.isPlaying) tutorials.Add(id); }
         internal static void MarkDialogueSeen(string id) { if (Application.isPlaying) dialogue.Add(id); }
+        internal static void ReceiveGodNotes()
+        {
+            if (!Application.isPlaying || !HasA3Fragment || HasGodNotes) return;
+            HasGodNotes = true;
+            ProgressChanged?.Invoke();
+        }
         internal static bool RevealTruth()
         {
             if (!Application.isPlaying || !TowerFragmentsRestored || TruthRevealed) return false;
@@ -66,7 +73,7 @@ namespace BabelBlockout
         }
         internal static bool ReuniteWorld()
         {
-            if (!Application.isPlaying || !LanguageRestored || !TruthRevealed || WorldReunited) return false;
+            if (!Application.isPlaying || !LanguageRestored || !HasGodNotes || !TruthRevealed || WorldReunited) return false;
             WorldReunited=true; ProgressChanged?.Invoke(); return true;
         }
         internal static void CompleteGame()

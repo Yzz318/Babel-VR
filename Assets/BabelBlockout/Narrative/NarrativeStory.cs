@@ -45,7 +45,7 @@ namespace BabelBlockout.Narrative
                 case NarrativeGate.A1:return TrialProgress.CanEnterTrial(0);
                 case NarrativeGate.A2:return TrialProgress.CanEnterTrial(1);
                 case NarrativeGate.A3:return TrialProgress.CanEnterTrial(2);
-                case NarrativeGate.Tower:return TrialProgress.TowerFragmentsRestored && TrialProgress.TruthRevealed && !TrialProgress.GameCompleted;
+                case NarrativeGate.Tower:return TrialProgress.HasGodNotes && TrialProgress.TowerFragmentsRestored && TrialProgress.TruthRevealed && !TrialProgress.GameCompleted;
                 case NarrativeGate.Exit:return TrialProgress.ExitKey && !TrialProgress.GameCompleted;
                 case NarrativeGate.A3Return:return TrialProgress.HasA3Fragment;
                 default:return true;

@@ -44,6 +44,8 @@ public static class InstallScriptDialogue
             sections[key].Add(line);
         }
         foreach(var p in sections)typeof(ScriptDialogueBook).GetField(p.Key).SetValue(book,p.Value.ToArray());
+        book.diary=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/BabelBlockout/Narrative/GodNotes/GodNote_01_Diary.png");
+        book.drawing=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/BabelBlockout/Narrative/GodNotes/GodNote_02_Drawing.png");
         book.primaryFont=AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/BabelBlockout/Fonts/MushinScript.asset");
         book.combiningFont=AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/BabelBlockout/Fonts/NotoScript.asset");
         if(book.primaryFont==null||book.combiningFont==null)throw new Exception("InstallScriptFonts first");

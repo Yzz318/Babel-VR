@@ -76,5 +76,7 @@ MonoBehaviour:
   - 'Here, let me send you back to where you belong, I am sure you miss your home too. '
   - 'Thank you for helping us, words will never express how grateful we are to you. '
   - See you, young traveller.
+  diary: {fileID: 2800000, guid: 532e7bf5ab5e94b4c81536a6ad2dc6c3, type: 3}
+  drawing: {fileID: 2800000, guid: 67e3b6046729d42359035689f239abf6, type: 3}
   primaryFont: {fileID: 11400000, guid: c3c6e5372fd254db195354f3886cde40, type: 2}
   combiningFont: {fileID: 11400000, guid: 74acaab518c614dd984e949daee94f40, type: 2}

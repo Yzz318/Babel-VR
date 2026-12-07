@@ -77,6 +77,7 @@ namespace BabelBlockout.Narrative
         public void Replay()
         {
             if(PortalSceneTransition.IsActive||giving)return;
+            if(role==ScriptSpeaker.God)return;
             lastSection=SelectedSection;presenter.BeginScript(book,lastSection);
         }
         public void ReplayAtTower()
@@ -87,16 +88,17 @@ namespace BabelBlockout.Narrative
         public void OnBossVictory()
         {
             if(role!=ScriptSpeaker.God||boss==null||boss.Phase!=BossPhase.Defeated||!TrialProgress.TowerFragmentsRestored||!TrialProgress.TruthRevealed)return;
-            if(TrialProgress.WorldReunited||(presenter.ScriptRunning&&presenter.ScriptSection=="god"))return;
+            if(TrialProgress.WorldReunited||presenter.ScriptRunning)return;
             TrialProgress.TryCollectFragment(TrialProgress.BossFragment);
             BeginGod();
         }
         void BeginGod()
         {
+            if(!TrialProgress.HasGodNotes||!TrialProgress.LanguageRestored||!TrialProgress.TruthRevealed)return;
             if(presence!=null)presence.SetActive(true);
             if(boss!=null)boss.enabled=false;
             if(victoryGates!=null)foreach(var gate in victoryGates)if(gate!=null)gate.enabled=false;
-            presenter.BeginScript(book,"god");
+            presenter.BeginScript(book,"offerNotes");
         }
         void Completed(string section)
         {
@@ -107,7 +109,16 @@ namespace BabelBlockout.Narrative
             else if(section=="oldEnglish"){
                 if(TrialProgress.TowerFragmentsRestored)TrialProgress.RevealTruth();
             }
-            else if(section=="god"){
+            else if(section=="tallEnglish" && role==ScriptSpeaker.Tall && TrialProgress.HasA3Fragment){
+                presenter.BeginScript(book,"receiveNotes");
+            }
+            else if(section=="receiveNotes" && role==ScriptSpeaker.Tall){
+                TrialProgress.ReceiveGodNotes();
+            }
+            else if(section=="offerNotes" && role==ScriptSpeaker.God){
+                presenter.BeginScript(book,"god");
+            }
+            else if(section=="god" && role==ScriptSpeaker.God){
                 if(!TrialProgress.ReuniteWorld())return;
                 Travel("Assets/Scenes/02_Village_Blockout.unity","BossReturn");
             }

@@ -36,7 +36,7 @@ namespace BabelBlockout.Narrative
             if(dialogue.scriptInstalled&&!dialogue.LegacyRequested){
                 targetBeacon.SetActive(next<4&&!TrialProgress.GameCompleted);
                 targetBeacon.transform.position=(next==0?actor.transform:CurrentTarget).position+Vector3.up*(next==0?.45f:1.4f);
-                if(next==4)objective.text=TrialProgress.WorldReunited?"REUNION  |  SPEAK TO THE OLD FLY":TrialProgress.TruthRevealed?"FOUR SHARDS  |  ENTER THE TOWER":"FOUR SHARDS  |  HEAR THE OLD FLY'S STORY";
+                if(next==4)objective.text=TrialProgress.WorldReunited?"REUNION  |  SPEAK TO THE OLD FLY":!TrialProgress.HasGodNotes?"FOUR SHARDS  |  GET THE ELDERS’ NOTES FROM THE TALL FLY":TrialProgress.TruthRevealed?"FOUR SHARDS  |  ENTER THE TOWER":"FOUR SHARDS  |  HEAR THE OLD FLY'S STORY";
             }
             if(TrialProgress.TruthRevealed)actor.SetGesture(NpcGesture.Point);
         }

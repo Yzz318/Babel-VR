@@ -16,7 +16,7 @@ namespace BabelBlockout.Narrative
             {
                 string text = portal.requiredGate switch
                 {
-                    NarrativeGate.Tower => allow ? "TOWER  |  ENTER THE UPPER CHAMBER" : "TOWER SEALED\nRestore four fragments. Hear the truth.",
+                    NarrativeGate.Tower => allow ? "TOWER  |  ENTER THE UPPER CHAMBER" : TrialProgress.TowerFragmentsRestored && !TrialProgress.HasGodNotes ? "TOWER SEALED\nAsk the tall fly for the elders’ notes." : "TOWER SEALED\nRestore four fragments. Hear the truth.",
                     NarrativeGate.A3Return => allow ? "RETURN TO THE COURTYARD" : "COLLECT THE FRAGMENT TO RETURN",
                     NarrativeGate.None => "RETURN TO THE COURTYARD",
                     _ => allow ? "KEY FOUND  |  HOME" : "LOCKED  |  FIND THE KEY"

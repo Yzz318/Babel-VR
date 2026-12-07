@@ -26,6 +26,8 @@ namespace BabelBlockout.Narrative
         public string RawText {get;private set;}
         public int ScriptPage {get;private set;}
         public event Action<string> ScriptCompleted;
+        bool ShowingNotes => ScriptRunning && (ScriptSection=="receiveNotes" || ScriptSection=="offerNotes");
+        GodNotePage notePage;
         ScriptDialogueBook scriptBook;
         string[] scriptPages;
         public void LegacyRequestedReset(){LegacyRequested=false;}
@@ -70,7 +72,8 @@ namespace BabelBlockout.Narrative
             bubble.transform.localPosition=homePosition;bubble.transform.localRotation=homeRotation;
         }
         void OnEnable()=>TrialProgress.ProgressChanged+=RefreshWords;
-        void OnDisable()=>TrialProgress.ProgressChanged-=RefreshWords;
+        void OnDisable(){TrialProgress.ProgressChanged-=RefreshWords;if(notePage!=null)notePage.gameObject.SetActive(false);}
+        void OnDestroy(){if(notePage!=null)Destroy(notePage.gameObject);}
         public void Show(string id)
         {
             LegacyRequested=true;ScriptMode=ScriptRunning=false;
@@ -90,22 +93,27 @@ namespace BabelBlockout.Narrative
             else if(pendingLine!=null){var next=pendingLine;Show(next);}
             else readingSeconds=0;
         }
-        public void SkipTruth(){if(ScriptMode){if(ScriptRunning&&InRange&&!PortalSceneTransition.IsActive)FinishScript();return;}if(!ReadingTruth||!InRange)return;for(int i=0;i<=5;i++)TrialProgress.MarkDialogueSeen("truth"+i);ReadingTruth=false;readingSeconds=0;TrialProgress.RevealTruth();Show("truth5");}
+        public void SkipTruth(){if(ScriptMode){if(ScriptRunning&&InRange&&!PortalSceneTransition.IsActive){if(ShowingNotes)Next();else FinishScript();}return;}if(!ReadingTruth||!InRange)return;for(int i=0;i<=5;i++)TrialProgress.MarkDialogueSeen("truth"+i);ReadingTruth=false;readingSeconds=0;TrialProgress.RevealTruth();Show("truth5");}
         void Update()
         {
             if(temporarySpeaker!=null&&viewer!=null&&Vector3.Distance(viewer.position,temporarySpeaker.position)>=distance)RestoreSpeaker();
             bool visible=viewer!=null&&speaker!=null&&!PortalSceneTransition.IsActive&&!NarrativePlayerInput.ControlsOpen&&(!scriptInstalled||LegacyRequested||(ScriptMode&&(ScriptRunning||!hideAfterScript)))&&Vector3.Distance(viewer.position,speaker.position)<distance;
             InRange=visible;
             if(bubble.activeSelf!=visible)bubble.SetActive(visible);
+            if(visible && ShowingNotes){
+                if(notePage==null)notePage=GodNotePage.Create(scriptBook.primaryFont);
+                notePage.Show(viewer,speaker,ScriptPage,RawText,ScriptPage==0?scriptBook.diary:scriptBook.drawing);
+            }
+            else if(notePage!=null)notePage.gameObject.SetActive(false);
             if(!visible)return;
             var away=bubble.transform.position-viewer.position;away.y=0;if(away.sqrMagnitude>.001f)bubble.transform.rotation=Quaternion.LookRotation(away);
             if(nextButton!=null)nextButton.SetActive(!triggerPaging&&(ReadingTruth||(ScriptMode&&ScriptRunning)));
             if(skipButton!=null)skipButton.SetActive(!triggerPaging&&(ReadingTruth||(ScriptMode&&ScriptRunning)));
             if(replayButton!=null)replayButton.SetActive(!ScriptRunning&&!ReadingTruth);
-            controls.text=triggerPaging?(ScriptRunning||ReadingTruth?"TRIGGER  |  next sentence, or wait":"REPLAY STORY  |  select the paper tab"):
+            controls.text=ShowingNotes?"TRIGGER  |  turn the page":triggerPaging?(ScriptRunning||ReadingTruth?"TRIGGER  |  next sentence, or wait":"REPLAY STORY  |  select the paper tab"):
                 ScriptMode?(ScriptRunning?"NEXT / SKIP STORY  |  select a paper tab":"REPLAY STORY  |  select the paper tab"):ReadingTruth?"NEXT / SKIP STORY  |  select a paper tab":"REPLAY / HINT  |  select the paper tab";
             if((!ScriptMode&&!Application.isFocused)||Time.timeScale<=0)return;
-            if(readingSeconds>0){readingSeconds-=Time.deltaTime;if(readingSeconds<=0)Next();}
+            if(!ShowingNotes&&readingSeconds>0){readingSeconds-=Time.deltaTime;if(readingSeconds<=0)Next();}
         }
     }
 }

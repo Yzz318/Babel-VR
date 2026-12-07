@@ -203,7 +203,21 @@ public static class VerifyScriptDialogue
         await Wait(()=>SceneManager.GetActiveScene().name=="02_Village_Blockout"&&!PortalSceneTransition.IsActive,"Painting to village",25);
         return new{passed=true,from="01_Museum_FinalRender",to=SceneManager.GetActiveScene().name,monologue=true,paintingTransition=true};
     }
-    // Standalone entry requires four prerequisite shards + truth injected in a fresh Boss Play session.
+    static async Task ReadNotes(ScriptDialogueActor actor,string section)
+    {
+        var dialogue=actor.presenter;
+        Check(dialogue.ScriptSection==section,"Expected notes before continuing: "+section);
+        for(int i=0;i<2;i++){
+            var page=Object.FindAnyObjectByType<GodNotePage>();
+            Check(page!=null && dialogue.ScriptPage==i,"Note visible: "+section+" / "+i);
+            var texture=page.GetComponent<UnityEngine.UI.RawImage>().texture;
+            Check(texture!=null && texture==(i==0?actor.book.diary:actor.book.drawing),"Correct note artwork");
+            Check(texture.width==2000 && texture.height==1414 && ((Texture2D)texture).mipmapCount==1,"Full-resolution note");
+            Capture(section+"_"+(i+1),page.transform.position,page.transform.position-page.transform.forward*1.2f,null,55);
+            dialogue.Next();await Task.Delay(80);
+        }
+    }
+    // Standalone entry requires four prerequisite shards, the notes and truth in a fresh Boss Play session.
     public static async Task<object> BossEnding()
     {
         Directory.CreateDirectory(Out);
@@ -213,6 +227,8 @@ public static class VerifyScriptDialogue
         typeof(BossChaseController).GetMethod("Defeat",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(boss,null);
         await Task.Delay(100);Check(god.presence.activeSelf&&TrialProgress.HasBossFragment&&TrialProgress.FragmentCount==5&&TrialProgress.LanguageRestored&&TrialProgress.LanguageLevel==5,"Boss victory grants fifth shard and reveals God");
         Check(!boss.enabled&&god.victoryGates.All(g=>!g.enabled),"Battle and return gates wait for God's dialogue");
+        await Near(god);await ReadNotes(god,"offerNotes");
+        Check(god.presenter.ScriptSection=="god" && god.presenter.ScriptPage==0,"God speaks after both pages");
         Text(god.presenter);Bubble(god,"God_Dialogue");
         Capture("God_Presence",god.transform.position+Vector3.up*1.8f,god.transform.position+Vector3.up*1.9f-god.presenter.bubble.transform.forward*7f,god.GetComponentsInChildren<Renderer>(true));
         states.Add(new{fragments=5,speaker="God",section=god.presenter.ScriptSection,raw=god.presenter.RawText});
@@ -228,7 +244,7 @@ public static class VerifyScriptDialogue
         Capture("Museum_Home",homeText.transform.position,homeText.transform.position-homeText.transform.forward*4,ending.completion.GetComponentsInChildren<Renderer>(true));
         PlayerView("FinalRender_Ending");
         ending.StartNewGame();await Wait(()=>!PortalSceneTransition.IsActive&&Object.FindAnyObjectByType<MuseumEnding>()!=ending,"NEW GAME",20);
-        Check(TrialProgress.FragmentCount==0&&!TrialProgress.WorldReunited&&!TrialProgress.TruthRevealed&&!TrialProgress.ExitKey&&!TrialProgress.GameCompleted,"NEW GAME clears five shards, reunion, truth, key and ending");
+        Check(TrialProgress.FragmentCount==0&&!TrialProgress.HasGodNotes&&!TrialProgress.WorldReunited&&!TrialProgress.TruthRevealed&&!TrialProgress.ExitKey&&!TrialProgress.GameCompleted,"NEW GAME clears five shards, reunion, truth, key and ending");
         return new{passed=true,bossVictory=true,godToVillage=true,oldFlyFarewell=true,home="01_Museum_FinalRender",newGameReset=true};
     }
     public static async Task<object> Main()
@@ -263,7 +279,9 @@ public static class VerifyScriptDialogue
         old=Speaker(ScriptSpeaker.OldFly);await CheckState(4);
         Check(TrialProgress.TowerFragmentsRestored&&!TrialProgress.LanguageRestored&&TrialProgress.LanguageLevel==4,"Four fragments are tower-ready, language still awaits fifth");
         old.manualSimulation=false;await Wait(()=>TrialProgress.TruthRevealed,"Previously read story unlocks tower when fourth shard arrives");old.manualSimulation=true;
+        Check(!TrialProgress.HasGodNotes&&!NarrativeAccess.Allows(NarrativeGate.Tower),"Tower waits for the notes");
         var tall=Speaker(ScriptSpeaker.Tall);await Near(tall);tall.Replay();await Task.Delay(40);Bubble(tall,"Tall_English");await Pages(tall,true);
+        await ReadNotes(tall,"receiveNotes");Check(TrialProgress.HasGodNotes,"Tall fly hands over both notes");
         await Near(old);old.Replay();await Task.Delay(40);old.presenter.SkipTruth();await Task.Delay(40);
         Check(TrialProgress.TruthRevealed&&NarrativeAccess.Allows(NarrativeGate.Tower),"Four plus read truth unlock tower before fifth");
         // Check every authored line with the same production typeface, mark features and bubble layout.
