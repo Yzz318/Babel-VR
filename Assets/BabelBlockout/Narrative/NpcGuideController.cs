@@ -81,12 +81,12 @@ namespace BabelBlockout.Narrative
         public void Lead(Vector3[] path,Transform door,float speed)
         {
             if(path==null||path.Length==0)return;
-            lead=path;leadIndex=0;leadSpeed=Mathf.Max(.5f,speed);Walking=false;
+            lead=path;leadIndex=0;leadSpeed=Mathf.Max(.5f,speed);Walking=false;wandering=false;
             if(door!=null)pointTarget=door;
         }
         public void PlaceAt(Vector3 position)
         {
-            lead=null;Walking=false;
+            lead=null;Walking=false;wandering=false;
             position.y=GroundY(position,position.y);
             transform.position=position;
             if(viewer!=null)FaceViewer(true);
@@ -114,6 +114,42 @@ namespace BabelBlockout.Narrative
             transform.position=next;
             return true;
         }
+        // Wandering: an NPC with nothing to say strolls around its spot, stopping for a nearby player or while talking.
+        public float wanderRadius=5f, wanderCloseDistance=2.5f;
+        bool wandering;
+        Vector3 home, wanderTarget;
+        float wanderPause;
+        public bool Wandering=>wandering;
+        public void Wander()
+        {
+            if(lead!=null)return;
+            wandering=true;Walking=false;home=wanderTarget=transform.position;wanderPause=Random.Range(.5f,2.5f);
+        }
+        public void StopWander(){wandering=false;}
+        void PickWanderTarget()
+        {
+            for(int i=0;i<8;i++){
+                var offset=Random.insideUnitCircle*wanderRadius;
+                var point=home+new Vector3(offset.x,0,offset.y);
+                float y=GroundY(point,float.NaN);
+                if(float.IsNaN(y)||Mathf.Abs(y-home.y)>.4f)continue;
+                point.y=y;wanderTarget=point;return;
+            }
+            wanderPause=Random.Range(1f,2f);
+        }
+        bool StepWander()
+        {
+            var toPlayer=viewer.position-transform.position;toPlayer.y=0;
+            if(Gesture==NpcGesture.Speak||toPlayer.magnitude<wanderCloseDistance)return false;
+            if(wanderPause>0){wanderPause-=Time.deltaTime;if(wanderPause<=0)PickWanderTarget();return false;}
+            var delta=wanderTarget-transform.position;delta.y=0;
+            if(delta.magnitude<.1f){wanderPause=Random.Range(2f,5f);return false;}
+            if(Physics.SphereCast(transform.position+Vector3.up*.9f,.2f,delta.normalized,out _,.45f,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore)){wanderPause=Random.Range(.5f,1.5f);wanderTarget=transform.position;return false;}
+            var next=transform.position+delta.normalized*Mathf.Min(delta.magnitude,walkSpeed*Time.deltaTime);
+            float y=GroundY(next,transform.position.y);
+            if(Mathf.Abs(y-home.y)>.4f){wanderPause=1f;wanderTarget=transform.position;return false;}
+            next.y=y;transform.position=next;return true;
+        }
         void Update()
         {
             if(viewer==null||Time.timeScale<=0)return;
@@ -126,6 +162,12 @@ namespace BabelBlockout.Narrative
                 bool moving=StepLead();
                 FaceViewer(body!=null);
                 Animate(moving?NpcGesture.ShortWalk:lead!=null?NpcGesture.Wave:Gesture);
+                return;
+            }
+            if(wandering&&!Walking){
+                bool strolling=StepWander();
+                FaceViewer(body!=null);
+                Animate(strolling?NpcGesture.ShortWalk:Gesture==NpcGesture.Point?NpcGesture.Idle:Gesture);
                 return;
             }
             var playerOffset=viewer.position-transform.position;playerOffset.y=0;

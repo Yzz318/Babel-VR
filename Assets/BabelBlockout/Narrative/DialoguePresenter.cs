@@ -17,7 +17,7 @@ namespace BabelBlockout.Narrative
         public bool scriptInstalled, hideAfterScript;
         public bool triggerPaging;
         public GameObject replayButton;
-        public bool CanAdvanceFromTrigger=>triggerPaging&&isActiveAndEnabled&&InRange&&viewer!=null&&speaker!=null&&Vector3.Distance(viewer.position,speaker.position)<distance&&bubble!=null&&bubble.activeInHierarchy&&!NarrativePlayerInput.ControlsOpen&&
+        public bool CanAdvanceFromTrigger=>triggerPaging&&isActiveAndEnabled&&InRange&&viewer!=null&&speaker!=null&&Vector3.Distance(viewer.position,speaker.position)<distance&&bubble!=null&&(bubble.activeInHierarchy||ShowingNotes)&&!NarrativePlayerInput.ControlsOpen&&
             !PortalSceneTransition.IsActive&&Time.timeScale>0&&((ScriptMode&&ScriptRunning)||ReadingTruth||(!ScriptMode&&readingSeconds>0));
         public bool LegacyRequested {get;private set;}
         public bool ScriptMode {get;private set;}
@@ -27,7 +27,6 @@ namespace BabelBlockout.Narrative
         public int ScriptPage {get;private set;}
         public event Action<string> ScriptCompleted;
         bool ShowingNotes => ScriptRunning && (ScriptSection=="receiveNotes" || ScriptSection=="offerNotes");
-        GodNotePage notePage;
         ScriptDialogueBook scriptBook;
         string[] scriptPages;
         public void LegacyRequestedReset(){LegacyRequested=false;}
@@ -40,7 +39,7 @@ namespace BabelBlockout.Narrative
         void ShowScriptPage()
         {
             RawText=scriptPages[ScriptPage];CurrentLine="script:"+ScriptSection+":"+ScriptPage;
-            subtitle.text=scriptBook.Display(RawText);readingSeconds=ShowingNotes?12f:Mathf.Clamp(RawText.Length/10f,3.5f,25f);
+            subtitle.text=scriptBook.Display(RawText);readingSeconds=ShowingNotes?20f:Mathf.Clamp(RawText.Length/10f,3.5f,25f);
             if(actor!=null)actor.SetGesture(NpcGesture.Speak);
         }
         void FinishScript()
@@ -72,8 +71,7 @@ namespace BabelBlockout.Narrative
             bubble.transform.localPosition=homePosition;bubble.transform.localRotation=homeRotation;
         }
         void OnEnable()=>TrialProgress.ProgressChanged+=RefreshWords;
-        void OnDisable(){TrialProgress.ProgressChanged-=RefreshWords;if(notePage!=null)notePage.gameObject.SetActive(false);}
-        void OnDestroy(){if(notePage!=null)Destroy(notePage.gameObject);}
+        void OnDisable()=>TrialProgress.ProgressChanged-=RefreshWords;
         public void Show(string id)
         {
             LegacyRequested=true;ScriptMode=ScriptRunning=false;
@@ -99,12 +97,11 @@ namespace BabelBlockout.Narrative
             if(temporarySpeaker!=null&&viewer!=null&&Vector3.Distance(viewer.position,temporarySpeaker.position)>=distance)RestoreSpeaker();
             bool visible=viewer!=null&&speaker!=null&&!PortalSceneTransition.IsActive&&!NarrativePlayerInput.ControlsOpen&&(!scriptInstalled||LegacyRequested||(ScriptMode&&(ScriptRunning||!hideAfterScript)))&&Vector3.Distance(viewer.position,speaker.position)<distance;
             InRange=visible;
-            if(bubble.activeSelf!=visible)bubble.SetActive(visible);
-            if(visible && ShowingNotes){
-                if(notePage==null)notePage=GodNotePage.Create(scriptBook.primaryFont);
-                notePage.Show(viewer,speaker,ScriptPage,RawText,ScriptPage==0?scriptBook.diary:scriptBook.drawing);
-            }
-            else if(notePage!=null)notePage.gameObject.SetActive(false);
+            bool showBubble=visible&&!ShowingNotes;
+            if(bubble.activeSelf!=showBubble)bubble.SetActive(showBubble);
+            // The notes are read in the left hand, so the speech bubble steps aside while a page is open.
+            if(visible && ShowingNotes)GodNotePage.Get(scriptBook.primaryFont).Read(speaker,ScriptPage,RawText,ScriptPage==0?scriptBook.diary:scriptBook.drawing,ScriptSection=="receiveNotes");
+            else if(subtitle!=null&&subtitle.font!=null)GodNotePage.KeepCarried(subtitle.font);
             if(!visible)return;
             var away=bubble.transform.position-viewer.position;away.y=0;if(away.sqrMagnitude>.001f)bubble.transform.rotation=Quaternion.LookRotation(away);
             if(nextButton!=null)nextButton.SetActive(!triggerPaging&&(ReadingTruth||(ScriptMode&&ScriptRunning)));

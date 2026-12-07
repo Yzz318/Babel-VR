@@ -18,6 +18,7 @@ namespace BabelBlockout
         public ArcheryTrial.ArcheryBow bow;
         static NarrativePlayerInput current;
         public static bool ControlsOpen=>current!=null&&current.controlsBoard!=null&&current.controlsBoard.gameObject.activeSelf;
+        public static bool LeftGripHeld=>current!=null&&current.leftGrip!=null&&current.leftGrip.IsPressed();
         public bool BoardVisible=>controlsBoard!=null&&controlsBoard.gameObject.activeSelf;
         InputAction leftTrigger,rightTrigger,leftY,leftGrip,rightGrip;
         XRBaseInteractor[] interactors;

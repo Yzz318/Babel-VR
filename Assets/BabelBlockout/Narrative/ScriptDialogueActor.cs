@@ -45,15 +45,16 @@ namespace BabelBlockout.Narrative
         void Start()
         {
             if(role==ScriptSpeaker.God&&TrialProgress.HasBossFragment&&!TrialProgress.WorldReunited)BeginGod();
-            // NPC1 greets the player back from A1, NPC2 from A3; once their words are heard they wait at the next door.
-            if(role==ScriptSpeaker.Short&&TrialProgress.HasA1Fragment&&!TrialProgress.HasA2Fragment){
-                if(!TrialProgress.DialogueSeen("script:shortEnglish:done"))MeetAtArrival(TrialProgress.A1ReturnArrivalId);
-                else StandAtDoor(NarrativeGate.A2);
-            }
-            if(role==ScriptSpeaker.Tall&&TrialProgress.HasA3Fragment){
-                if(!TrialProgress.DialogueSeen("script:tallEnglish:done"))MeetAtArrival(TrialProgress.A3ReturnArrivalId);
-                else StandAtDoor(NarrativeGate.Tower);
-            }
+            // NPC1 greets the player back from A1, NPC2 after A2 and A3. NPCs with nothing to say stroll the village.
+            // NPC2 first appears after A2.
+            if(role==ScriptSpeaker.Tall&&!TrialProgress.HasA2Fragment){gameObject.SetActive(false);return;}
+            string meet=role==ScriptSpeaker.Short&&TrialProgress.HasA1Fragment&&!TrialProgress.HasA2Fragment&&!TrialProgress.DialogueSeen("script:shortEnglish:done")?TrialProgress.A1ReturnArrivalId
+                :role==ScriptSpeaker.Tall&&!TrialProgress.HasA3Fragment&&!TrialProgress.DialogueSeen("script:tallUnknown:done")?TrialProgress.A2ReturnArrivalId
+                :role==ScriptSpeaker.Tall&&TrialProgress.HasA3Fragment&&!TrialProgress.DialogueSeen("script:tallEnglish:done")?TrialProgress.A3ReturnArrivalId:null;
+            if(meet!=null)MeetAtArrival(meet);
+            else if(role==ScriptSpeaker.Short||role==ScriptSpeaker.Tall)presenter.actor?.Wander();
+            // The old fly is busy until its story is told, and again for the reunion farewell.
+            if(role==ScriptSpeaker.OldFly&&TrialProgress.HasPoolFragment&&TrialProgress.DialogueSeen("script:oldEnglish:done")&&!TrialProgress.WorldReunited)presenter.actor?.Wander();
             if(role==ScriptSpeaker.OldFly&&poolPickup!=null){
                 bool pending=TrialProgress.DialogueSeen("script:oldUnknown:done")&&!TrialProgress.HasPoolFragment;
                 if(pending)GuideToPool();else SetPoolPickup(false);
@@ -80,11 +81,6 @@ namespace BabelBlockout.Narrative
                 return;
             }
         }
-        void StandAtDoor(NarrativeGate gate)
-        {
-            var door=Door(gate);var guide=presenter.actor;if(door==null||guide==null)return;
-            guide.PlaceAt(DoorStand(door));guide.pointTarget=door.transform;guide.SetGesture(NpcGesture.Point);
-        }
         // Walks the proven courtyard routes at the player's own walking speed.
         void LeadTo(NarrativeGate gate,params Vector3[] via)
         {
@@ -107,6 +103,7 @@ namespace BabelBlockout.Narrative
             if(role==ScriptSpeaker.Museum&&TrialProgress.GameCompleted)return;
             if(role!=ScriptSpeaker.Museum&&role!=ScriptSpeaker.Arrival&&!TrialProgress.DialogueSeen("script:arrival:done"))return;
             if(role==ScriptSpeaker.OldFly&&TrialProgress.WorldReunited&&!farewellPlaced){
+                presenter.actor?.StopWander();
                 if(farewellStand!=null)transform.position=farewellStand.position;
                 farewellPlaced=true;presenter.RestoreSpeaker();presenter.LegacyRequestedReset();
             }
@@ -160,6 +157,9 @@ namespace BabelBlockout.Narrative
             else if(section=="shortEnglish"&&role==ScriptSpeaker.Short&&TrialProgress.HasA1Fragment&&!TrialProgress.HasA2Fragment){
                 LeadTo(NarrativeGate.A2,new Vector3(-18.3f,0,.5f));
             }
+            else if(section=="tallUnknown"&&role==ScriptSpeaker.Tall&&TrialProgress.HasA2Fragment&&!TrialProgress.HasA3Fragment){
+                LeadTo(NarrativeGate.A3,new Vector3(-18.3f,0,12));
+            }
             else if(section=="tallEnglish"&&role==ScriptSpeaker.Tall&&TrialProgress.HasA3Fragment){
                 LeadTo(NarrativeGate.Tower,new Vector3(-13,0,9),new Vector3(-5,0,-.7f),new Vector3(0,0,1),new Vector3(0,7.5f,17.4f));
             }
@@ -167,7 +167,7 @@ namespace BabelBlockout.Narrative
                 TrialProgress.ReceiveGodNotes();
             }
             else if(section=="offerNotes" && role==ScriptSpeaker.God){
-                presenter.BeginScript(book,"god");
+                StartCoroutine(OfferNotesThenSpeak());
             }
             else if(section=="god" && role==ScriptSpeaker.God){
                 if(!TrialProgress.ReuniteWorld())return;
@@ -177,6 +177,14 @@ namespace BabelBlockout.Narrative
                 TrialProgress.CollectExitKey();TrialProgress.CompleteGame();
                 Travel("Assets/Scenes/01_Museum_FinalRender.unity",TrialProgress.MuseumReturnArrivalId);
             }
+        }
+        // The carried notes leave the player's hand and fly to God before he answers.
+        IEnumerator OfferNotesThenSpeak()
+        {
+            var notes=GodNotePage.Get(book.primaryFont);
+            notes.Offer(presenter.speaker!=null?presenter.speaker:transform);
+            yield return new WaitForSeconds(1.4f);
+            presenter.BeginScript(book,"god");
         }
         void GuideToPool()
         {
