@@ -52544,6 +52544,8 @@ GameObject:
   - component: {fileID: 1281178906}
   - component: {fileID: 1281178905}
   - component: {fileID: 1281178904}
+  - component: {fileID: 1281178909}
+  - component: {fileID: 1281178908}
   m_Layer: 2
   m_Name: XR Origin (XR Rig) | Quest 3
   m_TagString: Untagged
@@ -52680,6 +52682,30 @@ CharacterController:
   m_SkinWidth: 0.02
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0.84499997, z: 0}
+--- !u!114 &1281178908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281178901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5875f03e29b01438a9322bab174f7eea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BabelBlockout.MuseumTrackedHeadCollision
+--- !u!114 &1281178909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281178901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd61d56d6ef1e459480c73d58143f690, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BabelBlockout.EditorSimulatorWalking
 --- !u!1 &1282147624
 GameObject:
   m_ObjectHideFlags: 0
