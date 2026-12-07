@@ -45,6 +45,8 @@ public static class InstallLavaBodyJump
         var goal=roots.SelectMany(g=>g.GetComponentsInChildren<LavaTrialGoal>(true)).Single();
         var jump=rig.GetComponent<LavaBodyJump>();if(!jump)jump=Undo.AddComponent<LavaBodyJump>(rig.gameObject);
         jump.origin=rig;
+        // Goal platform hands the thumbstick back for the walk to the return door.
+        var goalWalk=rig.GetComponent<LavaBodyGoalWalk>();if(!goalWalk)goalWalk=Undo.AddComponent<LavaBodyGoalWalk>(rig.gameObject);goalWalk.goal=goal;EditorUtility.SetDirty(goalWalk);
         var controller=rig.GetComponent<CharacterController>();Undo.RecordObject(controller,"Preserve submillimetre platform carry");
         controller.minMoveDistance=0;EditorUtility.SetDirty(controller);
         jump.leftHand=rig.GetComponentsInChildren<Transform>(true).First(t=>t.name=="Left Controller");

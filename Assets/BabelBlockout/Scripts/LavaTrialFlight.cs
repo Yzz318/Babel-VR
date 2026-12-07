@@ -39,6 +39,7 @@ namespace BabelBlockout
 
         LavaBody.LavaBodyJump bodyJump;
         bool BodyMode => bodyJump != null && bodyJump.isActiveAndEnabled;
+        public bool BodyWalkEnabled { get; set; }
 
         XROrigin origin;
         CharacterController body;
@@ -203,13 +204,15 @@ namespace BabelBlockout
                 return;
             }
 
-            if (BodyMode) AdvanceBody(Time.deltaTime);
+            if (BodyMode) AdvanceBody(Time.deltaTime, walking);
             else Advance(walking, !waitForFlightRelease && (pressed || glideRequested), Time.deltaTime);
         }
 
-        void AdvanceBody(float dt)
+        void AdvanceBody(float dt, Vector3 walking)
         {
             var carry = StandingPlatform != null ? StandingPlatform.FrameDelta : Vector3.zero;
+            // Thumbstick walking is only routed in body mode once the goal releases it.
+            if (BodyWalkEnabled) { walking.y = 0; carry += walking; }
             var delta = bodyJump.Step(carry, dt);
             if (bodyJump.LaunchedThisFrame) JumpCount++;
             body.stepOffset = 0;
