@@ -175,6 +175,14 @@ namespace BabelBlockout.Boss
             FindSpawn(out var spawn); actor.position = spawn; SetPhase(BossPhase.Recovery);
         }
         public void EndBattle() { RestoreTranslation(); dashLine.enabled = false; paper.alert = false; paper.chasing = false; SetPhase(BossPhase.Waiting); startRing.enabled = true; }
+        // The corridor owns movement. Keep the serialized victory event and narrative phase together.
+        public void CompleteCorridor()
+        {
+            if (enabled || Phase == BossPhase.Defeated) return;
+            Phase = BossPhase.Defeated;
+            onBossDefeated.Invoke();
+        }
+
         void Defeat() { EndBattle(); SetPhase(BossPhase.Defeated); onBossDefeated.Invoke(); }
         void SetPhase(BossPhase phase) { Phase = phase; timer = 0; dashLine.enabled = phase == BossPhase.Windup; }
         void Say(string s) { if (prompt) prompt.text = s; }
