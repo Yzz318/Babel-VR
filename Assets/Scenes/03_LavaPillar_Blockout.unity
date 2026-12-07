@@ -18951,8 +18951,8 @@ MonoBehaviour:
   aimArrow: {fileID: 37091991}
   targetLabel: {fileID: 933015388}
   vignette: {fileID: 1106318038}
-  riseThreshold: 0.06
-  upwardSpeedThreshold: 0.9
+  riseThreshold: 0.04
+  upwardSpeedThreshold: 0.65
   landingCooldown: 0.4
   baselineFollowSpeed: 0.12
   aimHalfAngle: 35

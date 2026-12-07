@@ -18,7 +18,8 @@ namespace BabelBlockout.LavaBody
             foreach (var pair in saved)
             {
                 if (!pair.Key || !(pair.Key is ContinuousMoveProvider || pair.Key is EditorSimulatorWalking)) continue;
-                if (allowed) { released.Add(pair.Key); pair.Key.enabled = pair.Value; }
+                // Force on: the saved state can be "off" if the lock started during a scene-arrival fade.
+                if (allowed) { released.Add(pair.Key); pair.Key.enabled = true; }
                 else { released.Remove(pair.Key); pair.Key.enabled = false; }
             }
         }
