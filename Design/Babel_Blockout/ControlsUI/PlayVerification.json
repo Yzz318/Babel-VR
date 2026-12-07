@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "hardwareTested": false,
+  "mode": "Editor Play; simulated XR controller inputs and isolated direct scene loads",
+  "scenes": [
+    {
+      "scene": "01_Museum_FinalRender",
+      "defaultHidden": true,
+      "leftYToggle": true,
+      "noHeldRepeat": true,
+      "rightBIgnored": true,
+      "dialogueNoOverlap": true,
+      "originalContent": true,
+      "allPanelsInView": true,
+      "textInsidePaper": true,
+      "offset": "(0.000, -0.180, 1.200)"
+    },
+    {
+      "scene": "02_Village_Blockout",
+      "defaultHidden": true,
+      "leftYToggle": true,
+      "noHeldRepeat": true,
+      "rightBIgnored": true,
+      "dialogueNoOverlap": true,
+      "originalContent": true,
+      "allPanelsInView": true,
+      "textInsidePaper": true,
+      "offset": "(0.000, -0.180, 1.200)"
+    },
+    {
+      "scene": "03_LavaPillar_Blockout",
+      "defaultHidden": true,
+      "leftYToggle": true,
+      "noHeldRepeat": true,
+      "rightBIgnored": true,
+      "dialogueNoOverlap": true,
+      "originalContent": true,
+      "allPanelsInView": true,
+      "textInsidePaper": true,
+      "offset": "(0.000, -0.180, 1.200)"
+    },
+    {
+      "scene": "04_Archery_Trial",
+      "defaultHidden": true,
+      "leftYToggle": true,
+      "noHeldRepeat": true,
+      "rightBIgnored": true,
+      "dialogueNoOverlap": true,
+      "originalContent": true,
+      "allPanelsInView": true,
+      "textInsidePaper": true,
+      "offset": "(0.000, -0.180, 1.200)"
+    },
+    {
+      "scene": "05",
+      "defaultHidden": true,
+      "leftYToggle": true,
+      "noHeldRepeat": true,
+      "rightBIgnored": true,
+      "dialogueNoOverlap": true,
+      "originalContent": true,
+      "allPanelsInView": true,
+      "textInsidePaper": true,
+      "offset": "(0.000, -0.180, -1.200)"
+    },
+    {
+      "scene": "Boss",
+      "defaultHidden": true,
+      "leftYToggle": true,
+      "noHeldRepeat": true,
+      "rightBIgnored": true,
+      "dialogueNoOverlap": true,
+      "originalContent": true,
+      "allPanelsInView": true,
+      "textInsidePaper": true,
+      "offset": "(0.000, -0.180, -1.200)"
+    }
+  ]
+}

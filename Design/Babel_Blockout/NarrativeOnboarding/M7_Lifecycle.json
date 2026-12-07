@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "mode": "Actual stop/start with Editor domain reload disabled; no reset API called by this assertion",
+  "fragments": 0,
+  "domainReloadDisabled": true
+}

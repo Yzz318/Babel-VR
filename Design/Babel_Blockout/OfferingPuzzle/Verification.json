@@ -1,0 +1,26 @@
+{
+    "date": "2026-12-08 01:53",
+    "scene": "Assets/Scenes/05.unity",
+    "note": "Editor Play Mode. Placements via XRInteractionManager.SelectEnter (simulated socket selection); Pool/A1/A2 set by test fixture. Not tested on Quest.",
+    "checks": [
+        "PASS edit: puzzle installed",
+        "PASS edit: reward wired",
+        "PASS play: fixture Pool/A1/A2 (test setup, not played)",
+        "PASS initial: fragment sealed",
+        "PASS initial: line 1 readable | THE RIVER FILLS THE JAR.",
+        "PASS initial: later lines masked | *** *** ****** *** ***** *** *** *****. / *** **** **** ****** ***** *** ******. / ** ***** *** **** ****** ** *** ***** ****.",
+        "PASS wrong: counted, no progress | mistakes=1",
+        "PASS wrong: item released and sent home | (-3.81, 1.20, 0.97)",
+        "PASS fallen: item back on table | (-4.23, 1.20, -0.47)",
+        "PASS correct 1: Water | clay jar",
+        "PASS correct 2: Wheat | bread",
+        "PASS correct 3: Scribe | clay tablet",
+        "PASS correct 4: Night fire | black bowl",
+        "PASS complete: fragment unsealed",
+        "PASS complete: beams on",
+        "PASS collect: viewer within reach | (1.15, 1.65, -6.27)",
+        "PASS collect: A3 fragment collected",
+        "PASS return: gate open"
+    ],
+    "passed": true
+}

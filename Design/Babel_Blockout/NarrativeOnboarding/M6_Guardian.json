@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "mode": "Isolated Editor Play Mode; four language fragments and truth injected as explicit prerequisites, viewer poses simulated for sight/capture; key itself collected by qualified proximity pickup",
+  "warningSeconds": 1.08563662,
+  "wallBlocksSight": true,
+  "states": [
+    "Patrol",
+    "Suspicious",
+    "Chase",
+    "Search",
+    "Return"
+  ],
+  "capturedBeforeAndAfterKey": true,
+  "keyCheckpointError": 0.0
+}

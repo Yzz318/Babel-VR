@@ -1,0 +1,23 @@
+{
+  "scenes": [
+    {
+      "scene": "Assets/Scenes/01_Museum_Blockout.unity",
+      "spawn": "(0.00, 0.03, -4.20)",
+      "tracking": "Floor",
+      "cameras": 1,
+      "teleportAreas": 4
+    },
+    {
+      "scene": "Assets/Scenes/02_Village_Blockout.unity",
+      "spawn": "(0.00, 0.12, -13.50)",
+      "tracking": "Floor",
+      "cameras": 1,
+      "teleportAreas": 164
+    }
+  ],
+  "disabledOtherPlatformFeatures": [],
+  "validationNote": "Android active; OpenXR project validation returned no issues.",
+  "validation": [],
+  "androidSupported": true,
+  "profile": "Assets/Settings/Build Profiles/Quest 3 - Museum and Gardens.asset"
+}

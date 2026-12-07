@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "mode": "Continuous session; XRI select event tablets, wrong sequence recovery, actual A3 pickup, return, explicit skip, walk existing palace stair and cross tower gate",
+  "fragments": 4,
+  "truth": true
+}

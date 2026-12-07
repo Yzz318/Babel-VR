@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "realSimulatorHmdInput": true,
+  "trackedOffsetBeforeTravel": 33.789814,
+  "targetEye": "(-0.0940, 1.4300, -21.7362)",
+  "eyeAtFadeEnd": "(-0.0940, 1.4300, -21.7362)",
+  "eyeWhileHeld": "(-0.0940, 1.4300, -21.7362)",
+  "trackedOffsetAfterTravel": "(0.0000, 0.0000, 34.9779)",
+  "maxVisibleError": 1.90734863E-06,
+  "idleErrorAfterOneSecond": 1.90734863E-06,
+  "movementOnNewPress": 0.31375885,
+  "simulatorMovementRestored": true,
+  "framesAdvanced": 973,
+  "hardwareTested": false
+}

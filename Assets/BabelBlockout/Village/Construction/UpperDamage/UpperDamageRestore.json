@@ -1,0 +1,177 @@
+{
+  "backup": "Assets/BabelBlockout/Village/Construction/UpperDamage/02_Village_BeforeUpperDamage.unity",
+  "hidden": [
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-164832124-0",
+      "name": "Crown pavilion roof"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-708499571-0",
+      "name": "Crown lapis frieze"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-391180279-0",
+      "name": "Crown parapet teeth"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-375519420-0",
+      "name": "Crown parapet teeth"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-561144315-0",
+      "name": "Crown parapet teeth"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-664385643-0",
+      "name": "Crown parapet teeth"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1881103418-0",
+      "name": "Garden parapet with open spillways"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1576648110-0",
+      "name": "Arch voussoirs"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-118703939-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1485890499-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1814566973-0",
+      "name": "Flower bed stone edge"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-697581310-0",
+      "name": "Flower bed earth"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-681743462-0",
+      "name": "Dense low planting"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1531902256-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-32014891-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-955725844-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-2110900678-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1451331489-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1132419882-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-541894117-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-910407424-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-949333971-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-2097400428-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-913579440-0",
+      "name": "Cascading vine leaves"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-232810262-0",
+      "name": "Flower bed stone edge"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-354027814-0",
+      "name": "Flower bed earth"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1402148351-0",
+      "name": "Dense low planting"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1988732110-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1149262306-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1706557664-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-956863964-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-865047125-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1908016249-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-131823347-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1600826612-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-544756-0",
+      "name": "Garden blossom"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-138396948-0",
+      "name": "Cascading vine leaves"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-385518130-0",
+      "name": "Broadleaf understory plant"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1444379115-0",
+      "name": "Cascading vine leaves"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-601371115-0",
+      "name": "Broadleaf understory plant"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-1808213159-0",
+      "name": "Cascading vine leaves"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-756378327-0",
+      "name": "Broadleaf understory plant"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-32fc41e9ef401439b8e43b0ff3942fee-429160292-0",
+      "name": "Cascading vine leaves"
+    }
+  ]
+}

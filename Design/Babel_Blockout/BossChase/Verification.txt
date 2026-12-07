@@ -1,0 +1,35 @@
+PASS Boss scene active
+PASS Battle controller exists
+PASS Single Boss installation after repeat runs
+PASS All scene references assigned
+PASS Uses existing XR camera
+PASS Default battle area 2.5 x 2.5m
+PASS Eight textured double-sided paper parts and rims
+PASS Paper shader supported
+PASS Pupils have alpha-constrained tracking offsets
+PASS Translation, teleport, grab and simulator walking covered
+PASS Turning retained
+PASS Entry countdown prevents immediate attack
+PASS Standing in entry starts battle after countdown
+PASS All translation controls disabled during battle
+PASS Stationary player caught and loses exactly one chance
+PASS Catch repels Boss beyond minimum distance
+PASS Invincibility prevents repeated damage
+PASS Exhausted chances reset battle without teleport
+PASS Controls restored after loss (including initially disabled)
+PASS Leaving arena pauses pursuit and damage
+PASS Chase -> one-second warning -> locked dash
+PASS 1.05m side-step fits default room
+PASS Side-step >=1m avoids locked dash and counts once
+PASS Dash enters recovery
+PASS Six dodges defeat Boss and invoke UnityEvent once (actual=6, phase=Defeated, events=1)
+PASS Defeat effect completes without duplicate event
+PASS Controls restored after victory
+PASS Survival timer alternative invokes victory
+PASS Boss remains inside arena across all simulated steps
+PASS Spawn separation >=1.5m
+PASS Production XR origin and camera never moved by battle/tests
+PASS Editor arrow key translates simulated head space with locomotion disabled
+PASS Front screenshot saved
+Editor deterministic Play Mode; samples=2081, max boundary excursion=0
+Guardian hardware + Quest haptics/performance: NOT TESTED

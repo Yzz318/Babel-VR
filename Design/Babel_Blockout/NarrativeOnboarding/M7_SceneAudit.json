@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "profile": "Quest 3 - Museum and Gardens",
+  "scenes": [
+    "Assets/Scenes/01_Museum_Blockout.unity",
+    "Assets/Scenes/02_Village_Blockout.unity",
+    "Assets/Scenes/03_LavaPillar_Blockout.unity",
+    "Assets/Scenes/04_Archery_Trial.unity",
+    "Assets/Scenes/05_Symbol_Trial.unity",
+    "Assets/Scenes/06_Tower_Maze.unity"
+  ],
+  "results": [
+    {
+      "path": "Assets/Scenes/01_Museum_Blockout.unity",
+      "missingScripts": 0,
+      "arrivals": [
+        "MuseumStart",
+        "MuseumReturn"
+      ],
+      "guid": "bfaae9f30bf414fa080a9e9d29ed207f"
+    },
+    {
+      "path": "Assets/Scenes/02_Village_Blockout.unity",
+      "missingScripts": 0,
+      "arrivals": [
+        "",
+        "A1Return",
+        "A2Return",
+        "A3Return"
+      ],
+      "guid": "32fc41e9ef401439b8e43b0ff3942fee"
+    },
+    {
+      "path": "Assets/Scenes/03_LavaPillar_Blockout.unity",
+      "missingScripts": 0,
+      "arrivals": [
+        ""
+      ],
+      "guid": "17b7eb9f0b13b4b8c86599058ccaee65"
+    },
+    {
+      "path": "Assets/Scenes/04_Archery_Trial.unity",
+      "missingScripts": 0,
+      "arrivals": [
+        "ArcheryEntry"
+      ],
+      "guid": "a7809092f78ea439da0a16d93650b0dc"
+    },
+    {
+      "path": "Assets/Scenes/05_Symbol_Trial.unity",
+      "missingScripts": 0,
+      "arrivals": [
+        "SymbolEntry"
+      ],
+      "guid": "2b12c2c3930e0445a9892e8209eb2228"
+    },
+    {
+      "path": "Assets/Scenes/06_Tower_Maze.unity",
+      "missingScripts": 0,
+      "arrivals": [
+        "MazeEntry",
+        "MazeSafeStart",
+        "MazeKeyCheckpoint"
+      ],
+      "guid": "6bcb1f67615c4404c96cdfac3e2642cb"
+    }
+  ]
+}

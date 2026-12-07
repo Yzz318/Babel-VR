@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "mode": "Editor Play Mode; isolated state injection via internal API, not gameplay",
+  "events": 5,
+  "checks": [
+    "exact IDs",
+    "duplicate event",
+    "stable whole-word mask",
+    "monotonic vocabulary",
+    "legacy API",
+    "truth/key order",
+    "subsystem reset"
+  ]
+}

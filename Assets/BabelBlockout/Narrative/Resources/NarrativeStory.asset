@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2866f985a39142258e22f5680c13250, type: 3}
+  m_Name: NarrativeStory
+  m_EditorClassIdentifier: Assembly-CSharp::BabelBlockout.Narrative.NarrativeStory
+  requiredFragments:
+  - Pool_01
+  - A1_01
+  - A2_01
+  - A3_01
+  - Boss_01
+  words:
+  - id: YOU
+    fragment: Pool_01
+  - id: COME
+    fragment: Pool_01
+  - id: HELP
+    fragment: A1_01
+  - id: FRAGMENT
+    fragment: A1_01
+  - id: MORE
+    fragment: A1_01
+  - id: DOOR
+    fragment: A1_01
+  - id: HOME
+    fragment: A2_01
+  - id: VOICE
+    fragment: A2_01
+  - id: TOWER
+    fragment: A2_01
+  - id: GUARDIAN
+    fragment: A2_01
+  - id: HIDE
+    fragment: A2_01
+  - id: WATER
+    fragment: A2_01
+  - id: LIGHT
+    fragment: A2_01
+  lines:
+  - id: comfort
+    text: Don't be afraid. I will help you get home.
+    gesture: 1
+    seconds: 6
+  - id: pool
+    text: You can hear a little now. Come with me.
+    gesture: 5
+    seconds: 7
+  - id: a1
+    text: You found a fragment. There are more beyond that door.
+    gesture: 2
+    seconds: 8
+  - id: a2
+    text: The guardian broke our voice. Hide when you enter the tower.
+    gesture: 6
+    seconds: 9
+  - id: truth0
+    text: Don't be afraid. I will help you get home.
+    gesture: 4
+    seconds: 6
+  - id: truth1
+    text: You can finally understand me.
+    gesture: 5
+    seconds: 5
+  - id: truth2
+    text: 'The guardian broke our language.
+
+      We could no longer understand each other.'
+    gesture: 6
+    seconds: 8
+  - id: truth3
+    text: The key is inside the maze in the tower.
+    gesture: 2
+    seconds: 6
+  - id: truth4
+    text: 'Stay out of the guardian''s sight.
+
+      Find the key, then reach the frame at the top.'
+    gesture: 6
+    seconds: 9
+  - id: truth5
+    text: The frame will take you home.
+    gesture: 7
+    seconds: 6

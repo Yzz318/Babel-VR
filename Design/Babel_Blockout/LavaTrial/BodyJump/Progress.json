@@ -1,0 +1,244 @@
+{
+  "checks": [
+    {
+      "name": "Scene configuration",
+      "data": {
+        "surfaces": 11,
+        "moving": 4,
+        "translationDisabled": true,
+        "snapTurn": true
+      }
+    },
+    {
+      "name": "Fixture: prior pool fragment",
+      "data": {
+        "HasPoolFragment": true,
+        "a1RewardPreGranted": false
+      }
+    },
+    {
+      "name": "(b) crouch and nod rejected",
+      "data": {
+        "jumps": 0,
+        "baseline": 1.65
+      }
+    },
+    {
+      "name": "(f) stick, WASD, Space and legacy leap API blocked",
+      "data": {
+        "drift": 0.0,
+        "jumps": 0
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "none",
+        "glide": false,
+        "remaining": 0.55,
+        "landed": "Entry platform",
+        "eye": "(0.000, 1.685, 0.750)"
+      }
+    },
+    {
+      "name": "No target = local hop",
+      "data": {
+        "jumps": 1
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P01 | landing top 0.35m",
+        "glide": false,
+        "remaining": 0.55,
+        "landed": "none",
+        "eye": "(0.000, 0.477, 4.652)"
+      }
+    },
+    {
+      "name": "(c) far target without arms falls and fades to entry",
+      "data": {
+        "resets": 1
+      }
+    },
+    {
+      "name": "Arms close/reopen and finite glide exhausts",
+      "data": {
+        "minimum": 0.0,
+        "exhaustedStopped": true
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P01 | landing top 0.35m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(0.000, 2.033, 6.970)"
+      }
+    },
+    {
+      "name": "(a,c) same far target reached by physical hop and arm glide",
+      "data": {
+        "surface": "Landing cap | 2.2m square",
+        "jumps": 3,
+        "glideFrames": 477
+      }
+    },
+    {
+      "name": "Room-scale edge warning and walk-off reset",
+      "data": {
+        "warning": true,
+        "resets": 2
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P01 | landing top 0.35m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(0.000, 2.000, 6.970)"
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P02 | landing top 0.70m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(-0.701, 2.556, 9.098)"
+      }
+    },
+    {
+      "name": "(d) moving pillar landing and ride",
+      "data": {
+        "pillar": "P02 | landing top 0.70m",
+        "drift": 0.00089263916,
+        "travelled": 0.20331943
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P03 | landing top 1.05m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(1.500, 2.732, 11.903)"
+      }
+    },
+    {
+      "name": "(d) moving pillar landing and ride",
+      "data": {
+        "pillar": "P03 | landing top 1.05m",
+        "drift": 0.001634419,
+        "travelled": 0.459539771
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P04 | landing top 0.75m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(2.994, 2.400, 14.098)"
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P05 | landing top 1.15m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(1.192, 3.182, 16.697)"
+      }
+    },
+    {
+      "name": "(d) moving pillar landing and ride",
+      "data": {
+        "pillar": "P05 | landing top 1.15m",
+        "drift": 0.000168800354,
+        "travelled": 0.328879654
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P06 | landing top 1.45m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(-1.009, 3.100, 18.995)"
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P07 | landing top 1.05m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(-2.432, 2.700, 21.182)"
+      }
+    },
+    {
+      "name": "(d) moving pillar landing and ride",
+      "data": {
+        "pillar": "P07 | landing top 1.05m",
+        "drift": 0.0007915497,
+        "travelled": 0.433706045
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P08 | landing top 0.70m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(-1.430, 2.350, 23.584)"
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "P09 | landing top 0.40m",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Landing cap | 2.2m square",
+        "eye": "(-0.027, 2.050, 26.082)"
+      }
+    },
+    {
+      "name": "Hop",
+      "data": {
+        "target": "02 Jump route | nine separate square pillars",
+        "glide": true,
+        "remaining": 0.55,
+        "landed": "Goal platform",
+        "eye": "(-0.025, 2.032, 30.582)"
+      }
+    },
+    {
+      "name": "(e) P01–P09 and shard",
+      "data": {
+        "courseResets": 0,
+        "fragment": true
+      }
+    },
+    {
+      "name": "(e) returned to village, A2 unlocked",
+      "data": {
+        "PassedCount": 1,
+        "fragment": true
+      }
+    }
+  ]
+}

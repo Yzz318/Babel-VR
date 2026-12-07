@@ -1,0 +1,291 @@
+{
+  "passed": true,
+  "hardwareTested": false,
+  "steps": [
+    "Original rig, camera, locomotion and painting portal present",
+    "Both original official skinned meshes use the supported opaque teal, ivory-edged matte paper shader",
+    "Both official hands track controller position and rotation through extreme wrist roll and pitch",
+    "Both hands remain controller-driven when the eye moves and tilts, including a hand directly overhead",
+    "Left has measurable side depth and five digits that bend progressively with analog grip",
+    "Left near grab, fitted jar carry and release, and animated fingertip press",
+    "Right has measurable side depth and five digits that bend progressively with analog grip",
+    "Right near grab, fitted jar carry and release, and animated fingertip press",
+    "Right grip cancels active teleport aiming without picking up the prop"
+  ],
+  "trackingSamples": [
+    {
+      "hand": "Left",
+      "phase": "rest",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": -0.367908478
+    },
+    {
+      "hand": "Right",
+      "phase": "rest",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": -0.367908478
+    },
+    {
+      "hand": "Left",
+      "phase": "extreme wrist",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": -0.8602799
+    },
+    {
+      "hand": "Right",
+      "phase": "extreme wrist",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": -0.8199672
+    },
+    {
+      "hand": "Left",
+      "phase": "extreme wrist",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": -0.8621247
+    },
+    {
+      "hand": "Right",
+      "phase": "extreme wrist",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": 0.910728
+    },
+    {
+      "hand": "Left",
+      "phase": "tilted and shifted eye",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": -0.389621824
+    },
+    {
+      "hand": "Right",
+      "phase": "tilted and shifted eye",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": -0.510052
+    },
+    {
+      "hand": "Right",
+      "phase": "overhead at camera-up pole",
+      "angleError": 0.0,
+      "offsetErrorMm": 0.0,
+      "facingDot": 0.195128992
+    }
+  ],
+  "handMeasurements": [
+    {
+      "hand": "Left",
+      "thickness": {
+        "palmDepthMm": 55.13346,
+        "digitDepthsMm": [
+          23.51878,
+          22.06016,
+          22.1583023,
+          17.6928787,
+          33.5126457
+        ]
+      },
+      "curl": [
+        {
+          "input": 0.0,
+          "digitCurlDegrees": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "input": 0.33,
+          "digitCurlDegrees": [
+            41.24984,
+            39.9297562,
+            37.28989,
+            36.29982,
+            29.6997986
+          ]
+        },
+        {
+          "input": 0.66,
+          "digitCurlDegrees": [
+            82.4999542,
+            79.8598557,
+            74.57991,
+            72.59993,
+            59.4000168
+          ]
+        },
+        {
+          "input": 1.0,
+          "digitCurlDegrees": [
+            125.000008,
+            120.999969,
+            112.999969,
+            109.999962,
+            89.99996
+          ]
+        },
+        {
+          "input": 0.0,
+          "digitCurlDegrees": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "grab": {
+        "jumpMm": 11.9971437,
+        "centerErrorMm": 0.0,
+        "rotationErrorDegrees": 0.0,
+        "contact": {
+          "tipGapMm": [
+            8.42343,
+            10.4782858,
+            7.24347973,
+            5.95696545,
+            3.38672
+          ],
+          "closestSurfaceMm": [
+            0.00639325567,
+            0.348246217,
+            0.05326058,
+            0.279514283,
+            0.430103421
+          ],
+          "depthMm": [
+            0.00639325567,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tracking": {
+          "hand": "Left",
+          "phase": "holding lifted jar with rolled wrist",
+          "angleError": 0.0,
+          "offsetErrorMm": 0.0,
+          "facingDot": 0.03967762
+        }
+      }
+    },
+    {
+      "hand": "Right",
+      "thickness": {
+        "palmDepthMm": 55.13346,
+        "digitDepthsMm": [
+          23.5187817,
+          22.0601635,
+          22.15834,
+          17.6928654,
+          34.1575851
+        ]
+      },
+      "curl": [
+        {
+          "input": 0.0,
+          "digitCurlDegrees": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "input": 0.33,
+          "digitCurlDegrees": [
+            41.24984,
+            39.9297562,
+            37.28989,
+            36.29982,
+            29.6997814
+          ]
+        },
+        {
+          "input": 0.66,
+          "digitCurlDegrees": [
+            82.4999542,
+            79.8598557,
+            74.5799561,
+            72.59993,
+            59.40001
+          ]
+        },
+        {
+          "input": 1.0,
+          "digitCurlDegrees": [
+            125.000008,
+            120.999969,
+            113.0,
+            109.999962,
+            89.99994
+          ]
+        },
+        {
+          "input": 0.0,
+          "digitCurlDegrees": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "grab": {
+        "jumpMm": 11.9971437,
+        "centerErrorMm": 0.0,
+        "rotationErrorDegrees": 0.0,
+        "contact": {
+          "tipGapMm": [
+            8.423927,
+            10.4783878,
+            7.24348545,
+            5.956872,
+            3.22506881
+          ],
+          "closestSurfaceMm": [
+            0.006007733,
+            0.348198533,
+            0.0531554371,
+            0.279284567,
+            0.464105368
+          ],
+          "depthMm": [
+            0.006007733,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tracking": {
+          "hand": "Right",
+          "phase": "holding lifted jar with rolled wrist",
+          "angleError": 0.0,
+          "offsetErrorMm": 0.0,
+          "facingDot": 0.506780744
+        }
+      }
+    }
+  ],
+  "captures": [
+    "/Users/sven/first line/Design/PaperStage/HandScreenshots/paper-style-hands-rolled.png",
+    "/Users/sven/first line/Design/PaperStage/HandScreenshots/paper-style-hands.png",
+    "/Users/sven/first line/Design/PaperStage/HandScreenshots/paper-style-hands-open-and-fist.png",
+    "/Users/sven/first line/Design/PaperStage/HandScreenshots/paper-style-hands-side.png",
+    "/Users/sven/first line/Design/PaperStage/HandScreenshots/paper-style-hands-paper-detail.png",
+    "/Users/sven/first line/Design/PaperStage/HandScreenshots/paper-style-hands-jar.png",
+    "/Users/sven/first line/Design/PaperStage/HandScreenshots/paper-style-hands-poke.png"
+  ]
+}

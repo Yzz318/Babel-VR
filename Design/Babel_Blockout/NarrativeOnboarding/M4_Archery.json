@@ -1,0 +1,199 @@
+{
+  "passed": true,
+  "scene": "Assets/Scenes/04_Archery_Trial.unity",
+  "source": "Editor Play Mode with LaunchArrow projectiles and simulated player positions at the monument",
+  "preparedA1Prerequisite": false,
+  "framesAdvanced": 5542,
+  "state": {
+    "round": 3,
+    "RoundHits": 6,
+    "RequiredGlyph": -1,
+    "IsTransitioning": false,
+    "IsComplete": true,
+    "CompletedTargets": 18,
+    "ShotsFired": 21,
+    "TargetHits": 18,
+    "Bullseyes": 18,
+    "Accuracy": 0.857142866,
+    "activeArrows": 0
+  },
+  "questHardwareTested": false,
+  "steps": [
+    {
+      "check": "Retry during round two restores all 18 boards and glyphs, restarts round one, and removes all arrows",
+      "state": {
+        "round": 1,
+        "RoundHits": 0,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 0,
+        "ShotsFired": 0,
+        "TargetHits": 0,
+        "Bullseyes": 0,
+        "Accuracy": 0.0,
+        "activeArrows": 0
+      }
+    },
+    {
+      "check": "Standing at the monument before completion leaves the fragment sealed and the return portal locked"
+    },
+    {
+      "check": "First round accepts any order and a second arrow at the same board cannot score",
+      "board": "Round 1 seal 6",
+      "duplicateSettled": true,
+      "state": {
+        "round": 1,
+        "RoundHits": 1,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 1,
+        "ShotsFired": 2,
+        "TargetHits": 1,
+        "Bullseyes": 1,
+        "Accuracy": 0.5,
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "A flying arrow aimed at the next round's board is destroyed when the current round ends"
+    },
+    {
+      "check": "Six boards restore and dock before the round advances",
+      "round": 1,
+      "hits": 6,
+      "restored": [
+        "Round 1 seal 6",
+        "Round 1 seal 5",
+        "Round 1 seal 4",
+        "Round 1 seal 3",
+        "Round 1 seal 2",
+        "Round 1 seal 1"
+      ],
+      "transitionDuration": 0.952957153,
+      "state": {
+        "round": 2,
+        "RoundHits": 0,
+        "RequiredGlyph": 0,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 6,
+        "ShotsFired": 8,
+        "TargetHits": 6,
+        "Bullseyes": 6,
+        "Accuracy": 0.75,
+        "activeArrows": 0
+      }
+    },
+    {
+      "check": "Wrong glyph impact flashes red and leaves the displayed cue and progress unchanged",
+      "hitGlyph": 1,
+      "state": {
+        "round": 2,
+        "RoundHits": 0,
+        "RequiredGlyph": 0,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 6,
+        "ShotsFired": 9,
+        "TargetHits": 6,
+        "Bullseyes": 6,
+        "Accuracy": 0.6666667,
+        "activeArrows": 0
+      }
+    },
+    {
+      "check": "Six boards restore and dock before the round advances",
+      "round": 2,
+      "hits": 6,
+      "restored": [
+        "Round 2 seal 4",
+        "Round 2 seal 5",
+        "Round 2 seal 6",
+        "Round 2 seal 1",
+        "Round 2 seal 2",
+        "Round 2 seal 3"
+      ],
+      "transitionDuration": 0.943557739,
+      "state": {
+        "round": 3,
+        "RoundHits": 0,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 12,
+        "ShotsFired": 15,
+        "TargetHits": 12,
+        "Bullseyes": 12,
+        "Accuracy": 0.8,
+        "activeArrows": 0
+      }
+    },
+    {
+      "check": "Round three boards move during Play Mode",
+      "travel": [
+        {
+          "board": "Round 3 seal 1",
+          "metres": 0.313055515
+        },
+        {
+          "board": "Round 3 seal 2",
+          "metres": 0.0427902639
+        },
+        {
+          "board": "Round 3 seal 3",
+          "metres": 0.351874352
+        },
+        {
+          "board": "Round 3 seal 4",
+          "metres": 0.276427269
+        },
+        {
+          "board": "Round 3 seal 5",
+          "metres": 0.101101577
+        },
+        {
+          "board": "Round 3 seal 6",
+          "metres": 0.368145943
+        }
+      ]
+    },
+    {
+      "check": "Six boards restore and dock before the round advances",
+      "round": 3,
+      "hits": 6,
+      "restored": [
+        "Round 3 seal 6",
+        "Round 3 seal 5",
+        "Round 3 seal 4",
+        "Round 3 seal 3",
+        "Round 3 seal 2",
+        "Round 3 seal 1"
+      ],
+      "transitionDuration": 0.9550476,
+      "state": {
+        "round": 3,
+        "RoundHits": 6,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": true,
+        "CompletedTargets": 18,
+        "ShotsFired": 21,
+        "TargetHits": 18,
+        "Bullseyes": 18,
+        "Accuracy": 0.857142866,
+        "activeArrows": 0
+      }
+    },
+    {
+      "check": "The 18th hit releases the seal without collecting the distant fragment"
+    },
+    {
+      "check": "Approaching on the monument floor collects the A2 fragment and activates the return portal",
+      "a1": true,
+      "a2": true,
+      "returnPortalLit": true
+    }
+  ]
+}

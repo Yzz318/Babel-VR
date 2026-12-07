@@ -1,0 +1,218 @@
+{
+  "allPassed": true,
+  "verifiedAt": "2026-12-07T17:20:38.782026+00:00",
+  "mode": "Unity Editor Play Mode, simulated XR controller devices; no APK or Quest hardware test",
+  "recompile": {
+    "errors": 0,
+    "output": "severity\tcode\tfile\tline\tcolumn\tmessage"
+  },
+  "VerifyScriptDialogue": {
+    "passed": true,
+    "states": 19,
+    "pageChecks": 125,
+    "combiningGlyphsChecked": 1252,
+    "bothTriggerHands": true,
+    "holdRequiresRelease": true,
+    "outsideRangeRejected": true,
+    "heldBeforeReenterRejected": true,
+    "realXriManualSelectionBlocksPaging": true,
+    "releaseAfterSelectionRequiresNewPress": true,
+    "automaticAdvance": true,
+    "controlsPauseAndResume": true,
+    "a3DoorPickupAndReturn": true,
+    "newGameReset": true,
+    "scriptOriginalExceptOneYHint": true
+  },
+  "VerifyControlsUI": {
+    "edit": {
+      "passed": true,
+      "mode": "Edit",
+      "hardwareTested": false,
+      "scenes": [
+        {
+          "scene": "01_Museum_FinalRender",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "02_Village_Blockout",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "03_LavaPillar_Blockout",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "04_Archery_Trial",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "05",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "Boss",
+          "defaultHidden": true,
+          "originalContent": true
+        }
+      ]
+    },
+    "play": {
+      "passed": true,
+      "hardwareTested": false,
+      "mode": "Editor Play; simulated XR controller inputs and isolated direct scene loads",
+      "scenes": [
+        {
+          "scene": "01_Museum_FinalRender",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "02_Village_Blockout",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "03_LavaPillar_Blockout",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "04_Archery_Trial",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "05",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "offset": "(0.000, -0.180, -1.200)"
+        },
+        {
+          "scene": "Boss",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "offset": "(0.000, -0.180, -1.200)"
+        }
+      ]
+    },
+    "actualPanelCornersWithinView": true,
+    "artAndTextPreserved": true
+  },
+  "VerifyNpcCutoutRig": {
+    "passed": true,
+    "pixelChecks": 1296,
+    "maxJointGap": 0,
+    "minimumArmClearance": 0.0409994647
+  },
+  "VerifyNarrativeGuide": {
+    "passed": true,
+    "mode": "Editor component scenario: actual NPC route, blocked-path and arm animation; viewer poses and fragment prerequisites injected for isolated replay/reading checks",
+    "routeEnd": "(-1.65, 0.06, -7.28)",
+    "timedEscalationTested": true,
+    "truthViaNext": true,
+    "subtitlePausedOutOfRange": true,
+    "pauseStopsHints": true,
+    "unfocused": false,
+    "unfocusedHintClockPaused": null
+  },
+  "VerifyBossChase": {
+    "passed": true,
+    "checks": 33,
+    "samples": 2081
+  },
+  "savedState": {
+    "passed": true,
+    "playing": false,
+    "active": "Assets/Scenes/02_Village_Blockout.unity",
+    "scenes": [
+      {
+        "path": "Assets/Scenes/01_Museum_FinalRender.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "dialogues": 1,
+        "noNextSkip": true
+      },
+      {
+        "path": "Assets/Scenes/02_Village_Blockout.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "dialogues": 4,
+        "noNextSkip": true
+      },
+      {
+        "path": "Assets/Scenes/03_LavaPillar_Blockout.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "dialogues": 0,
+        "noNextSkip": true
+      },
+      {
+        "path": "Assets/Scenes/04_Archery_Trial.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "dialogues": 0,
+        "noNextSkip": true
+      },
+      {
+        "path": "Assets/Scenes/05.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "dialogues": 0,
+        "noNextSkip": true
+      },
+      {
+        "path": "Assets/Scenes/Boss.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "dialogues": 1,
+        "noNextSkip": true
+      }
+    ]
+  },
+  "sourceSHA256": "eef9ddac64fa1b9fc17cd274bd9f7618d38e7c7e8470559c04cbdc21cceffd66",
+  "originalScriptSHA256": "b95ca6ad7adaabc280ea79f3049a2ccc64085f2947e7a6cbe48452444b334009",
+  "screenshots": {
+    "arrival": "Village_Arrival_Player.png",
+    "controlsY": "Controls_Y_Open.png",
+    "oldFlyHint": "OldFly_Y_Hint.png",
+    "sixSceneControls": "../ControlsUI/*_Y_Open.png"
+  },
+  "replayPolicy": "No Replay in monologues or God. NPC Replay remains for complete story replay and is hidden during active speech; tower story replay retained.",
+  "knownOutOfScope": [
+    "Legacy AuditNarrative references missing 05_Symbol_Trial.",
+    "Existing missing-script references in Boss backdrop geometry."
+  ]
+}

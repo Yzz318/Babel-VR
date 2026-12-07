@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "scene": "Assets/Scenes/04_Archery_Trial.unity",
+  "source": "Editor Play Mode with simulated projectile collisions",
+  "framesAdvanced": 2650,
+  "questHardwareTested": false,
+  "steps": [
+    {
+      "check": "A miss hits the environment",
+      "state": {
+        "ShotsFired": 1,
+        "TargetHits": 0,
+        "Bullseyes": 0,
+        "CompletedTargets": 0,
+        "Accuracy": 0.0,
+        "IsComplete": false,
+        "rewardVisible": false,
+        "doorPosition": "(0.000, 1.550, 10.000)",
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "An out-of-order bullseye counts as a hit",
+      "state": {
+        "ShotsFired": 2,
+        "TargetHits": 1,
+        "Bullseyes": 1,
+        "CompletedTargets": 0,
+        "Accuracy": 0.5,
+        "IsComplete": false,
+        "rewardVisible": false,
+        "doorPosition": "(0.000, 1.550, 10.000)",
+        "activeArrows": 2
+      }
+    },
+    {
+      "check": "A ring hit advances the sequence",
+      "state": {
+        "ShotsFired": 3,
+        "TargetHits": 2,
+        "Bullseyes": 1,
+        "CompletedTargets": 1,
+        "Accuracy": 0.6666667,
+        "IsComplete": false,
+        "rewardVisible": false,
+        "doorPosition": "(0.000, 1.550, 10.000)",
+        "activeArrows": 3
+      }
+    },
+    {
+      "check": "A duplicate bullseye leaves progress at one",
+      "state": {
+        "ShotsFired": 4,
+        "TargetHits": 3,
+        "Bullseyes": 2,
+        "CompletedTargets": 1,
+        "Accuracy": 0.75,
+        "IsComplete": false,
+        "rewardVisible": false,
+        "doorPosition": "(0.000, 1.550, 10.000)",
+        "activeArrows": 4
+      }
+    },
+    {
+      "check": "Three ordered targets open the door and reveal the reward",
+      "state": {
+        "ShotsFired": 6,
+        "TargetHits": 5,
+        "Bullseyes": 4,
+        "CompletedTargets": 3,
+        "Accuracy": 0.8333333,
+        "IsComplete": true,
+        "rewardVisible": true,
+        "doorPosition": "(0.000, 4.850, 10.000)",
+        "activeArrows": 6
+      }
+    },
+    {
+      "check": "Retry cancels a flying arrow and resets the door and statistics",
+      "state": {
+        "ShotsFired": 0,
+        "TargetHits": 0,
+        "Bullseyes": 0,
+        "CompletedTargets": 0,
+        "Accuracy": 0.0,
+        "IsComplete": false,
+        "rewardVisible": false,
+        "doorPosition": "(0.000, 1.550, 10.000)",
+        "activeArrows": 0
+      }
+    },
+    {
+      "check": "The same shot scores in the new attempt",
+      "state": {
+        "ShotsFired": 1,
+        "TargetHits": 1,
+        "Bullseyes": 1,
+        "CompletedTargets": 1,
+        "Accuracy": 1.0,
+        "IsComplete": false,
+        "rewardVisible": false,
+        "doorPosition": "(0.000, 1.550, 10.000)",
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "Active arrow cap",
+      "attemptedShots": 48,
+      "activeArrows": 24
+    },
+    {
+      "check": "Trial clean after verification",
+      "state": {
+        "ShotsFired": 0,
+        "TargetHits": 0,
+        "Bullseyes": 0,
+        "CompletedTargets": 0,
+        "Accuracy": 0.0,
+        "IsComplete": false,
+        "rewardVisible": false,
+        "doorPosition": "(0.000, 1.550, 10.000)",
+        "activeArrows": 0
+      }
+    }
+  ]
+}

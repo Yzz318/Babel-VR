@@ -1,0 +1,1676 @@
+{
+  "passed": true,
+  "mode": "Editor Play Mode; A1/A2 prerequisite fragments and Boss Defeat injected; actual FinalRender painting, A3 door to 05 and pickup/return, tower door, God/village/MuseumReturn transitions and NEW GAME",
+  "states": [
+    {
+      "fragments": 0,
+      "speaker": "OldFly",
+      "section": "oldUnknown",
+      "raw": "s̶̬͇͊ͭͅh̵͇̝̼h̵͇͙̿̍d̝͚̍̿j̘̰ͣͩs͇̜̬͗̋̇j̴ͣ͛a̸͉̭̅͒ͧj͐̈N̶ͩͤb̧̮̹͗͐͊z͚ͣj̴͇̮͙ͤq̣l̴ͯq̴̐ͫ͗l̻̘̳ͤ̉̒w̧͉̺ͪ̽j̉h̼͊̐s̴̿̉ͨzͣ!̭̤̭ͯ!̻̰̰ͦͭ!̧̮̔͑"
+    },
+    {
+      "fragments": 0,
+      "speaker": "Short",
+      "section": "shortUnknown",
+      "raw": "H̥Ḙ͙H̍͋H͚̲̽A̦̾ͮA̔H̦!̖͔̈!͌ͣ!͎/̺͔ͥ̋&ḦW̮̬H̰̉͊DͫH̟͂"
+    },
+    {
+      "fragments": 0,
+      "speaker": "Tall",
+      "section": "tallUnknown",
+      "raw": "H̥Ḙ͙H̍͋H͚̲̽A̦̾ͮA̔H̦!̖͔̈!͌ͣ!͎/̺͔ͥ̋&ḦW̮̬H̰̉͊DͫH̟͂"
+    },
+    {
+      "fragments": 1,
+      "speaker": "OldFly",
+      "section": "oldEnglish",
+      "raw": "P̵̱ạ͔̐r-͙ Pardon me. Young traveller!"
+    },
+    {
+      "fragments": 1,
+      "speaker": "Short",
+      "section": "shortUnknown",
+      "raw": "H̥Ḙ͙H̍͋H͚̲̽A̦̾ͮA̔H̦!̖͔̈!͌ͣ!͎/̺͔ͥ̋&ḦW̮̬H̰̉͊DͫH̟͂"
+    },
+    {
+      "fragments": 1,
+      "speaker": "Tall",
+      "section": "tallUnknown",
+      "raw": "H̥Ḙ͙H̍͋H͚̲̽A̦̾ͮA̔H̦!̖͔̈!͌ͣ!͎/̺͔ͥ̋&ḦW̮̬H̰̉͊DͫH̟͂"
+    },
+    {
+      "fragments": 2,
+      "speaker": "OldFly",
+      "section": "oldEnglish",
+      "raw": "P̵̱ạ͔̐r-͙ Pardon me. Young traveller!"
+    },
+    {
+      "fragments": 2,
+      "speaker": "Short",
+      "section": "shortEnglish",
+      "raw": "Hey traveller!!???? Can you understand me now?"
+    },
+    {
+      "fragments": 2,
+      "speaker": "Tall",
+      "section": "tallUnknown",
+      "raw": "H̥Ḙ͙H̍͋H͚̲̽A̦̾ͮA̔H̦!̖͔̈!͌ͣ!͎/̺͔ͥ̋&ḦW̮̬H̰̉͊DͫH̟͂"
+    },
+    {
+      "fragments": 3,
+      "speaker": "OldFly",
+      "section": "oldEnglish",
+      "raw": "P̵̱ạ͔̐r-͙ Pardon me. Young traveller!"
+    },
+    {
+      "fragments": 3,
+      "speaker": "Short",
+      "section": "shortEnglish",
+      "raw": "Hey traveller!!???? Can you understand me now?"
+    },
+    {
+      "fragments": 3,
+      "speaker": "Tall",
+      "section": "tallUnknown",
+      "raw": "H̥Ḙ͙H̍͋H͚̲̽A̦̾ͮA̔H̦!̖͔̈!͌ͣ!͎/̺͔ͥ̋&ḦW̮̬H̰̉͊DͫH̟͂"
+    },
+    {
+      "fragments": 4,
+      "speaker": "OldFly",
+      "section": "oldEnglish",
+      "raw": "P̵̱ạ͔̐r-͙ Pardon me. Young traveller!"
+    },
+    {
+      "fragments": 4,
+      "speaker": "Short",
+      "section": "shortEnglish",
+      "raw": "Hey traveller!!???? Can you understand me now?"
+    },
+    {
+      "fragments": 4,
+      "speaker": "Tall",
+      "section": "tallEnglish",
+      "raw": "Hey you! You aren’t from around here right…"
+    },
+    {
+      "fragments": 5,
+      "speaker": "God",
+      "section": "god",
+      "raw": "I… I might have mistaken them."
+    },
+    {
+      "fragments": 5,
+      "speaker": "OldFly",
+      "section": "farewell",
+      "raw": "Young traveller! You are truly a hero to us."
+    },
+    {
+      "fragments": 5,
+      "speaker": "Short",
+      "section": "shortEnglish",
+      "raw": "Hey traveller!!???? Can you understand me now?"
+    },
+    {
+      "fragments": 5,
+      "speaker": "Tall",
+      "section": "tallEnglish",
+      "raw": "Hey you! You aren’t from around here right…"
+    }
+  ],
+  "layouts": [
+    {
+      "section": "museum",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 15,
+      "marks": 0
+    },
+    {
+      "section": "museum",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 15,
+      "marks": 0
+    },
+    {
+      "section": "museum",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 12,
+      "marks": 0
+    },
+    {
+      "section": "museum",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 27,
+      "marks": 0
+    },
+    {
+      "section": "arrival",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 11,
+      "marks": 0
+    },
+    {
+      "section": "arrival",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 11,
+      "marks": 0
+    },
+    {
+      "section": "arrival",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 15,
+      "marks": 0
+    },
+    {
+      "section": "oldUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.0,
+      "minimumBaseSize": 2.0,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 121,
+      "marks": 96
+    },
+    {
+      "section": "shortUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "tallUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "oldUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.0,
+      "minimumBaseSize": 2.0,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 121,
+      "marks": 96
+    },
+    {
+      "section": "oldUnknown",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 0.95,
+      "minimumBaseSize": 1.9,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 132,
+      "marks": 104
+    },
+    {
+      "section": "oldUnknown",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 86,
+      "marks": 65
+    },
+    {
+      "section": "oldEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 38,
+      "marks": 6
+    },
+    {
+      "section": "oldEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 38,
+      "marks": 6
+    },
+    {
+      "section": "oldEnglish",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 52,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 57,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 50,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 57,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 5,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 91,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 6,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "MushinScript",
+        "NotoScript"
+      ],
+      "characters": 75,
+      "marks": 38
+    },
+    {
+      "section": "oldEnglish",
+      "page": 7,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 26,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 8,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 58,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 9,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 40,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 10,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 128,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 11,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 83,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 12,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 97,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 13,
+      "font": "MushinScript",
+      "size": 0.85,
+      "minimumBaseSize": 1.7,
+      "baseFonts": [
+        "MushinScript",
+        "NotoScript"
+      ],
+      "characters": 111,
+      "marks": 32
+    },
+    {
+      "section": "oldEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 38,
+      "marks": 6
+    },
+    {
+      "section": "shortUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "tallUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "oldEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 38,
+      "marks": 6
+    },
+    {
+      "section": "shortEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 46,
+      "marks": 0
+    },
+    {
+      "section": "tallUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "shortEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 46,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 52,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 106,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 47,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 21,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 38,
+      "marks": 6
+    },
+    {
+      "section": "shortEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 46,
+      "marks": 0
+    },
+    {
+      "section": "tallUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "oldEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 38,
+      "marks": 6
+    },
+    {
+      "section": "shortEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 46,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 43,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 43,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 28,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 18,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 23,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 27,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 5,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 89,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 6,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 140,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 7,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 54,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 8,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 89,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 9,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 99,
+      "marks": 0
+    },
+    {
+      "section": "museum",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 15,
+      "marks": 0
+    },
+    {
+      "section": "museum",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 12,
+      "marks": 0
+    },
+    {
+      "section": "museum",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 27,
+      "marks": 0
+    },
+    {
+      "section": "arrival",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 11,
+      "marks": 0
+    },
+    {
+      "section": "arrival",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 15,
+      "marks": 0
+    },
+    {
+      "section": "oldUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.0,
+      "minimumBaseSize": 2.0,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 121,
+      "marks": 96
+    },
+    {
+      "section": "oldUnknown",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 0.95,
+      "minimumBaseSize": 1.9,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 132,
+      "marks": 104
+    },
+    {
+      "section": "oldUnknown",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 86,
+      "marks": 65
+    },
+    {
+      "section": "oldEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 38,
+      "marks": 6
+    },
+    {
+      "section": "oldEnglish",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 52,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 57,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 50,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 57,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 5,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 91,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 6,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 2.3,
+      "baseFonts": [
+        "MushinScript",
+        "NotoScript"
+      ],
+      "characters": 75,
+      "marks": 38
+    },
+    {
+      "section": "oldEnglish",
+      "page": 7,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 26,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 8,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 58,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 9,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 40,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 10,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 128,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 11,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 83,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 12,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 97,
+      "marks": 0
+    },
+    {
+      "section": "oldEnglish",
+      "page": 13,
+      "font": "MushinScript",
+      "size": 0.85,
+      "minimumBaseSize": 1.7,
+      "baseFonts": [
+        "MushinScript",
+        "NotoScript"
+      ],
+      "characters": 111,
+      "marks": 32
+    },
+    {
+      "section": "shortUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "shortUnknown",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.0,
+      "minimumBaseSize": 2.0,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 77,
+      "marks": 52
+    },
+    {
+      "section": "shortUnknown",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 0.9,
+      "minimumBaseSize": 1.8,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 63,
+      "marks": 42
+    },
+    {
+      "section": "shortEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 46,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 52,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 106,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 47,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 21,
+      "marks": 0
+    },
+    {
+      "section": "tallUnknown",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.1,
+      "minimumBaseSize": 2.2,
+      "baseFonts": [
+        "NotoScript"
+      ],
+      "characters": 49,
+      "marks": 32
+    },
+    {
+      "section": "tallUnknown",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.0,
+      "minimumBaseSize": 2.0,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 77,
+      "marks": 52
+    },
+    {
+      "section": "tallUnknown",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 0.9,
+      "minimumBaseSize": 1.8,
+      "baseFonts": [
+        "NotoScript",
+        "MushinScript"
+      ],
+      "characters": 63,
+      "marks": 42
+    },
+    {
+      "section": "tallEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 43,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 28,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 18,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 23,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 27,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 5,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 89,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 6,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 140,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 7,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 54,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 8,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 89,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 9,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 99,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 30,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 20,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 110,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 92,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 44,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 68,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 67,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 67,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 82,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 5,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 79,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 6,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 25,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 30,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 30,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 20,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 110,
+      "marks": 0
+    },
+    {
+      "section": "god",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 92,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 44,
+      "marks": 0
+    },
+    {
+      "section": "shortEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 46,
+      "marks": 0
+    },
+    {
+      "section": "tallEnglish",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 43,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 44,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 0,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 44,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 1,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 68,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 2,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 67,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 3,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 67,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 4,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 82,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 5,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 79,
+      "marks": 0
+    },
+    {
+      "section": "farewell",
+      "page": 6,
+      "font": "MushinScript",
+      "size": 1.15,
+      "minimumBaseSize": 1.15,
+      "baseFonts": [
+        "MushinScript"
+      ],
+      "characters": 25,
+      "marks": 0
+    }
+  ],
+  "combiningGlyphsChecked": 1252,
+  "minimumEyeScale": [
+    0.141938344,
+    0.09449986
+  ],
+  "triggerInputVerified": true,
+  "controlsYVerified": true,
+  "xriSelectionBlocksPaging": true,
+  "autoAdvanceVerified": true,
+  "towerOpenedAtFour": true,
+  "allFiveRestoreLanguage": true,
+  "realSceneTransitions": true,
+  "finalRenderEntryAndEnding": true,
+  "a3DoorPickupAndReturn": true,
+  "towerDoorCrossed": true,
+  "newGameReset": true,
+  "screenshots": [
+    "A3_05_Arrival.png",
+    "Controls_Y_Open.png",
+    "FinalRender_Ending.png",
+    "FinalRender_Monologue.png",
+    "God_Dialogue.png",
+    "God_Presence.png",
+    "Museum_Home.png",
+    "Museum_Monologue.png",
+    "OldFly_English.png",
+    "OldFly_Farewell.png",
+    "OldFly_Front.png",
+    "OldFly_Gibberish.png",
+    "OldFly_Y_Hint.png",
+    "Short_English.png",
+    "Short_Front.png",
+    "Short_Gibberish.png",
+    "Tall_English.png",
+    "Tall_Front.png",
+    "Tall_Gibberish.png",
+    "Village_Arrival_Monologue.png",
+    "Village_Arrival_Player.png"
+  ]
+}

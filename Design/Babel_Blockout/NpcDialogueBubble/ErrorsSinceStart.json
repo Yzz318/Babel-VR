@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "console get",
+    "parameters": {
+      "since": "102276",
+      "level": "error"
+    },
+    "result": {
+      "entries": [],
+      "cursor": 102328,
+      "session": "5b7fd7147d964f6b9f7bce9582972d29",
+      "returned": 0,
+      "dropped": false,
+      "reset": false,
+      "counts": {
+        "error": 1613,
+        "warn": 103,
+        "log": 284
+      },
+      "groundTruth": {
+        "sampledUtc": "2026-11-30T20:20:30.726019Z",
+        "ageMs": 17,
+        "compilationFailed": false,
+        "compiling": false,
+        "consoleErrors": 0,
+        "consoleWarnings": 5,
+        "consoleLogs": 9,
+        "seeded": true
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "/Users/sven/unity project/f"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

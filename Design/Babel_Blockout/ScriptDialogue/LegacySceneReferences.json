@@ -1,0 +1,189 @@
+{
+  "runtimeOrSceneMatches": 0,
+  "historicalToolReferences": [
+    {
+      "path": "AgentScripts/ApplyReferenceGalleryLighting.cs",
+      "line": 3,
+      "text": "if(root==null||root.scene.path!=\"Assets/Scenes/01_Museum_Blockout.unity\")throw new Exception(\"Open the original Museum blocking scene.\");"
+    },
+    {
+      "path": "AgentScripts/ApplyReferenceGalleryLighting.cs",
+      "line": 4,
+      "text": "string backup=UnityEditor.AssetDatabase.GenerateUniqueAssetPath(\"Assets/BabelBlockout/Backup/01_Museum_Blockout_BeforeDarkGalleryLighting.unity\");"
+    },
+    {
+      "path": "AgentScripts/VerifyPortalArrival.cs",
+      "line": 19,
+      "text": "if (!Application.isPlaying || SceneManager.GetActiveScene().name != \"01_Museum_Blockout\")"
+    },
+    {
+      "path": "AgentScripts/InspectNarrative.cs",
+      "line": 6,
+      "text": "foreach(var path in new[]{\"Assets/Scenes/01_Museum_Blockout.unity\",\"Assets/Scenes/02_Village_Blockout.unity\",\"Assets/Scenes/03_LavaPillar_Blockout.unity\"}) {"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeJourney.cs",
+      "line": 13,
+      "text": "Check(Application.isPlaying&&SceneManager.GetActiveScene().name==\"01_Museum_Blockout\"&&TrialProgress.FragmentCount==0,\"Clean museum start required\");int frame=Time.frameCount;"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeJourney.cs",
+      "line": 63,
+      "text": "if(route){exit=Object.FindAnyObjectByType<NarrativeGateController>().GetComponent<TrialDoorPortal>();await Travel(exit,\"01_Museum_Blockout\");escaped=true;}"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeJourney.cs",
+      "line": 66,
+      "text": "var painting=Object.FindAnyObjectByType<PaintingScenePortal>();await Walk(new Vector3(0,0,5.75f));await Task.Delay(1200);Check(SceneManager.GetActiveScene().name==\"01_Museum_Blockout\"&&!PortalSceneTransition.IsActive,\"Completed painting ref"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeJourney.cs",
+      "line": 72,
+      "text": "Check(Application.isPlaying&&SceneManager.GetActiveScene().name==\"01_Museum_Blockout\"&&TrialProgress.GameCompleted&&TrialProgress.ExitKey&&TrialProgress.FragmentCount==4,\"Actual maze return must already have completed\");"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeJourney.cs",
+      "line": 74,
+      "text": "body.enabled=false;xr.MoveCameraToWorldLocation(painting.GetComponent<BoxCollider>().bounds.center);body.enabled=true;await Task.Delay(1400);Check(!PortalSceneTransition.IsActive&&SceneManager.GetActiveScene().name==\"01_Museum_Blockout\",\"Co"
+    },
+    {
+      "path": "AgentScripts/CaptureDefaultXRViews.cs",
+      "line": 28,
+      "text": "foreach (var scenePath in new[]{\"Assets/Scenes/01_Museum_Blockout.unity\", \"Assets/Scenes/02_Village_Blockout.unity\"})"
+    },
+    {
+      "path": "AgentScripts/SetupQuestVR.cs",
+      "line": 31,
+      "text": "foreach(var path in new[]{\"Assets/Scenes/01_Museum_Blockout.unity\",\"Assets/Scenes/02_Village_Blockout.unity\"})"
+    },
+    {
+      "path": "AgentScripts/SetupQuestVR.cs",
+      "line": 142,
+      "text": "var others=EditorBuildSettings.scenes.Where(s=>!s.path.Contains(\"01_Museum_Blockout\")&&!s.path.Contains(\"02_Village_Blockout\"));"
+    },
+    {
+      "path": "AgentScripts/SetupQuestVR.cs",
+      "line": 143,
+      "text": "EditorBuildSettings.scenes=new[]{new EditorBuildSettingsScene(\"Assets/Scenes/01_Museum_Blockout.unity\",true),new EditorBuildSettingsScene(\"Assets/Scenes/02_Village_Blockout.unity\",true)}.Concat(others).ToArray();"
+    },
+    {
+      "path": "AgentScripts/SetupQuestVR.cs",
+      "line": 145,
+      "text": "EditorSceneManager.OpenScene(\"Assets/Scenes/01_Museum_Blockout.unity\",OpenSceneMode.Single);"
+    },
+    {
+      "path": "AgentScripts/VerifyQuestVR.cs",
+      "line": 30,
+      "text": "if(!Application.isPlaying||!SceneManager.GetActiveScene().path.Contains(\"01_Museum_Blockout\"))throw new Exception(\"Start Play in 01 first.\");"
+    },
+    {
+      "path": "AgentScripts/VerifyQuestVR.cs",
+      "line": 45,
+      "text": "while(SceneManager.GetActiveScene().path.Contains(\"01_Museum_Blockout\")&&Time.realtimeSinceStartup-started<10f)"
+    },
+    {
+      "path": "AgentScripts/RelightMuseumBlockout.cs",
+      "line": 3,
+      "text": "if(root==null||root.scene.path!=\"Assets/Scenes/01_Museum_Blockout.unity\")throw new Exception(\"Open the original museum blockout first.\");"
+    },
+    {
+      "path": "AgentScripts/RelightMuseumBlockout.cs",
+      "line": 7,
+      "text": "string backup=UnityEditor.AssetDatabase.GenerateUniqueAssetPath(\"Assets/BabelBlockout/Backup/01_Museum_Blockout_BeforeGalleryLighting.unity\");"
+    },
+    {
+      "path": "AgentScripts/BuildNarrativeRooms.cs",
+      "line": 89,
+      "text": "var exit=Portal(\"Exit painting | key required\",root,new Vector3(0,2.7f,23.7f),\"Assets/Scenes/01_Museum_Blockout.unity\",TrialProgress.MuseumReturnArrivalId,NarrativeGate.Exit);var gate=exit.gameObject.AddComponent<NarrativeGateController>();"
+    },
+    {
+      "path": "AgentScripts/BuildNarrativeRooms.cs",
+      "line": 95,
+      "text": "Init();var museum=EditorSceneManager.OpenScene(\"Assets/Scenes/01_Museum_Blockout.unity\",OpenSceneMode.Additive);SceneManager.SetActiveScene(museum);var all=museum.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<Transform>(true)"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeArrival.cs",
+      "line": 19,
+      "text": "if (!Application.isPlaying || SceneManager.GetActiveScene().name != \"01_Museum_Blockout\")"
+    },
+    {
+      "path": "AgentScripts/VerifyMap2Boss.cs",
+      "line": 19,
+      "text": "const string Map2 = \"Assets/Scenes/Map2.unity\";"
+    },
+    {
+      "path": "AgentScripts/SetupMuseumControlsUI.cs",
+      "line": 11,
+      "text": "const string ScenePath = \"Assets/Scenes/01_Museum_Blockout.unity\";"
+    },
+    {
+      "path": "AgentScripts/AuditNarrative.cs",
+      "line": 8,
+      "text": "foreach(var path in new[]{\"Assets/Scenes/01_Museum_Blockout.unity\",\"Assets/Scenes/02_Village_Blockout.unity\",\"Assets/Scenes/03_LavaPillar_Blockout.unity\",\"Assets/Scenes/04_Archery_Trial.unity\",\"Assets/Scenes/05_Symbol_Trial.unity\",\"Assets/S"
+    },
+    {
+      "path": "AgentScripts/VerifyPaintingPortalEffects.cs",
+      "line": 59,
+      "text": "if (!Application.isPlaying || !SceneManager.GetActiveScene().path.Contains(\"01_Museum_Blockout\"))"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeNewGame.cs",
+      "line": 10,
+      "text": "PortalSceneTransition.Begin(\"Assets/Scenes/01_Museum_Blockout.unity\",xr.Camera.transform,shader,.2f,.3f,null,TrialProgress.MuseumReturnArrivalId);"
+    },
+    {
+      "path": "AgentScripts/VerifyNarrativeNewGame.cs",
+      "line": 11,
+      "text": "await Wait(()=>SceneManager.GetActiveScene().name==\"01_Museum_Blockout\"&&!PortalSceneTransition.IsActive&&TrialProgress.GameCompleted,20);"
+    },
+    {
+      "path": "AgentScripts/VerifyTrackedPortalArrival.cs",
+      "line": 19,
+      "text": "if (!Application.isPlaying || SceneManager.GetActiveScene().name != \"01_Museum_Blockout\")"
+    },
+    {
+      "path": "AgentScripts/VerifyControlsUIPlay.cs",
+      "line": 20,
+      "text": "if(!Application.isPlaying || SceneManager.GetActiveScene().name!=\"01_Museum_Blockout\") throw new Exception(\"Play 01 first\");"
+    },
+    {
+      "path": "AgentScripts/CreatePaperMuseumTest.cs",
+      "line": 11,
+      "text": "public const string Source=\"Assets/Scenes/01_Museum_Blockout.unity\";"
+    },
+    {
+      "path": "AgentScripts/InstallMainlineFinalRender.cs",
+      "line": 20,
+      "text": "const string Museum=\"Assets/Scenes/01_Museum_FinalRender.unity\",Legacy=\"Assets/Scenes/01_Museum_Blockout.unity\",Village=\"Assets/Scenes/02_Village_Blockout.unity\";"
+    },
+    {
+      "path": "AgentScripts/SetupPaintingPortalEffects.cs",
+      "line": 4,
+      "text": "if (scene.path != \"Assets/Scenes/01_Museum_Blockout.unity\")"
+    },
+    {
+      "path": "AgentScripts/BuildMuseumBlockout.cs",
+      "line": 204,
+      "text": "string scenePath=UnityEditor.AssetDatabase.GenerateUniqueAssetPath(\"Assets/Scenes/01_Museum_Blockout.unity\");"
+    },
+    {
+      "path": "AgentScripts/VerifyControlsUI.cs",
+      "line": 28,
+      "text": "foreach (string name in new[]{\"01_Museum_Blockout\", \"02_Village_Blockout\", \"03_LavaPillar_Blockout\"})"
+    },
+    {
+      "path": "AgentScripts/VerifyPaperMuseumTest.cs",
+      "line": 69,
+      "text": "string sourceHash;using(var sha=System.Security.Cryptography.SHA256.Create())sourceHash=BitConverter.ToString(sha.ComputeHash(File.ReadAllBytes(\"Assets/Scenes/01_Museum_Blockout.unity\"))).Replace(\"-\",\"\").ToLowerInvariant();"
+    }
+  ],
+  "currentMainline": [
+    "01_Museum_FinalRender",
+    "02_Village_Blockout",
+    "03_LavaPillar_Blockout",
+    "04_Archery_Trial",
+    "05",
+    "Boss"
+  ],
+  "note": "Historical tools and explicit legacy XR source imports retained; current runtime and scene destinations contain no old mainline paths. Map2Entry is only a retained arrival identifier."
+}

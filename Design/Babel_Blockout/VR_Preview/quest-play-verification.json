@@ -1,0 +1,10 @@
+{
+  "wallCollisionX": -1.38,
+  "walkedThroughPainting": true,
+  "arrival": "(0.00, 0.12, -13.50)",
+  "teleportDestination": "(0.00, 7.51, 21.00)",
+  "framesAdvanced": 4748,
+  "activeCameras": 1,
+  "activeListeners": 1,
+  "hardwareTested": false
+}

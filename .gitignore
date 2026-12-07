@@ -1,0 +1,48 @@
+# Unity 產生資料夾
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+*Backup*/
+
+# IDE / 系統
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# 建置產物
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# 根目錄的大型素材（Unity 不會讀取，Assets 內已有）
+/Texture_Prefabs/
+/*.mp4
+
+# Design 只保留文字文件
+/Design/**/*.png
+/Design/**/*.jpg
+/Design/**/*.jpeg
+/Design/**/*.mp4
+/Design/**/*.mov
+/Design/**/*.psd

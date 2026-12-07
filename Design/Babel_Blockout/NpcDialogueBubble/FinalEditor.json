@@ -1,0 +1,12 @@
+{
+  "playing": false,
+  "paused": false,
+  "scenes": [
+    {
+      "path": "Assets/Scenes/01_Museum_Blockout.unity",
+      "dirty": false
+    }
+  ],
+  "reviewCameras": 0,
+  "profile": "Quest 3 - Museum and Gardens"
+}

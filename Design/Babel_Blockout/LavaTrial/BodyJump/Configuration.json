@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "mode": "Edit Mode configuration",
+  "checks": [
+    {
+      "name": "Scene configuration",
+      "data": {
+        "surfaces": 11,
+        "moving": 4,
+        "translationDisabled": true,
+        "snapTurn": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "framesAdvanced": 7176,
+  "source": "Editor Play Mode: input-driven complete route, no pillar teleports",
+  "steps": [
+    {
+      "stage": "Leap and finite glide",
+      "data": {
+        "height": 1.28169417,
+        "glided": true,
+        "jumps": 1
+      }
+    },
+    {
+      "stage": "Fall reset",
+      "data": {
+        "resets": 1,
+        "eye": "(0.000, 1.650, 0.750)"
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P01 | landing top 0.35m/Landing cap | 2.2m square",
+        "position": "(0.000, 1.195, 6.214)",
+        "leap": 2
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P02 | landing top 0.70m/Landing cap | 2.2m square",
+        "position": "(-0.691, 1.339, 9.012)",
+        "leap": 3
+      }
+    },
+    {
+      "stage": "Platform carry",
+      "data": {
+        "platform": "P02 | landing top 0.70m",
+        "relativeDrift": 0.009612322,
+        "travelled": 0.0405373871
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P03 | landing top 1.05m/Landing cap | 2.2m square",
+        "position": "(0.827, 1.895, 11.832)",
+        "leap": 4
+      }
+    },
+    {
+      "stage": "Platform carry",
+      "data": {
+        "platform": "P03 | landing top 1.05m",
+        "relativeDrift": 0.07965064,
+        "travelled": 0.27468127
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P04 | landing top 0.75m/Landing cap | 2.2m square",
+        "position": "(2.970, 1.595, 14.022)",
+        "leap": 5
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P05 | landing top 1.15m/Landing cap | 2.2m square",
+        "position": "(1.246, 2.412, 16.582)",
+        "leap": 6
+      }
+    },
+    {
+      "stage": "Platform carry",
+      "data": {
+        "platform": "P05 | landing top 1.15m",
+        "relativeDrift": 0.000874638557,
+        "travelled": 0.188271716
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P06 | landing top 1.45m/Landing cap | 2.2m square",
+        "position": "(-0.971, 2.295, 18.920)",
+        "leap": 7
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P07 | landing top 1.05m/Landing cap | 2.2m square",
+        "position": "(-3.200, 1.895, 21.147)",
+        "leap": 8
+      }
+    },
+    {
+      "stage": "Platform carry",
+      "data": {
+        "platform": "P07 | landing top 1.05m",
+        "relativeDrift": 0.0006015301,
+        "travelled": 0.488027573
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P08 | landing top 0.70m/Landing cap | 2.2m square",
+        "position": "(-1.412, 1.545, 23.527)",
+        "leap": 9
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "P09 | landing top 0.40m/Landing cap | 2.2m square",
+        "position": "(-0.019, 1.245, 26.017)",
+        "leap": 10
+      }
+    },
+    {
+      "stage": "Landed",
+      "data": {
+        "target": "02 Jump route | nine separate square pillars/Goal platform",
+        "position": "(0.000, 1.195, 30.508)",
+        "leap": 11
+      }
+    },
+    {
+      "stage": "Shard collected",
+      "data": {
+        "eye": "(0.000, 2.000, 30.508)",
+        "courseResets": 0
+      }
+    },
+    {
+      "stage": "Returned and unlocked A2",
+      "data": {
+        "arrivalError": 0.0,
+        "PassedCount": 1
+      }
+    }
+  ],
+  "questHardwareTested": false
+}

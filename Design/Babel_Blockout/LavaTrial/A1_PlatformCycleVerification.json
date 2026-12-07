@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "isolatedFixturePlacement": true,
+  "results": [
+    {
+      "platform": "P03",
+      "seconds": 8,
+      "maxRelativeDrift": 0.06018901,
+      "framesAdvanced": 1544
+    },
+    {
+      "platform": "P05",
+      "seconds": 8,
+      "maxRelativeDrift": 0.0160146952,
+      "framesAdvanced": 1664
+    },
+    {
+      "platform": "P07",
+      "seconds": 8,
+      "maxRelativeDrift": 0.06134987,
+      "framesAdvanced": 1619
+    }
+  ],
+  "questHardwareTested": false
+}

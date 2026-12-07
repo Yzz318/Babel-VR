@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "mode": "Continuous session began at the museum, physically completed pool/A1/A2/A3 and maze/key/exit; this confirmation reads the resulting completion flags and uses a simulated eye pose inside the painting trigger for the negative reentry test",
+  "GameCompleted": true,
+  "ExitKey": true,
+  "fragments": 4,
+  "reentryBlocked": true,
+  "questHardwareTested": false
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "framesAdvanced": 1470,
+  "fullCircuits": 2,
+  "maximumOrbitError": 4.915125E-07,
+  "blockedByTree": true,
+  "distanceAtCollision": 0.809829235,
+  "hardwareTested": false
+}

@@ -1,0 +1,23 @@
+{
+  "savedAt": "2026-12-01T04:08:07.616265+08:00",
+  "files": [
+    {
+      "path": "Design/Babel_Blockout/NarrativeOnboarding/README.md",
+      "sha256": "bd1181e36ec0e5bba9c518555f4d48128cf4ad1385e166f5d7cb02afb950b52c"
+    },
+    {
+      "path": "Design/Babel_Blockout/NarrativeOnboarding/驗證紀錄.md",
+      "sha256": "b71b46623b3bcb2ffc16f03a63594e3de8be554658eb40e7cc9e849d6148e663"
+    },
+    {
+      "path": "Design/Babel_Blockout/NarrativeOnboarding/交接報告.md",
+      "sha256": "e59b8ae5b5bf2b2d1aa27cdfd913d465622f2e23a5c3b9f15e877e072d039192"
+    },
+    {
+      "path": "Design/Babel_Blockout/開發對話摘要.md",
+      "sha256": "759f51d4950a470ddfbc34dccae54a0c1bb0f26effd0dee5cc768b6cb99c8704"
+    }
+  ],
+  "editorEvidence": "FinalEditor.json",
+  "sleep": "User requested system sleep after saving; sleep command is sent after this record."
+}

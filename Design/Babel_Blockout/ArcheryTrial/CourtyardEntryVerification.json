@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source": "Editor A1 prerequisite setup followed by physical A2 doorway crossing and actual scene transition",
+  "arrivalError": 0.0,
+  "IsInShootingZone": true,
+  "round": 1,
+  "targets": 18,
+  "a2NotCollected": true
+}

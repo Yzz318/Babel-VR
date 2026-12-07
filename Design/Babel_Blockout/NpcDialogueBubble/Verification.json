@@ -1,0 +1,412 @@
+{
+  "passed": true,
+  "mode": "Editor Play Mode; temporary review camera, fragment prerequisites injected; XRI selectEntered events simulated, no headset",
+  "layout": [
+    {
+      "stage": 0,
+      "id": "comfort",
+      "fontSize": 1.45,
+      "width": 2.09715962,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 0,
+      "id": "pool",
+      "fontSize": 1.45,
+      "width": 2.0246594,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 0,
+      "id": "a1",
+      "fontSize": 1.45,
+      "width": 2.05637836,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 0,
+      "id": "a2",
+      "fontSize": 1.45,
+      "width": 2.27387834,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 0,
+      "id": "truth0",
+      "fontSize": 1.45,
+      "width": 2.09715962,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 0,
+      "id": "truth1",
+      "fontSize": 1.45,
+      "width": 2.01559687,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 0,
+      "id": "truth2",
+      "fontSize": 1.45,
+      "width": 2.160597,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 0,
+      "id": "truth3",
+      "fontSize": 1.45,
+      "width": 2.17046857,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 0,
+      "id": "truth4",
+      "fontSize": 1.45,
+      "width": 2.24277449,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 0,
+      "id": "truth5",
+      "fontSize": 1.45,
+      "width": 1.91137826,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 1,
+      "id": "comfort",
+      "fontSize": 1.45,
+      "width": 2.19396639,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 1,
+      "id": "pool",
+      "fontSize": 1.45,
+      "width": 2.262971,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 1,
+      "id": "a1",
+      "fontSize": 1.45,
+      "width": 2.15318513,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 1,
+      "id": "a2",
+      "fontSize": 1.45,
+      "width": 2.27387834,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 1,
+      "id": "truth0",
+      "fontSize": 1.45,
+      "width": 2.19396639,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 1,
+      "id": "truth1",
+      "fontSize": 1.45,
+      "width": 2.11240387,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 1,
+      "id": "truth2",
+      "fontSize": 1.45,
+      "width": 2.160597,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 1,
+      "id": "truth3",
+      "fontSize": 1.45,
+      "width": 2.17046857,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 1,
+      "id": "truth4",
+      "fontSize": 1.45,
+      "width": 2.24277449,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 1,
+      "id": "truth5",
+      "fontSize": 1.45,
+      "width": 2.00818539,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 2,
+      "id": "comfort",
+      "fontSize": 1.45,
+      "width": 2.27161264,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 2,
+      "id": "pool",
+      "fontSize": 1.45,
+      "width": 2.262971,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 2,
+      "id": "a1",
+      "fontSize": 1.45,
+      "width": 2.11632037,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 2,
+      "id": "a2",
+      "fontSize": 1.45,
+      "width": 2.27387834,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 2,
+      "id": "truth0",
+      "fontSize": 1.45,
+      "width": 2.27161264,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 2,
+      "id": "truth1",
+      "fontSize": 1.45,
+      "width": 2.11240387,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 2,
+      "id": "truth2",
+      "fontSize": 1.45,
+      "width": 2.160597,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 2,
+      "id": "truth3",
+      "fontSize": 1.45,
+      "width": 2.17046857,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 2,
+      "id": "truth4",
+      "fontSize": 1.45,
+      "width": 2.24277449,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 2,
+      "id": "truth5",
+      "fontSize": 1.45,
+      "width": 2.00818539,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 3,
+      "id": "comfort",
+      "fontSize": 1.45,
+      "width": 2.27161264,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 3,
+      "id": "pool",
+      "fontSize": 1.45,
+      "width": 2.262971,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 3,
+      "id": "a1",
+      "fontSize": 1.45,
+      "width": 2.11632037,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 3,
+      "id": "a2",
+      "fontSize": 1.45,
+      "width": 2.28520656,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 3,
+      "id": "truth0",
+      "fontSize": 1.45,
+      "width": 2.27161264,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 3,
+      "id": "truth1",
+      "fontSize": 1.45,
+      "width": 2.11240387,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 3,
+      "id": "truth2",
+      "fontSize": 1.4,
+      "width": 2.25575042,
+      "height": 0.5082955,
+      "lines": 3
+    },
+    {
+      "stage": 3,
+      "id": "truth3",
+      "fontSize": 1.45,
+      "width": 2.17046857,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 3,
+      "id": "truth4",
+      "fontSize": 1.45,
+      "width": 2.24277449,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 3,
+      "id": "truth5",
+      "fontSize": 1.45,
+      "width": 2.1515348,
+      "height": 0.175482959,
+      "lines": 1
+    },
+    {
+      "stage": 4,
+      "id": "comfort",
+      "fontSize": 1.45,
+      "width": 2.135319,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 4,
+      "id": "pool",
+      "fontSize": 1.45,
+      "width": 2.18509841,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 4,
+      "id": "a1",
+      "fontSize": 1.45,
+      "width": 1.89244425,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 4,
+      "id": "a2",
+      "fontSize": 1.45,
+      "width": 2.20199347,
+      "height": 0.526448846,
+      "lines": 3
+    },
+    {
+      "stage": 4,
+      "id": "truth0",
+      "fontSize": 1.45,
+      "width": 2.135319,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 4,
+      "id": "truth1",
+      "fontSize": 1.45,
+      "width": 1.298624,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 4,
+      "id": "truth2",
+      "fontSize": 1.4,
+      "width": 1.93731225,
+      "height": 0.6777273,
+      "lines": 4
+    },
+    {
+      "stage": 4,
+      "id": "truth3",
+      "fontSize": 1.45,
+      "width": 2.24830914,
+      "height": 0.3509659,
+      "lines": 2
+    },
+    {
+      "stage": 4,
+      "id": "truth4",
+      "fontSize": 1.4,
+      "width": 2.23953128,
+      "height": 0.6777273,
+      "lines": 4
+    },
+    {
+      "stage": 4,
+      "id": "truth5",
+      "fontSize": 1.45,
+      "width": 1.96737182,
+      "height": 0.3509659,
+      "lines": 2
+    }
+  ],
+  "rangeVisibility": true,
+  "towerAnchorRestored": true,
+  "nextSelect": true,
+  "skipSelect": true,
+  "replayBindingPreserved": true,
+  "materialsSupported": true
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "scene": "01_Museum_Blockout.unity",
+    "added": 43,
+    "removed": 0,
+    "modifiedOriginal": {
+      "315845991": "--- \n+++ \n@@ -18,5 +18,6 @@\n   - {fileID: 1004186301}\n   - {fileID: 888845797}\n   - {fileID: 1647528135}\n+  - {fileID: 1501439583}\n   m_Father: {fileID: 0}\n   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n"
+    }
+  },
+  {
+    "scene": "02_Village_Blockout.unity",
+    "added": 123,
+    "removed": 0,
+    "modifiedOriginal": {
+      "1452276992": "--- \n+++ \n@@ -31,5 +31,6 @@\n   - {fileID: 1128632822}\n   - {fileID: 1593681150}\n   - {fileID: 1710960771}\n+  - {fileID: 547287215}\n   m_Father: {fileID: 0}\n   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n"
+    }
+  },
+  {
+    "scene": "03_LavaPillar_Blockout.unity",
+    "added": 0,
+    "removed": 19,
+    "modifiedOriginal": {
+      "37919595": "--- \n+++ \n@@ -13,6 +13,5 @@\n   m_Children:\n   - {fileID: 1290085720}\n   - {fileID: 354917900}\n-  - {fileID: 1430077997}\n   m_Father: {fileID: 521185985}\n   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}\n"
+    }
+  }
+]

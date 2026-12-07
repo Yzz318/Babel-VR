@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/Scenes/03_LavaPillar_Blockout.unity",
+  "pillars": 9,
+  "landingCaps": 9,
+  "missingScripts": 0,
+  "shaderErrors": [],
+  "xrCount": 1,
+  "compiled": true,
+  "gameplayAdded": false,
+  "questHardwareTested": false
+}

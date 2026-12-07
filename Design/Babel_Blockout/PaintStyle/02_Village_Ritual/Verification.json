@@ -1,0 +1,1399 @@
+{
+  "editor": "Unity 6000.6.7f1, Mac, single-eye",
+  "hardwareTested": false,
+  "compilation": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "console": {
+    "sampledUtc": "2026-12-07T08:43:10.22434Z",
+    "ageMs": 255,
+    "compilationFailed": false,
+    "compiling": false,
+    "consoleErrors": 0,
+    "consoleWarnings": 3,
+    "consoleLogs": 7,
+    "seeded": true
+  },
+  "tests": {
+    "VerifyVillageEntrance": {
+      "passed": true,
+      "framesAdvanced": 1342,
+      "gate": "(0.000, 7.480, 21.000)",
+      "walkedIntoVestibule": "(0.000, 7.480, 25.602)",
+      "teleportedIntoVestibule": "(0.000, 7.480, 29.000)",
+      "floorHit": "First planted terrace slab",
+      "bypassClear": true,
+      "activeCameras": 1,
+      "activeListeners": 1,
+      "hardwareTested": false
+    },
+    "VerifyCourtyardEntry": {
+      "passed": true,
+      "source": "Editor A1 prerequisite setup followed by physical A2 doorway crossing and actual scene transition",
+      "arrivalError": 0,
+      "IsInShootingZone": true,
+      "round": 1,
+      "targets": 15,
+      "a2NotCollected": true
+    },
+    "VerifyNarrativeGuide": {
+      "passed": true,
+      "mode": "Editor component scenario: actual NPC route, blocked-path and arm animation; viewer poses and fragment prerequisites injected for isolated replay/reading checks",
+      "routeEnd": "(-1.65, 0.06, -7.28)",
+      "timedEscalationTested": true,
+      "truthViaNext": true,
+      "subtitlePausedOutOfRange": true,
+      "pauseStopsHints": true,
+      "unfocused": false,
+      "unfocusedHintClockPaused": null
+    },
+    "DoorsAndWalk": {
+      "passed": true,
+      "steps": 1303,
+      "lowestY": -0.24999994,
+      "points": {
+        "arrival": "(-0.094, -0.220, -21.736)",
+        "pool shore": "(-0.450, 0.203, -6.750)",
+        "west pool approach": "(-5.375, 0.155, -7.795)",
+        "west pool bypass": "(-5.400, 0.050, -0.765)",
+        "stair foot": "(0.000, 0.050, 1.000)",
+        "upper stairs": "(0.000, 7.475, 17.340)",
+        "down stairs": "(0.000, 0.050, 1.000)",
+        "west plaza": "(-5.346, 0.050, -0.683)",
+        "west path": "(-8.000, 0.050, -8.800)",
+        "A1 approach": "(-16.000, 0.000, -10.800)",
+        "A1 threshold": "(-20.750, 0.197, -10.800)",
+        "Exit A1 porch": "(-18.300, 0.000, -10.800)",
+        "A2 street": "(-18.300, 0.285, 0.500)",
+        "A2 threshold": "(-20.105, 0.000, 0.500)",
+        "Exit A2 porch": "(-18.300, 0.285, 0.500)",
+        "A3 street": "(-18.300, 0.285, 11.995)",
+        "A3 threshold": "(-20.580, 0.000, 12.000)"
+      },
+      "poolPickup": true,
+      "aDoors": "A1–A3 in sequence",
+      "bDoors": "B1–B3 sealed and collidable",
+      "hardwareTested": false
+    },
+    "VerifyVillageMystery": {
+      "passed": true,
+      "progressWritesFromLighting": 0,
+      "trialStates": true,
+      "towerState": true,
+      "samples": [
+        {
+          "fragments": 0,
+          "truth": false,
+          "glyphs": 0.24,
+          "tower": 0.28,
+          "stairPath": 0.36,
+          "pool": 2.6,
+          "fog": 0.017,
+          "nextTrial": 0
+        },
+        {
+          "fragments": 1,
+          "truth": false,
+          "glyphs": 0.6,
+          "tower": 0.64,
+          "stairPath": 0.6,
+          "pool": 2.4,
+          "fog": 0.016,
+          "nextTrial": 1
+        },
+        {
+          "fragments": 2,
+          "truth": false,
+          "glyphs": 1.04,
+          "tower": 1.25,
+          "stairPath": 1.03,
+          "pool": 2.25,
+          "fog": 0.0140000144,
+          "nextTrial": 2
+        },
+        {
+          "fragments": 3,
+          "truth": false,
+          "glyphs": 1.48,
+          "tower": 1.7,
+          "stairPath": 1.22,
+          "pool": 2.1,
+          "fog": 0.0125,
+          "nextTrial": 3
+        },
+        {
+          "fragments": 4,
+          "truth": false,
+          "glyphs": 2.05,
+          "tower": 2.3,
+          "stairPath": 1.7,
+          "pool": 1.95,
+          "fog": 0.0115,
+          "nextTrial": 0
+        },
+        {
+          "fragments": 4,
+          "truth": true,
+          "glyphs": 2.9,
+          "tower": 3.75,
+          "stairPath": 3.7,
+          "pool": 1.85,
+          "fog": 0.009000003,
+          "nextTrial": 0
+        }
+      ]
+    },
+    "VerifyVillageRitual": {
+      "passed": true,
+      "progressWritesFromLighting": 0,
+      "ritualBraziers": true,
+      "crownRingProgress": true,
+      "trialStates": true,
+      "towerState": true,
+      "samples": [
+        {
+          "fragments": 0,
+          "truth": false,
+          "glyphs": 0.24,
+          "tower": 0.28,
+          "stairPath": 0.36,
+          "pool": 2.6,
+          "fog": 0.017,
+          "crownRings": 0,
+          "firelight": 0.85,
+          "nextTrial": 0
+        },
+        {
+          "fragments": 1,
+          "truth": false,
+          "glyphs": 0.6,
+          "tower": 0.64,
+          "stairPath": 0.6,
+          "pool": 2.4,
+          "fog": 0.016,
+          "crownRings": 1,
+          "firelight": 0.91,
+          "nextTrial": 1
+        },
+        {
+          "fragments": 2,
+          "truth": false,
+          "glyphs": 1.04,
+          "tower": 1.25,
+          "stairPath": 1.03,
+          "pool": 2.25,
+          "fog": 0.0140000144,
+          "crownRings": 2,
+          "firelight": 1,
+          "nextTrial": 2
+        },
+        {
+          "fragments": 3,
+          "truth": false,
+          "glyphs": 1.48,
+          "tower": 1.7,
+          "stairPath": 1.22,
+          "pool": 2.1,
+          "fog": 0.0125,
+          "crownRings": 3,
+          "firelight": 1.06,
+          "nextTrial": 3
+        },
+        {
+          "fragments": 4,
+          "truth": false,
+          "glyphs": 2.05,
+          "tower": 2.3,
+          "stairPath": 1.7,
+          "pool": 1.95,
+          "fog": 0.011500001,
+          "crownRings": 4,
+          "firelight": 1.13,
+          "nextTrial": 0
+        },
+        {
+          "fragments": 4,
+          "truth": true,
+          "glyphs": 2.9,
+          "tower": 3.75,
+          "stairPath": 3.7,
+          "pool": 1.85,
+          "fog": 0.009,
+          "crownRings": 4,
+          "firelight": 1.48,
+          "nextTrial": 0
+        }
+      ]
+    },
+    "VerifyNpcCloudBubble": {
+      "passed": true,
+      "mode": "Editor Play Mode; temporary review camera, fragment prerequisites injected; XRI selectEntered events simulated, no headset",
+      "layout": [
+        {
+          "stage": 0,
+          "id": "comfort",
+          "fontSize": 1.45,
+          "width": 2.09715962,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 0,
+          "id": "pool",
+          "fontSize": 1.45,
+          "width": 2.0246594,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 0,
+          "id": "a1",
+          "fontSize": 1.45,
+          "width": 2.05637836,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 0,
+          "id": "a2",
+          "fontSize": 1.45,
+          "width": 2.27387834,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 0,
+          "id": "truth0",
+          "fontSize": 1.45,
+          "width": 2.09715962,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 0,
+          "id": "truth1",
+          "fontSize": 1.45,
+          "width": 2.01559687,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 0,
+          "id": "truth2",
+          "fontSize": 1.45,
+          "width": 2.160597,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 0,
+          "id": "truth3",
+          "fontSize": 1.45,
+          "width": 2.17046857,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 0,
+          "id": "truth4",
+          "fontSize": 1.45,
+          "width": 2.24277449,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 0,
+          "id": "truth5",
+          "fontSize": 1.45,
+          "width": 1.91137826,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 1,
+          "id": "comfort",
+          "fontSize": 1.45,
+          "width": 2.19396639,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 1,
+          "id": "pool",
+          "fontSize": 1.45,
+          "width": 2.262971,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 1,
+          "id": "a1",
+          "fontSize": 1.45,
+          "width": 2.15318513,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 1,
+          "id": "a2",
+          "fontSize": 1.45,
+          "width": 2.27387834,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 1,
+          "id": "truth0",
+          "fontSize": 1.45,
+          "width": 2.19396639,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 1,
+          "id": "truth1",
+          "fontSize": 1.45,
+          "width": 2.11240387,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 1,
+          "id": "truth2",
+          "fontSize": 1.45,
+          "width": 2.160597,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 1,
+          "id": "truth3",
+          "fontSize": 1.45,
+          "width": 2.17046857,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 1,
+          "id": "truth4",
+          "fontSize": 1.45,
+          "width": 2.24277449,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 1,
+          "id": "truth5",
+          "fontSize": 1.45,
+          "width": 2.00818539,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 2,
+          "id": "comfort",
+          "fontSize": 1.45,
+          "width": 2.27161264,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 2,
+          "id": "pool",
+          "fontSize": 1.45,
+          "width": 2.262971,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 2,
+          "id": "a1",
+          "fontSize": 1.45,
+          "width": 2.11632037,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 2,
+          "id": "a2",
+          "fontSize": 1.45,
+          "width": 2.27387834,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 2,
+          "id": "truth0",
+          "fontSize": 1.45,
+          "width": 2.27161264,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 2,
+          "id": "truth1",
+          "fontSize": 1.45,
+          "width": 2.11240387,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 2,
+          "id": "truth2",
+          "fontSize": 1.45,
+          "width": 2.160597,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 2,
+          "id": "truth3",
+          "fontSize": 1.45,
+          "width": 2.17046857,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 2,
+          "id": "truth4",
+          "fontSize": 1.45,
+          "width": 2.24277449,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 2,
+          "id": "truth5",
+          "fontSize": 1.45,
+          "width": 2.00818539,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 3,
+          "id": "comfort",
+          "fontSize": 1.45,
+          "width": 2.27161264,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 3,
+          "id": "pool",
+          "fontSize": 1.45,
+          "width": 2.262971,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 3,
+          "id": "a1",
+          "fontSize": 1.45,
+          "width": 2.11632037,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 3,
+          "id": "a2",
+          "fontSize": 1.45,
+          "width": 2.28520656,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 3,
+          "id": "truth0",
+          "fontSize": 1.45,
+          "width": 2.27161264,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 3,
+          "id": "truth1",
+          "fontSize": 1.45,
+          "width": 2.11240387,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 3,
+          "id": "truth2",
+          "fontSize": 1.4,
+          "width": 2.25575042,
+          "height": 0.5082955,
+          "lines": 3
+        },
+        {
+          "stage": 3,
+          "id": "truth3",
+          "fontSize": 1.45,
+          "width": 2.17046857,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 3,
+          "id": "truth4",
+          "fontSize": 1.45,
+          "width": 2.24277449,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 3,
+          "id": "truth5",
+          "fontSize": 1.45,
+          "width": 2.1515348,
+          "height": 0.175482959,
+          "lines": 1
+        },
+        {
+          "stage": 4,
+          "id": "comfort",
+          "fontSize": 1.45,
+          "width": 2.135319,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 4,
+          "id": "pool",
+          "fontSize": 1.45,
+          "width": 2.18509841,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 4,
+          "id": "a1",
+          "fontSize": 1.45,
+          "width": 1.89244425,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 4,
+          "id": "a2",
+          "fontSize": 1.45,
+          "width": 2.20199347,
+          "height": 0.526448846,
+          "lines": 3
+        },
+        {
+          "stage": 4,
+          "id": "truth0",
+          "fontSize": 1.45,
+          "width": 2.135319,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 4,
+          "id": "truth1",
+          "fontSize": 1.45,
+          "width": 1.298624,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 4,
+          "id": "truth2",
+          "fontSize": 1.4,
+          "width": 1.93731225,
+          "height": 0.6777273,
+          "lines": 4
+        },
+        {
+          "stage": 4,
+          "id": "truth3",
+          "fontSize": 1.45,
+          "width": 2.24830914,
+          "height": 0.3509659,
+          "lines": 2
+        },
+        {
+          "stage": 4,
+          "id": "truth4",
+          "fontSize": 1.4,
+          "width": 2.23953128,
+          "height": 0.6777273,
+          "lines": 4
+        },
+        {
+          "stage": 4,
+          "id": "truth5",
+          "fontSize": 1.45,
+          "width": 1.96737182,
+          "height": 0.3509659,
+          "lines": 2
+        }
+      ],
+      "rangeVisibility": true,
+      "towerAnchorRestored": true,
+      "nextSelect": true,
+      "skipSelect": true,
+      "replayBindingPreserved": true,
+      "materialsSupported": true,
+      "runResult": "Passed 50 dialogue layouts across five language stages, near/far visibility, tower anchor restoration, NEXT/SKIP XRI selection and REPLAY binding. Report: /tmp/babel-ritual/npc/Verification.json"
+    },
+    "VerifyControlsUI": {
+      "passed": true,
+      "hardwareTested": false,
+      "scenes": [
+        {
+          "scene": "01_Museum_Blockout",
+          "missingScripts": 0,
+          "eye": "(0.000, 1.680, -4.200)",
+          "canvases": [
+            {
+              "name": "Museum Movement Guide",
+              "active": true,
+              "position": "(0.840, 1.100, -1.700)",
+              "distance": 2.70037,
+              "size": "(1.440, 0.621)",
+              "text": [
+                "HOW TO MOVE",
+                "X",
+                "Y",
+                "LEFT STICK",
+                "Move in the direction\nyou are facing."
+              ]
+            }
+          ]
+        },
+        {
+          "scene": "02_Village_Blockout",
+          "missingScripts": 0,
+          "eye": "(-0.094, 1.430, -21.736)",
+          "canvases": [
+            {
+              "name": "Village Controls Guide",
+              "active": true,
+              "position": "(1.326, 1.090, -18.586)",
+              "distance": 3.47195864,
+              "size": "(2.150, 1.362)",
+              "text": [
+                "Controls",
+                "X",
+                "Y",
+                "A",
+                "B",
+                "Left stick",
+                "Walk where\nyou look",
+                "Right stick",
+                "Left/right turns 45 deg\nBack turns 180 deg\nPush forward to aim\nRelease to teleport",
+                "A button",
+                "Jump",
+                "A1 lava trial only",
+                "Tap to leap\nHold to glide up to 0.55 s",
+                "Grip button",
+                "Cancel while aiming"
+              ]
+            }
+          ]
+        },
+        {
+          "scene": "03_LavaPillar_Blockout",
+          "missingScripts": 0,
+          "eye": "(0.000, 1.650, 0.750)",
+          "canvases": [
+            {
+              "name": "Shard pickup prompt",
+              "active": true,
+              "position": "(0.000, 2.510, 32.350)",
+              "distance": 31.6116982,
+              "size": "(1.720, 0.650)",
+              "text": [
+                "LANGUAGE SHARD",
+                "Step into the ring to collect"
+              ]
+            },
+            {
+              "name": "Shard restored and return prompt",
+              "active": false,
+              "position": "(0.000, 2.510, 32.350)",
+              "distance": 31.6116982,
+              "size": "(1.880, 0.650)",
+              "text": [
+                "SHARD RESTORED",
+                "Walk through the return portal"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "viewStats": {
+    "01_Arrival": {
+      "mystery": {
+        "name": "01_Arrival",
+        "batches": 0,
+        "submittedBatches": 617,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 617,
+        "draws": 617,
+        "setPass": 52,
+        "triangles": 185331,
+        "vertices": 373506,
+        "visibleLights": 14,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 91,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "01_Arrival",
+        "batches": 0,
+        "submittedBatches": 603,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 603,
+        "draws": 603,
+        "setPass": 63,
+        "triangles": 184501,
+        "vertices": 374849,
+        "visibleLights": 8,
+        "realtime": 8,
+        "shadowLights": 1,
+        "shadowCasters": 97,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "02_Pool_and_Stairs": {
+      "mystery": {
+        "name": "02_Pool_and_Stairs",
+        "batches": 0,
+        "submittedBatches": 504,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 504,
+        "draws": 504,
+        "setPass": 35,
+        "triangles": 148313,
+        "vertices": 339206,
+        "visibleLights": 11,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 85,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "02_Pool_and_Stairs",
+        "batches": 0,
+        "submittedBatches": 493,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 493,
+        "draws": 493,
+        "setPass": 47,
+        "triangles": 147997,
+        "vertices": 341167,
+        "visibleLights": 8,
+        "realtime": 8,
+        "shadowLights": 1,
+        "shadowCasters": 96,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "06_Progress_0": {
+      "mystery": {
+        "name": "06_Progress_0",
+        "batches": 0,
+        "submittedBatches": 644,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 644,
+        "draws": 644,
+        "setPass": 52,
+        "triangles": 187281,
+        "vertices": 378229,
+        "visibleLights": 15,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 104,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "06_Progress_0",
+        "batches": 0,
+        "submittedBatches": 623,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 623,
+        "draws": 623,
+        "setPass": 63,
+        "triangles": 185051,
+        "vertices": 378533,
+        "visibleLights": 8,
+        "realtime": 8,
+        "shadowLights": 1,
+        "shadowCasters": 107,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "05_Upper_Garden_Construction": {
+      "mystery": {
+        "name": "05_Upper_Garden_Construction",
+        "batches": 0,
+        "submittedBatches": 162,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 162,
+        "draws": 162,
+        "setPass": 22,
+        "triangles": 163161,
+        "vertices": 354744,
+        "visibleLights": 2,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 47,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "05_Upper_Garden_Construction",
+        "batches": 0,
+        "submittedBatches": 157,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 157,
+        "draws": 157,
+        "setPass": 22,
+        "triangles": 164549,
+        "vertices": 359107,
+        "visibleLights": 4,
+        "realtime": 8,
+        "shadowLights": 1,
+        "shadowCasters": 50,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "03a_West_Trial_Doors": {
+      "mystery": {
+        "name": "03a_West_Trial_Doors",
+        "batches": 0,
+        "submittedBatches": 129,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 129,
+        "draws": 129,
+        "setPass": 28,
+        "triangles": 34375,
+        "vertices": 80584,
+        "visibleLights": 4,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 49,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "03a_West_Trial_Doors",
+        "batches": 0,
+        "submittedBatches": 192,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 192,
+        "draws": 192,
+        "setPass": 29,
+        "triangles": 57273,
+        "vertices": 129119,
+        "visibleLights": 3,
+        "realtime": 9,
+        "shadowLights": 1,
+        "shadowCasters": 113,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "03b_East_Trial_Doors": {
+      "mystery": {
+        "name": "03b_East_Trial_Doors",
+        "batches": 0,
+        "submittedBatches": 149,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 149,
+        "draws": 149,
+        "setPass": 25,
+        "triangles": 27029,
+        "vertices": 66488,
+        "visibleLights": 4,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 61,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "03b_East_Trial_Doors",
+        "batches": 0,
+        "submittedBatches": 146,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 146,
+        "draws": 146,
+        "setPass": 24,
+        "triangles": 26861,
+        "vertices": 66383,
+        "visibleLights": 1,
+        "realtime": 9,
+        "shadowLights": 1,
+        "shadowCasters": 61,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "03c_A1_Awakened": {
+      "mystery": {
+        "name": "03c_A1_Awakened",
+        "batches": 0,
+        "submittedBatches": 55,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 55,
+        "draws": 55,
+        "setPass": 21,
+        "triangles": 5827,
+        "vertices": 12990,
+        "visibleLights": 2,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 20,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "03c_A1_Awakened",
+        "batches": 0,
+        "submittedBatches": 57,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 57,
+        "draws": 57,
+        "setPass": 21,
+        "triangles": 5837,
+        "vertices": 13087,
+        "visibleLights": 2,
+        "realtime": 9,
+        "shadowLights": 1,
+        "shadowCasters": 20,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "07_Progress_2": {
+      "mystery": {
+        "name": "07_Progress_2",
+        "batches": 0,
+        "submittedBatches": 645,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 645,
+        "draws": 645,
+        "setPass": 57,
+        "triangles": 187627,
+        "vertices": 378817,
+        "visibleLights": 15,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 104,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "07_Progress_2",
+        "batches": 0,
+        "submittedBatches": 627,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 627,
+        "draws": 627,
+        "setPass": 68,
+        "triangles": 185507,
+        "vertices": 379341,
+        "visibleLights": 9,
+        "realtime": 9,
+        "shadowLights": 1,
+        "shadowCasters": 107,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "03d_A2_Awakened": {
+      "mystery": {
+        "name": "03d_A2_Awakened",
+        "batches": 0,
+        "submittedBatches": 72,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 72,
+        "draws": 72,
+        "setPass": 25,
+        "triangles": 10705,
+        "vertices": 25716,
+        "visibleLights": 2,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 33,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "03d_A2_Awakened",
+        "batches": 0,
+        "submittedBatches": 76,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 76,
+        "draws": 76,
+        "setPass": 25,
+        "triangles": 10737,
+        "vertices": 25857,
+        "visibleLights": 2,
+        "realtime": 9,
+        "shadowLights": 1,
+        "shadowCasters": 35,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "03e_A3_Awakened": {
+      "mystery": {
+        "name": "03e_A3_Awakened",
+        "batches": 0,
+        "submittedBatches": 74,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 74,
+        "draws": 74,
+        "setPass": 24,
+        "triangles": 28581,
+        "vertices": 68520,
+        "visibleLights": 2,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 34,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "03e_A3_Awakened",
+        "batches": 0,
+        "submittedBatches": 87,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 87,
+        "draws": 87,
+        "setPass": 24,
+        "triangles": 29643,
+        "vertices": 70649,
+        "visibleLights": 2,
+        "realtime": 9,
+        "shadowLights": 1,
+        "shadowCasters": 45,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "04_NPC_Cloud": {
+      "mystery": {
+        "name": "04_NPC_Cloud",
+        "batches": 0,
+        "submittedBatches": 508,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 508,
+        "draws": 508,
+        "setPass": 40,
+        "triangles": 144184,
+        "vertices": 328027,
+        "visibleLights": 13,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 76,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "04_NPC_Cloud",
+        "batches": 0,
+        "submittedBatches": 512,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 512,
+        "draws": 512,
+        "setPass": 54,
+        "triangles": 144224,
+        "vertices": 330368,
+        "visibleLights": 8,
+        "realtime": 8,
+        "shadowLights": 1,
+        "shadowCasters": 91,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "08_Progress_4_Truth": {
+      "mystery": {
+        "name": "08_Progress_4_Truth",
+        "batches": 0,
+        "submittedBatches": 642,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 642,
+        "draws": 642,
+        "setPass": 52,
+        "triangles": 187365,
+        "vertices": 378397,
+        "visibleLights": 15,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 104,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "08_Progress_4_Truth",
+        "batches": 0,
+        "submittedBatches": 621,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 621,
+        "draws": 621,
+        "setPass": 62,
+        "triangles": 185179,
+        "vertices": 378789,
+        "visibleLights": 8,
+        "realtime": 8,
+        "shadowLights": 1,
+        "shadowCasters": 107,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    },
+    "09_Arrival_Truth": {
+      "mystery": {
+        "name": "09_Arrival_Truth",
+        "batches": 0,
+        "submittedBatches": 614,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 614,
+        "draws": 614,
+        "setPass": 52,
+        "triangles": 185403,
+        "vertices": 373650,
+        "visibleLights": 14,
+        "realtime": 16,
+        "shadowLights": 1,
+        "shadowCasters": 91,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      },
+      "ritual": {
+        "name": "09_Arrival_Truth",
+        "batches": 0,
+        "submittedBatches": 600,
+        "lightBudget": 3,
+        "shadowDistance": 16,
+        "profilerDraws": 600,
+        "draws": 600,
+        "setPass": 62,
+        "triangles": 184623,
+        "vertices": 375093,
+        "visibleLights": 8,
+        "realtime": 8,
+        "shadowLights": 1,
+        "shadowCasters": 97,
+        "srpDraws": 0,
+        "screen": "1558x663"
+      }
+    }
+  },
+  "additionalRitualViews": {
+    "10_Procession_Truth": {
+      "name": "10_Procession_Truth",
+      "batches": 0,
+      "submittedBatches": 504,
+      "lightBudget": 3,
+      "shadowDistance": 16,
+      "profilerDraws": 504,
+      "draws": 504,
+      "setPass": 47,
+      "triangles": 149913,
+      "vertices": 345007,
+      "visibleLights": 8,
+      "realtime": 8,
+      "shadowLights": 1,
+      "shadowCasters": 101,
+      "srpDraws": 0,
+      "screen": "1558x663"
+    }
+  },
+  "peakCapturedDrawCalls": 627,
+  "totalRealtimeLights": {
+    "mystery": 16,
+    "ritualFixtures": 11,
+    "ritualPeakEnabled": 9
+  },
+  "sweep": {
+    "0": {
+      "samples": 48,
+      "draws": 567,
+      "worst": "(0.00, 1.65, -19.50) yaw 0",
+      "fov": 60,
+      "screen": "1558x663"
+    },
+    "2": {
+      "samples": 48,
+      "draws": 562,
+      "worst": "(0.00, 1.65, -19.50) yaw 0",
+      "fov": 60,
+      "screen": "1558x663"
+    },
+    "truth": {
+      "samples": 48,
+      "draws": 573,
+      "worst": "(0.00, 1.65, -19.50) yaw 0",
+      "fov": 60,
+      "screen": "1558x663"
+    }
+  },
+  "optimizer": {
+    "dryRun": true,
+    "merged": 1916,
+    "chunks": 136,
+    "shaderCompatibility": [
+      {
+        "shader": "Babel/Art/Combined Painted Paper",
+        "materials": 5,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Babel/Art/Painted Paper",
+        "materials": 26,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Babel/Art/Paper Water",
+        "materials": 2,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Babel/Guiding Amber Glow",
+        "materials": 1,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Babel/Village/Mystery Accents",
+        "materials": 9,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Babel/Village/Ritual Light",
+        "materials": 7,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "BabelBlockout/Trial Door Seal",
+        "materials": 1,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Legacy Shaders/Particles/Alpha Blended Premultiply",
+        "materials": 1,
+        "compatible": false,
+        "issue": "Material property is found in another cbuffer than \"UnityPerMaterial\" (_MainTex_ST)"
+      },
+      {
+        "shader": "Shader Graphs/Unlit_Fresnel",
+        "materials": 1,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "TextMeshPro/Distance Field",
+        "materials": 1,
+        "compatible": false,
+        "issue": "Material property is found in another cbuffer than \"UnityPerMaterial\" (_FaceUVSpeedX)"
+      },
+      {
+        "shader": "UI/Default",
+        "materials": 1,
+        "compatible": false,
+        "issue": "Material property is found in another cbuffer than \"UnityPerMaterial\" (_XRMotionVectorsPass)"
+      },
+      {
+        "shader": "Universal Render Pipeline/Lit",
+        "materials": 7,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Universal Render Pipeline/Particles/Unlit",
+        "materials": 1,
+        "compatible": true,
+        "issue": null
+      },
+      {
+        "shader": "Universal Render Pipeline/Unlit",
+        "materials": 5,
+        "compatible": true,
+        "issue": null
+      }
+    ]
+  },
+  "scene": {
+    "path": "Assets/Scenes/02_Village_Blockout.unity",
+    "dirty": false,
+    "playing": false,
+    "loadedScenes": 1,
+    "pipeline": "Village_Forward_ThreeAdditional"
+  },
+  "qualityLevel1": {
+    "name": "Low",
+    "pipeline": "Assets/Settings/Project Configuration/Performance URP Config.asset"
+  },
+  "settings": {
+    "QualitySettings.asset": {
+      "byteIdenticalToBackup": true,
+      "sha256": "c01e33c65a9c0c1f75b1b28637e96bf923e1f5c7ebe6053495f7dd2d2cd81462"
+    },
+    "GraphicsSettings.asset": {
+      "byteIdenticalToBackup": true,
+      "sha256": "42122c66f3d78f4453e2427a88c0c60ed402b383e170f00a811a8a1cf818cb54"
+    }
+  },
+  "sceneIntegrity": {
+    "previousSceneFileIdsPreserved": true,
+    "sceneMetaByteIdentical": true,
+    "extinguishedFlameRenderers": 45,
+    "changedExistingTypes": {
+      "104": 1,
+      "23": 45,
+      "108": 16,
+      "114": 1,
+      "4": 2
+    }
+  }
+}

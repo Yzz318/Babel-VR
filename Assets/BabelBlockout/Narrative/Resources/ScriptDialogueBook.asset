@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd718c210ebf44b5788258b0858f1868, type: 3}
+  m_Name: ScriptDialogueBook
+  m_EditorClassIdentifier: Assembly-CSharp::BabelBlockout.Narrative.ScriptDialogueBook
+  museum:
+  - "Do no touch\u2026.? "
+  - "Interesting\u2026"
+  - "It wouldn\u2019t hurt if I just-"
+  arrival:
+  - "Wait\u2026 What?"
+  - WHERE AM I?????
+  oldUnknown:
+  - "s\u034A\u036D\u0336\u032C\u0345\u0347h\u0335\u0347\u031D\u033Ch\u033F\u030D\u0335\u0347\u0359d\u030D\u033F\u031D\u035Aj\u0363\u0369\u0318\u0330s\u0357\u030B\u0307\u0347\u031C\u032Cj\u0363\u035B\u0334a\u0305\u0352\u0367\u0338\u0349\u032Dj\u0350\u0308N\u0369\u0364\u0336b\u0357\u0350\u034A\u0327\u032E\u0339z\u0363\u035Aj\u0364\u0334\u0347\u032E\u0359q\u0323l\u036F\u0334q\u0310\u036B\u0357\u0334l\u0364\u0309\u0312\u033B\u0318\u0333w\u036A\u033D\u0327\u0349\u033Aj\u0309h\u034A\u0310\u033Cs\u033F\u0309\u0368\u0334z\u0363!\u036F\u032D\u0324\u032D!\u0366\u036D\u033B\u0330\u0330!\u0314\u0351\u0327\u032E"
+  - "!\u030D\u033F\u034B\u0338?\u034B\u0363\u030D\u0327?\u0335\u0347:\u031F\u0323\u0354!\u0368\u033E\u034E\u0319\u0326:\u036E\u036C\u0350\u0334\u0325!\u0335\u031D\u031E:\u0338\u031D\u032F?\u0336\u0345\u033C:\u0323?\u0303\u0305\u0327\u0320\u0354\u0339!\u030D\u0346w\u030C\u0304h\u034A\u0369\u0304\u031D\u0354\u0316a\u034A\u033D\u0313\u0329h\u0346\u0369\u0327\u0355\u034E\u035Ah\u0367\u033F\u0336\u0353\u0359\u031Ca\u0313a\u0369\u0314\u0337\u031E\u0329\u0324y\u0351\u0349\u0316t\u030E\u036F\u0305\u031Ez\u0354\u0359\u0317?\u0369\u0300\u0311\u034E?\u0320\u0324\u0320!\u0306\u034B\u0326!\u034D\u034E\u0318-\u0305\u0365\u0335\u0323\u031E&\u030F\u034A\u0339\u0320"
+  - "w\u036D\u033E\u0329\u0355h\u0304\u036E\u0334w\u0302\u0336\u032E\u0333w\u0302\u0303\u0359\u0332\u033Bi\u036D\u0368\u032D\u0318n\u0304\u030C\u0354 w\u030F\u0312\u0327\u033C\u0326h\u0302\u0350\u0336\u0345\u032Ba\u0346\u033C\u0324h\u0328\u031D\u032Cs\u033Bv\u0346\u0367\u035A\u0318\u0349e\u0365\u0300\u0335\u034D\u0324 t\u033F\u0312\u0356\u031Dh\u0300\u0336\u032D\u0332i\u0364\u0307\u0329\u0329s\u0316e\u0310\u0365 "
+  oldEnglish:
+  - "P\u0335\u0331a\u0310\u0323\u0354r-\u0359 Pardon me. Young traveller!"
+  - Press Y on your left controller to see the controls.
+  - 'What I just gave you is one of the five language shards. '
+  - "Well, if you can\u2019t tell, this kingdom is CURSED!! "
+  - 'A few years ago, the civilians still spoke one language. '
+  - "That was until we tried to build the Tower of Babel to express our unity and honor our God\u2026"
+  - "but ended up getting m\u032Ei\u0331s\u0308\u036A\u0326u\u0366\u0365\u034A\u0335\u0319n\u0313\u0303\u033Ad\u0334\u0355\u035Ae\u034B\u0357\u036C\u0349\u0355\u032Br\u030B\u036E\u030F\u0336s\u0306\u0300\u0335t\u0300\u030Co\u0336\u032C\u0320o\u0332\u032Dd\u0337\u0323\u2026. "
+  - 'MISUNDERSTOOD by our God! '
+  - He thought we were building the Tower of Babel against him
+  - But in fact we were trying to honor him!
+  - He punished us and separated us into different language speaking groups and we were unable to communicate with each other since.
+  - "The language shards are scattered everywhere around and inside of the broken tower\u2026"
+  - "\u2026 some of which are hidden behind puzzles and mazes that other civilians and I FAILED TO CONQUER!"
+  - "Please dear traveller, I know you are sent here for a reason. To, t\u0334\u031E\u032A\u0326o\u0304\u0308\u0336\u0354-\u0307\u0308 H\u030F\u0311\u030C\u0337E\u0335\u032E\u0349L\u030E\u0311\u033D\u0336P U\u033E\u0363\u0364\u0324\u0355\u0353S\u0367!\u0305\u031C\u0354\u0332!"
+  shortUnknown:
+  - "H\u0325E\u032D\u0359H\u030D\u034BH\u033D\u035A\u0332A\u033E\u036E\u0326A\u0314H\u0326!\u0308\u0316\u0354!\u034C\u0363!\u034E/\u0365\u030B\u033A\u0354&H\u0308W\u032E\u032CH\u0309\u034A\u0330D\u036BH\u0342\u031F"
+  - "!\u035A,\u0304\u033F\u0349\u035A!\u0351\u0350\u0317\u031F,\u0346\u0369!\u0310?\u0346\u0339s\u033E\u0353k\u030D\u036B\u031F\u0319s\u031E\u034Dj\u030A\u0346s\u030Bk\u0302a\u0333\u0318j\u0303\u0369w\u0301\u0304b\u0308\u032C\u0349H\u0314\u0352\u035A\u032ED\u0305\u035B\u032FH\u030FS\u036E\u030BJ\u0316\u0353J\u031DS\u0302C\u034A\u034C\u032CO"
+  - "U\u0346\u033D\u034D\u0318D\u030C\u035AI\u0351\u0326WK\u030A\u031C\u032FWK\u0369\u0316\u032CS\u036C\u033DH\u0323\u0339S\u0303\u0305\u035AK\u033F\u0342AJ\u0300A\u0364\u0325M\u0307\u035A\u0332X\u036B\u0347B\u0306\u0369\u0348X\u0353\u0320H\u0306\u0363\u0348\u034DU\u0365X\u0303"
+  shortEnglish:
+  - Hey traveller!!???? Can you understand me now?
+  - "Oh thank goodness! I assume you found another shard\u2026"
+  - "For years and years we have tried to communicate with each other but we could never understand each other\u2026"
+  - "That\u2019s why the tower has always been like that\u2026"
+  - "untouched and broken\u2026"
+  tallUnknown:
+  - "H\u0325E\u032D\u0359H\u030D\u034BH\u033D\u035A\u0332A\u033E\u036E\u0326A\u0314H\u0326!\u0308\u0316\u0354!\u034C\u0363!\u034E/\u0365\u030B\u033A\u0354&H\u0308W\u032E\u032CH\u0309\u034A\u0330D\u036BH\u0342\u031F"
+  - "!\u035A,\u0304\u033F\u0349\u035A!\u0351\u0350\u0317\u031F,\u0346\u0369!\u0310?\u0346\u0339s\u033E\u0353k\u030D\u036B\u031F\u0319s\u031E\u034Dj\u030A\u0346s\u030Bk\u0302a\u0333\u0318j\u0303\u0369w\u0301\u0304b\u0308\u032C\u0349H\u0314\u0352\u035A\u032ED\u0305\u035B\u032FH\u030FS\u036E\u030BJ\u0316\u0353J\u031DS\u0302C\u034A\u034C\u032CO"
+  - "U\u0346\u033D\u034D\u0318D\u030C\u035AI\u0351\u0326WK\u030A\u031C\u032FWK\u0369\u0316\u032CS\u036C\u033DH\u0323\u0339S\u0303\u0305\u035AK\u033F\u0342AJ\u0300A\u0364\u0325M\u0307\u035A\u0332X\u036B\u0347B\u0306\u0369\u0348X\u0353\u0320H\u0306\u0363\u0348\u034DU\u0365X\u0303"
+  tallEnglish:
+  - "Hey you! You aren\u2019t from around here right\u2026"
+  - "Wait\u2026 The look on your face\u2026"
+  - YOU UNDERSTOOD ME?
+  - "There\u2019s no way\u2026 except\u2026"
+  - You found a language shard?
+  - That is incredible news! We have been waiting for this day to come. You are truly a hero!
+  - "Just to let you know\u2026 I have heard from the elders that they tried conquering the tower ruins just to get the most important language shard\u2026"
+  - I heard there is a HUGE ELECTRIC FLY SWATTER IN THERE!
+  - "Sounds scary\u2026 But I have heard that God sent him to prevent anyone from getting in there\u2026"
+  - "\u2026 and if you keep running and navigate the maze carefully, eventually you will be able to dodge it\u2026"
+  god:
+  - "I\u2026 I might have mistaken them."
+  - For all these years?
+  - "Thank you, traveler. If it hadn\u2019t been you, I would have never known these people built the tower to honor me."
+  - Here let me send you outside of the power, and let you bring them the news of their reunion.
+  farewell:
+  - Young traveller! You are truly a hero to us.
+  - Making through all the puzzles and mazes must have been a tough job.
+  - Thanks to you we are all able to communicate with each other again.
+  - 'Surely the completion of the Tower of Babel would be in no time!!! '
+  - 'Here, let me send you back to where you belong, I am sure you miss your home too. '
+  - 'Thank you for helping us, words will never express how grateful we are to you. '
+  - See you, young traveller.
+  primaryFont: {fileID: 11400000, guid: c3c6e5372fd254db195354f3886cde40, type: 2}
+  combiningFont: {fileID: 11400000, guid: 74acaab518c614dd984e949daee94f40, type: 2}

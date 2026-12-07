@@ -1,0 +1,32 @@
+{
+  "before": {
+    "passed": false,
+    "heldForwardInput": true,
+    "timeScale": 1.0,
+    "maxDriftDuringFade": 1.97750854,
+    "initialRoot": "(-0.0940, -0.2200, -21.7362)",
+    "initialEye": "(-0.0940, 1.4300, -21.7362)",
+    "finalEye": "(-0.0940, 1.7400, -19.7432)",
+    "movementRestored": true,
+    "framesAdvanced": 1020,
+    "hardwareTested": false
+  },
+  "after": {
+    "passed": true,
+    "heldForwardInput": true,
+    "timeScale": 1.0,
+    "maxDriftDuringFade": 0.0,
+    "initialRoot": "(-0.0940, -0.2200, -21.7362)",
+    "initialEye": "(-0.0940, 1.4300, -21.7362)",
+    "finalEye": "(-0.0940, 1.4300, -21.7362)",
+    "movementRestored": true,
+    "framesAdvanced": 1477,
+    "hardwareTested": false
+  },
+  "resumeCheck": {
+    "restored": true,
+    "movedAfterFade": 14.5625343
+  },
+  "hardwareTested": false,
+  "apkRebuilt": false
+}

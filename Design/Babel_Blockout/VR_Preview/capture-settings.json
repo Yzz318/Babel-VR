@@ -1,0 +1,34 @@
+{
+  "output": "/Users/sven/first line/Design/Babel_Blockout/VR_Preview",
+  "views": [
+    {
+      "view": "01 entrance",
+      "position": "(0.00000, 1.36144, -4.20000)",
+      "euler": "(0.00, 0.00, 0.00)",
+      "fov": 60.0,
+      "near": 0.01
+    },
+    {
+      "view": "01 gallery",
+      "position": "(0.00000, 1.36144, 2.00000)",
+      "euler": "(0.00, 0.00, 0.00)",
+      "fov": 60.0,
+      "near": 0.01
+    },
+    {
+      "view": "02 level",
+      "position": "(0.00000, 1.36144, -13.50000)",
+      "euler": "(0.00, 0.00, 0.00)",
+      "fov": 60.0,
+      "near": 0.01
+    },
+    {
+      "view": "02 look up 15 degrees",
+      "position": "(0.00000, 1.36144, -13.50000)",
+      "euler": "(345.00, 0.00, 0.00)",
+      "fov": 60.0,
+      "near": 0.01
+    }
+  ],
+  "restored": true
+}

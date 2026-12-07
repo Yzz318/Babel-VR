@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "framesAdvanced": 4596,
+  "orderedCrossings": 6,
+  "dormantSkipped": false,
+  "reverseCrossingIgnored": true,
+  "duplicatesIgnored": true,
+  "sealedEntranceBlocksXRBody": true,
+  "blockedEyeZ": -0.254999638,
+  "openEntrancesWalkable": 6,
+  "awakeningReleasesCollisionAtEnd": true,
+  "awakeningWorksWhilePaused": true,
+  "finalEventCount": 1,
+  "sceneTravelAdded": false,
+  "questHardwareTested": false
+}

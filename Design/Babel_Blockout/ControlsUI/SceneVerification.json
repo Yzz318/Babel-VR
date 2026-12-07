@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "mode": "Edit",
+  "hardwareTested": false,
+  "scenes": [
+    {
+      "scene": "01_Museum_FinalRender",
+      "defaultHidden": true,
+      "originalContent": true
+    },
+    {
+      "scene": "02_Village_Blockout",
+      "defaultHidden": true,
+      "originalContent": true
+    },
+    {
+      "scene": "03_LavaPillar_Blockout",
+      "defaultHidden": true,
+      "originalContent": true
+    },
+    {
+      "scene": "04_Archery_Trial",
+      "defaultHidden": true,
+      "originalContent": true
+    },
+    {
+      "scene": "05",
+      "defaultHidden": true,
+      "originalContent": true
+    },
+    {
+      "scene": "Boss",
+      "defaultHidden": true,
+      "originalContent": true
+    }
+  ]
+}

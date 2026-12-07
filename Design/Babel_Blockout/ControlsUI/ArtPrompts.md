@@ -1,0 +1,13 @@
+# UI 紙偶素材
+
+使用內建 image_gen，非 CLI。參考使用者提供的紙偶 NPC、玩家手與原有控制器圖。英文文字由 Unity TMP 獨立排版。
+
+成品：`Assets/BabelBlockout/UI/Quest Touch Plus Paper.png`、`Assets/BabelBlockout/UI/Guide Notebook Paper.png`。左右手共用前者並鏡像顯示；引線按鍵點位依成品校正。
+
+## 控制器提示詞
+
+Use case: style-transfer. Edit target Image 1 is an exact right-hand VR controller UI diagram on transparent background. Images 2 and 3 are ONLY style references: handmade paper-cut characters, cream cutout rim, dark brown irregular ink outlines, muted teal hand-painted shapes and ochre watercolor brush texture. Restyle ONLY image 1 into this handmade paper puppet aesthetic. Keep the original controller silhouette, tilt, projection, framing, and every control position unchanged: top thumbstick near normalized x=.50,y=.114; primary A-face-button oval centered x=.518,y=.253; upper secondary button near x=.35,y=.193; side grip near x=.562,y=.579. Keep face-button ovals blank for Unity labels. Preserve all proportions and full controller visible with minimal original padding. Add a narrow cream cut-paper edge and thin uneven dark burnt-umber contour. Paint body with cream parchment and muted dark teal panels, side grip warm ochre, analog stick and face buttons burnt sienna with dark ink edges. Subtle brush strokes and paper fibers, angular handmade cut edges, no plastic gloss, no 3D lighting, no photorealism. No background, no hands, no characters, no extra objects, NO text or letters. True transparent alpha outside paper-cut controller.
+
+## 紙張提示詞
+
+Use case: style-transfer. Asset: Unity VR diegetic tutorial panel background, text will be added later in Unity. Transform image1 plain paper grain into one horizontal landscape 3:2 notebook-paper cutout UI background. Image2 is the exact style reference: warm cream lined notebook paper and handmade paper-puppet outlines. Create only a single flat blank sheet, viewed perfectly straight on without perspective. Subtle ivory cream fiber grain, very faint desaturated grey-green horizontal notebook rules spaced regularly across the sheet, handmade gently uneven angular cut edges and thin dark burnt-umber ink border following the perimeter. Very narrow transparent padding outside edges, fill 96% of canvas. Inner 90% must be light, clean, evenly colored and highly readable for dark English UI labels. Tiny irregular corners and flat paper layers at corners, low detail, no decorative icons. No written text, no controller, no characters, no hands, no stains, no folds crossing the text area, no watermark, no shadow cast on a background. Genuine transparent alpha outside sheet. Match reference handmade parchment paper cutout art rather than glossy modern UI.

@@ -1,0 +1,64 @@
+{
+  "actualBeforeFix": {
+    "playing": true,
+    "scenes": [
+      {
+        "name": "02_Village_Blockout",
+        "path": "Assets/Scenes/02_Village_Blockout.unity",
+        "isDirty": false
+      }
+    ],
+    "origins": [
+      {
+        "scene": "02_Village_Blockout",
+        "root": "(-0.0940, -0.2200, -21.7362)",
+        "rootRotation": "(0.000, 0.000, 0.000)",
+        "camera": "(-0.0940, 1.4300, -11.3257)",
+        "localCamera": "(0.0000, 0.0000, 10.4105)",
+        "cameraRotation": "(0.000, 0.000, 0.000)",
+        "mode": "Floor",
+        "move": [
+          {
+            "enabled": true,
+            "left": "(0.000, 0.000)",
+            "right": "(0.000, 0.000)"
+          }
+        ]
+      }
+    ]
+  },
+  "realHmdTest": {
+    "passed": true,
+    "realSimulatorHmdInput": true,
+    "trackedOffsetBeforeTravel": 33.847393,
+    "targetEye": "(-0.0940, 1.4300, -21.7362)",
+    "eyeAtFadeEnd": "(-0.0940, 1.4300, -21.7362)",
+    "eyeWhileHeld": "(-0.0940, 1.4300, -21.7362)",
+    "trackedOffsetAfterTravel": "(0.0000, 0.0000, 35.1911)",
+    "maxVisibleError": 1.90734863e-06,
+    "idleErrorAfterOneSecond": 1.90734863e-06,
+    "movementOnNewPress": 0.147090912,
+    "simulatorMovementRestored": true,
+    "framesAdvanced": 2218,
+    "hardwareTested": false
+  },
+  "locomotionTest": {
+    "passed": true,
+    "heldForwardInput": true,
+    "timeScale": 1.0,
+    "maxDriftDuringFade": 0.0,
+    "heldAfterFadeSeconds": 0.5,
+    "maxDriftAfterFade": 0.0,
+    "movementOnNewPress": 0.304437637,
+    "initialRoot": "(-0.0940, -0.2200, -21.7362)",
+    "initialEye": "(-0.0940, 1.4300, -21.7362)",
+    "targetEye": "(-0.0940, 1.4300, -21.7362)",
+    "eyeAtFadeEnd": "(-0.0940, 1.4300, -21.7362)",
+    "eyeAfterHold": "(-0.0940, 1.4300, -21.7362)",
+    "movementRestored": true,
+    "framesAdvanced": 1887,
+    "hardwareTested": false
+  },
+  "apkRebuilt": false,
+  "hardwareTested": false
+}

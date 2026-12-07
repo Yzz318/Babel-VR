@@ -1,0 +1,221 @@
+{
+  "allPassed": true,
+  "verifiedAt": "2026-12-07T17:43:36.338829+00:00",
+  "mode": "Unity Editor Play Mode with simulated XR controls; no APK or Quest hardware test",
+  "recompile": {
+    "errors": 0
+  },
+  "scope": "01/02/03/A2 general + scene columns; 05/Boss general only; no new 05/Boss scene instructions retained",
+  "VerifyControlsUI": {
+    "edit": {
+      "passed": true,
+      "mode": "Edit",
+      "hardwareTested": false,
+      "scenes": [
+        {
+          "scene": "01_Museum_FinalRender",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "02_Village_Blockout",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "03_LavaPillar_Blockout",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "04_Archery_Trial",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "05",
+          "defaultHidden": true,
+          "originalContent": true
+        },
+        {
+          "scene": "Boss",
+          "defaultHidden": true,
+          "originalContent": true
+        }
+      ]
+    },
+    "play": {
+      "passed": true,
+      "hardwareTested": false,
+      "mode": "Editor Play; simulated XR controller inputs and isolated direct scene loads",
+      "scenes": [
+        {
+          "scene": "01_Museum_FinalRender",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "allPanelsInView": true,
+          "textInsidePaper": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "02_Village_Blockout",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "allPanelsInView": true,
+          "textInsidePaper": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "03_LavaPillar_Blockout",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "allPanelsInView": true,
+          "textInsidePaper": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "04_Archery_Trial",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "allPanelsInView": true,
+          "textInsidePaper": true,
+          "offset": "(0.000, -0.180, 1.200)"
+        },
+        {
+          "scene": "05",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "allPanelsInView": true,
+          "textInsidePaper": true,
+          "offset": "(0.000, -0.180, -1.200)"
+        },
+        {
+          "scene": "Boss",
+          "defaultHidden": true,
+          "leftYToggle": true,
+          "noHeldRepeat": true,
+          "rightBIgnored": true,
+          "dialogueNoOverlap": true,
+          "originalContent": true,
+          "allPanelsInView": true,
+          "textInsidePaper": true,
+          "offset": "(0.000, -0.180, -1.200)"
+        }
+      ]
+    },
+    "sixScreenshots": [
+      "01_Museum_FinalRender_Y_Open.png",
+      "02_Village_Blockout_Y_Open.png",
+      "03_LavaPillar_Blockout_Y_Open.png",
+      "04_Archery_Trial_Y_Open.png",
+      "05_Y_Open.png",
+      "Boss_Y_Open.png"
+    ],
+    "allPanelCornersInView": true,
+    "textInsidePaper": true,
+    "a1AndA2OriginalTextUnchanged": true,
+    "bowHiddenOnlyWhileHelpOpen": true,
+    "bossOriginalPromptReferenceRestored": true
+  },
+  "VerifyScriptDialogue": {
+    "passed": true,
+    "states": 19,
+    "pages": 125,
+    "triggerAndY": true,
+    "xriBlocksPaging": true,
+    "autoAdvance": true,
+    "a3Return": true,
+    "endingAndNewGame": true
+  },
+  "VerifyNpcCutoutRig": {
+    "passed": true,
+    "pixelChecks": 1296,
+    "maxJointGap": 0,
+    "minimumArmClearance": 0.0409994647
+  },
+  "VerifyNarrativeGuide": {
+    "passed": true,
+    "mode": "Editor component scenario: actual NPC route, blocked-path and arm animation; viewer poses and fragment prerequisites injected for isolated replay/reading checks",
+    "routeEnd": "(-1.65, 0.06, -7.28)",
+    "timedEscalationTested": true,
+    "truthViaNext": true,
+    "subtitlePausedOutOfRange": true,
+    "pauseStopsHints": true,
+    "unfocused": false,
+    "unfocusedHintClockPaused": null
+  },
+  "VerifyBossChase": {
+    "passed": true,
+    "checks": 33,
+    "samples": 2081
+  },
+  "savedState": {
+    "passed": true,
+    "playing": false,
+    "active": "Assets/Scenes/02_Village_Blockout.unity",
+    "scenes": [
+      {
+        "path": "Assets/Scenes/01_Museum_FinalRender.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "columns": 2,
+        "sceneHelp": true
+      },
+      {
+        "path": "Assets/Scenes/02_Village_Blockout.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "columns": 2,
+        "sceneHelp": true
+      },
+      {
+        "path": "Assets/Scenes/03_LavaPillar_Blockout.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "columns": 2,
+        "sceneHelp": true
+      },
+      {
+        "path": "Assets/Scenes/04_Archery_Trial.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "columns": 2,
+        "sceneHelp": true
+      },
+      {
+        "path": "Assets/Scenes/05.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "columns": 1,
+        "sceneHelp": false
+      },
+      {
+        "path": "Assets/Scenes/Boss.unity",
+        "dirty": false,
+        "controlsHidden": true,
+        "columns": 1,
+        "sceneHelp": false
+      }
+    ]
+  }
+}

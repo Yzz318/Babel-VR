@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "physicalTorchLights": 42,
+  "naturalMoon": 1,
+  "activeSpotlights": 0,
+  "upperTorchLights": 12,
+  "legacyFlames": 0,
+  "newFixturesNonBlocking": true,
+  "saved": true
+}

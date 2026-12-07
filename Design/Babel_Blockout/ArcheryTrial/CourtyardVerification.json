@@ -1,0 +1,413 @@
+{
+  "passed": true,
+  "scene": "Assets/Scenes/04_Archery_Trial.unity",
+  "source": "Editor Play Mode with flying projectiles, simulated bow and desktop input, and the scene CharacterController",
+  "preparedA1Prerequisite": true,
+  "framesAdvanced": 19542,
+  "state": {
+    "round": 3,
+    "RoundHits": 5,
+    "RequiredGlyph": -1,
+    "IsTransitioning": false,
+    "IsComplete": true,
+    "CompletedTargets": 15,
+    "ShotsFired": 17,
+    "TargetHits": 15,
+    "Bullseyes": 15,
+    "Accuracy": 0.882352948,
+    "activeArrows": 0
+  },
+  "arrow": {
+    "minimumSpeed": 8.0,
+    "maximumSpeed": 17.0,
+    "gravityScale": 0.9
+  },
+  "screenshots": [
+    "Design/Babel_Blockout/ArcheryTrial/ArcBridge/ArrowMidFlight.png",
+    "Design/Babel_Blockout/ArcheryTrial/ArcBridge/BridgeMidReveal.png",
+    "Design/Babel_Blockout/ArcheryTrial/ArcBridge/BridgeFinished.png"
+  ],
+  "questHardwareTested": false,
+  "steps": [
+    {
+      "check": "The bridge begins fully hidden with no active bridge colliders"
+    },
+    {
+      "check": "Either hand can hold and shoot. The live arrow tracks the preview and turns with its velocity.",
+      "worstDeviationMetres": 0.00176572811,
+      "horizontalRangeMetres": 8.0,
+      "halfDrawDropMetres": 1.80817926,
+      "fullDrawDropMetres": 0.977605641
+    },
+    {
+      "check": "Desktop left-mouse draw and release at the far tablet's screen position automatically compensates for drop",
+      "board": "Round 1 seal 5",
+      "targetHits": 1
+    },
+    {
+      "check": "Keyboard R during round two restores all 15 boards and glyphs, restarts round one, and removes all arrows",
+      "state": {
+        "round": 1,
+        "RoundHits": 0,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 0,
+        "ShotsFired": 0,
+        "TargetHits": 0,
+        "Bullseyes": 0,
+        "Accuracy": 0.0,
+        "activeArrows": 0
+      }
+    },
+    {
+      "check": "Standing at the monument before completion leaves the fragment sealed and the return portal locked"
+    },
+    {
+      "check": "Full-draw elevation from the shooting platform, including both extremes of round-three drift",
+      "round": 1,
+      "reach": [
+        {
+          "board": "Round 1 seal 1",
+          "rangeMetres": 3.90032053,
+          "elevationDegrees": 7.102449,
+          "liftAboveSightDegrees": 3.43496132,
+          "minLift": 3.43496132,
+          "maxLift": 3.43496132,
+          "flightSeconds": 0.231204733
+        },
+        {
+          "board": "Round 1 seal 2",
+          "rangeMetres": 4.269075,
+          "elevationDegrees": 7.784195,
+          "liftAboveSightDegrees": 3.76446676,
+          "minLift": 3.76446676,
+          "maxLift": 3.76446676,
+          "flightSeconds": 0.253457636
+        },
+        {
+          "board": "Round 1 seal 3",
+          "rangeMetres": 5.40948248,
+          "elevationDegrees": 14.270607,
+          "liftAboveSightDegrees": 4.82457161,
+          "minLift": 4.82457161,
+          "maxLift": 4.82457161,
+          "flightSeconds": 0.328336537
+        },
+        {
+          "board": "Round 1 seal 4",
+          "rangeMetres": 6.90018129,
+          "elevationDegrees": 15.2511263,
+          "liftAboveSightDegrees": 6.19347334,
+          "minLift": 6.19347334,
+          "maxLift": 6.19347334,
+          "flightSeconds": 0.4207095
+        },
+        {
+          "board": "Round 1 seal 5",
+          "rangeMetres": 7.95880032,
+          "elevationDegrees": 16.4640121,
+          "liftAboveSightDegrees": 7.187175,
+          "minLift": 7.187175,
+          "maxLift": 7.187175,
+          "flightSeconds": 0.488181144
+        }
+      ]
+    },
+    {
+      "check": "First round accepts any order and a second arrow at the same board cannot score",
+      "board": "Round 1 seal 5",
+      "duplicateSettled": true,
+      "state": {
+        "round": 1,
+        "RoundHits": 1,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 1,
+        "ShotsFired": 2,
+        "TargetHits": 1,
+        "Bullseyes": 1,
+        "Accuracy": 0.5,
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "The arc stays hidden during a round transition with the all-rounds setting enabled"
+    },
+    {
+      "check": "A flying arrow aimed at the next round's board is destroyed when the current round ends"
+    },
+    {
+      "check": "Five boards restore and dock before the round advances",
+      "round": 1,
+      "hits": 5,
+      "restored": [
+        "Round 1 seal 5",
+        "Round 1 seal 4",
+        "Round 1 seal 3",
+        "Round 1 seal 2",
+        "Round 1 seal 1"
+      ],
+      "transitionDuration": 0.9508276,
+      "state": {
+        "round": 2,
+        "RoundHits": 0,
+        "RequiredGlyph": 0,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 5,
+        "ShotsFired": 7,
+        "TargetHits": 5,
+        "Bullseyes": 5,
+        "Accuracy": 0.714285731,
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "Full-draw elevation from the shooting platform, including both extremes of round-three drift",
+      "round": 2,
+      "reach": [
+        {
+          "board": "Round 2 seal 1",
+          "rangeMetres": 6.04007435,
+          "elevationDegrees": 13.8684874,
+          "liftAboveSightDegrees": 5.39349556,
+          "minLift": 5.39349556,
+          "maxLift": 5.39349556,
+          "flightSeconds": 0.365967
+        },
+        {
+          "board": "Round 2 seal 2",
+          "rangeMetres": 6.04007435,
+          "elevationDegrees": 13.8684874,
+          "liftAboveSightDegrees": 5.39349556,
+          "minLift": 5.39349556,
+          "maxLift": 5.39349556,
+          "flightSeconds": 0.365967
+        },
+        {
+          "board": "Round 2 seal 3",
+          "rangeMetres": 8.554677,
+          "elevationDegrees": 20.99193,
+          "liftAboveSightDegrees": 7.83308363,
+          "minLift": 7.83308363,
+          "maxLift": 7.83308363,
+          "flightSeconds": 0.5389885
+        },
+        {
+          "board": "Round 2 seal 4",
+          "rangeMetres": 8.554677,
+          "elevationDegrees": 20.99193,
+          "liftAboveSightDegrees": 7.83308363,
+          "minLift": 7.83308363,
+          "maxLift": 7.83308363,
+          "flightSeconds": 0.5389885
+        },
+        {
+          "board": "Round 2 seal 5",
+          "rangeMetres": 9.190348,
+          "elevationDegrees": 13.8672085,
+          "liftAboveSightDegrees": 8.274133,
+          "minLift": 8.274133,
+          "maxLift": 8.274133,
+          "flightSeconds": 0.5568384
+        }
+      ]
+    },
+    {
+      "check": "Round two displays a world-space caption, pulses the stele cue and honors the all-rounds arc setting"
+    },
+    {
+      "check": "Wrong glyph impact flashes red and leaves the displayed cue and progress unchanged",
+      "hitGlyph": 1,
+      "state": {
+        "round": 2,
+        "RoundHits": 0,
+        "RequiredGlyph": 0,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 5,
+        "ShotsFired": 8,
+        "TargetHits": 5,
+        "Bullseyes": 5,
+        "Accuracy": 0.625,
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "Five boards restore and dock before the round advances",
+      "round": 2,
+      "hits": 5,
+      "restored": [
+        "Round 2 seal 4",
+        "Round 2 seal 5",
+        "Round 2 seal 3",
+        "Round 2 seal 1",
+        "Round 2 seal 2"
+      ],
+      "transitionDuration": 0.940835953,
+      "state": {
+        "round": 3,
+        "RoundHits": 0,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 10,
+        "ShotsFired": 13,
+        "TargetHits": 10,
+        "Bullseyes": 10,
+        "Accuracy": 0.7692308,
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "Full-draw elevation from the shooting platform, including both extremes of round-three drift",
+      "round": 3,
+      "reach": [
+        {
+          "board": "Round 3 seal 1",
+          "rangeMetres": 6.17839,
+          "elevationDegrees": 20.97687,
+          "liftAboveSightDegrees": 5.59248972,
+          "minLift": 5.473672,
+          "maxLift": 5.72577572,
+          "flightSeconds": 0.389230967
+        },
+        {
+          "board": "Round 3 seal 2",
+          "rangeMetres": 3.662556,
+          "elevationDegrees": -1.48514855,
+          "liftAboveSightDegrees": 3.19749522,
+          "minLift": 3.19749522,
+          "maxLift": 3.20034051,
+          "flightSeconds": 0.21551685
+        },
+        {
+          "board": "Round 3 seal 3",
+          "rangeMetres": 6.29464149,
+          "elevationDegrees": 19.95119,
+          "liftAboveSightDegrees": 5.689522,
+          "minLift": 5.46441841,
+          "maxLift": 5.71607733,
+          "flightSeconds": 0.3939143
+        },
+        {
+          "board": "Round 3 seal 4",
+          "rangeMetres": 8.890439,
+          "elevationDegrees": 23.3150558,
+          "liftAboveSightDegrees": 8.207995,
+          "minLift": 8.129471,
+          "maxLift": 8.27505,
+          "flightSeconds": 0.569468439
+        },
+        {
+          "board": "Round 3 seal 5",
+          "rangeMetres": 7.656839,
+          "elevationDegrees": 19.4739475,
+          "liftAboveSightDegrees": 6.955977,
+          "minLift": 6.955977,
+          "maxLift": 6.95663643,
+          "flightSeconds": 0.477731824
+        }
+      ]
+    },
+    {
+      "check": "Round three boards drift, an unlit impact flashes red without scoring and the round caption auto-hides",
+      "unlit": "Round 3 seal 2",
+      "lit": "Round 3 seal 1",
+      "travel": [
+        {
+          "board": "Round 3 seal 1",
+          "metres": 0.313055277
+        },
+        {
+          "board": "Round 3 seal 2",
+          "metres": 0.0427898765
+        },
+        {
+          "board": "Round 3 seal 3",
+          "metres": 0.351873875
+        },
+        {
+          "board": "Round 3 seal 4",
+          "metres": 0.276427269
+        },
+        {
+          "board": "Round 3 seal 5",
+          "metres": 0.101101071
+        }
+      ],
+      "state": {
+        "round": 3,
+        "RoundHits": 0,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": false,
+        "CompletedTargets": 10,
+        "ShotsFired": 14,
+        "TargetHits": 10,
+        "Bullseyes": 10,
+        "Accuracy": 0.714285731,
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "Five boards restore and dock before the round advances",
+      "round": 3,
+      "hits": 5,
+      "restored": [
+        "Round 3 seal 1",
+        "Round 3 seal 2",
+        "Round 3 seal 3",
+        "Round 3 seal 4",
+        "Round 3 seal 5"
+      ],
+      "transitionDuration": 0.948860168,
+      "state": {
+        "round": 3,
+        "RoundHits": 5,
+        "RequiredGlyph": -1,
+        "IsTransitioning": false,
+        "IsComplete": true,
+        "CompletedTargets": 15,
+        "ShotsFired": 19,
+        "TargetHits": 15,
+        "Bullseyes": 15,
+        "Accuracy": 0.7894737,
+        "activeArrows": 1
+      }
+    },
+    {
+      "check": "The 15th hit releases the seal without collecting the distant fragment"
+    },
+    {
+      "check": "The bridge unfolds in sequence and enables its ramps, deck and guards at the end",
+      "visibleFoldsMidReveal": 7,
+      "totalFolds": 14,
+      "revealSeconds": 2.541048
+    },
+    {
+      "check": "The scene CharacterController walks to the rear terrace and back on the original side walkway"
+    },
+    {
+      "check": "Keyboard R after the bridge reveal and before pickup hides the bridge, removes all bridge colliders and reseals the fragment"
+    },
+    {
+      "check": "WASD movement uses the real CharacterController to cross the bridge and its ramps, with lateral motion stopped by both rails",
+      "walkedMetres": 12.80859,
+      "deckHeightMetres": 0.2949999,
+      "leftRail": -0.865,
+      "rightRail": 0.865
+    },
+    {
+      "check": "Approaching from the bridge onto the monument floor collects the A2 fragment and activates the return portal",
+      "a1": true,
+      "a2": true,
+      "returnPortalLit": true
+    },
+    {
+      "check": "Reloading the A2 scene after pickup immediately restores the full bridge and colliders"
+    }
+  ]
+}

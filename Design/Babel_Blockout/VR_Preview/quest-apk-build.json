@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "buildId": "build_399a49f89654",
+  "result": "Succeeded",
+  "platform": "Android",
+  "outputPath": "/Users/sven/first line/Builds/Quest3/Babel_Quest3.apk",
+  "buildTimeMs": 9819,
+  "buildStartedAt": "2026-10-29T12:59:23.0769110Z",
+  "buildEndedAt": "2026-10-29T12:59:32.8961540Z",
+  "totalWarnings": 629,
+  "totalErrors": 0,
+  "apkBytes": 67852539
+}

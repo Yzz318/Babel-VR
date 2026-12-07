@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "framesAdvanced": 1895,
+  "particleCount": 58,
+  "triggerParticles": 137,
+  "pullDistance": 0.505363941,
+  "viewRotationChange": 0.0,
+  "streamCount": 18,
+  "distantAlpha": 0.3019608,
+  "closeAlpha": 0.5568628,
+  "coveredBrightness": 0.0235294141,
+  "arrivalBrightness": 0.259489834,
+  "destination": "Assets/Scenes/02_Village_Blockout.unity",
+  "spawn": "(-0.09, -0.22, -21.74)",
+  "activeCameras": 1,
+  "activeListeners": 1,
+  "transitionCleared": true,
+  "unscaledPullAndFadeVerified": true,
+  "hardwareTested": false
+}

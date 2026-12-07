@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "mode": "Editor component scenario: actual NPC route, blocked-path and arm animation; viewer poses and fragment prerequisites injected for isolated replay/reading checks",
+  "routeEnd": "(-1.65, 0.06, -7.28)",
+  "timedEscalationTested": true,
+  "truthViaNext": true,
+  "subtitlePausedOutOfRange": true,
+  "pauseStopsHints": true,
+  "unfocused": false,
+  "unfocusedHintClockPaused": null
+}

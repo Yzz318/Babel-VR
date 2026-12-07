@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "mode": "Same continuous session after actual A1 course",
+  "pool": true,
+  "a1": true,
+  "a2": false
+}

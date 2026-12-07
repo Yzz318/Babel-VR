@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source": "Editor capsule movement along courtyard side path and real scene transition",
+  "a1": true,
+  "a2": true,
+  "PassedCount": 2,
+  "a3Lit": true,
+  "arrivalError": 0.0
+}

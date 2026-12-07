@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "framesAdvanced": 3426,
+  "gate": "(0.000, 7.480, 21.000)",
+  "walkedIntoVestibule": "(0.000, 7.480, 25.602)",
+  "teleportedIntoVestibule": "(0.000, 7.480, 29.000)",
+  "floorHit": "First planted terrace slab",
+  "bypassClear": true,
+  "activeCameras": 1,
+  "activeListeners": 1,
+  "hardwareTested": false
+}

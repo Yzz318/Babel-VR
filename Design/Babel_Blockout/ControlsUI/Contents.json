@@ -1,0 +1,554 @@
+[
+  {
+    "scene": "01_Museum_FinalRender",
+    "content": {
+      "text": [
+        {
+          "name": "Title",
+          "text": "Controls"
+        },
+        {
+          "name": "Left X Button",
+          "text": "X"
+        },
+        {
+          "name": "Left Y Button",
+          "text": "Y"
+        },
+        {
+          "name": "Right A Button",
+          "text": "A"
+        },
+        {
+          "name": "Right B Button",
+          "text": "B"
+        },
+        {
+          "name": "Move Label",
+          "text": "Left stick"
+        },
+        {
+          "name": "Move",
+          "text": "Walk where\nyou look"
+        },
+        {
+          "name": "Right stick Label",
+          "text": "Right stick"
+        },
+        {
+          "name": "Turn and Teleport",
+          "text": "Left/right turns 45 deg\nBack turns 180 deg\nPush forward to aim\nRelease to teleport"
+        },
+        {
+          "name": "A button Label",
+          "text": "A button"
+        },
+        {
+          "name": "Jump",
+          "text": "Jump"
+        },
+        {
+          "name": "A1 Label",
+          "text": "A1 lava trial only"
+        },
+        {
+          "name": "Leap and Glide",
+          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+        },
+        {
+          "name": "Grip button Label",
+          "text": "Grip button"
+        },
+        {
+          "name": "Cancel Teleport",
+          "text": "Cancel while aiming"
+        },
+        {
+          "name": "Scene heading",
+          "text": "THE MUSEUM"
+        },
+        {
+          "name": "Scene instructions",
+          "text": "Walk up to the painting."
+        }
+      ],
+      "images": [
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        },
+        {
+          "name": "Left Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Right Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        }
+      ]
+    },
+    "hidden": true,
+    "sceneHint": "Walk up to the painting.",
+    "originalsPreserved": 1
+  },
+  {
+    "scene": "02_Village_Blockout",
+    "content": {
+      "text": [
+        {
+          "name": "Title",
+          "text": "Controls"
+        },
+        {
+          "name": "Left X Button",
+          "text": "X"
+        },
+        {
+          "name": "Left Y Button",
+          "text": "Y"
+        },
+        {
+          "name": "Right A Button",
+          "text": "A"
+        },
+        {
+          "name": "Right B Button",
+          "text": "B"
+        },
+        {
+          "name": "Move Label",
+          "text": "Left stick"
+        },
+        {
+          "name": "Move",
+          "text": "Walk where\nyou look"
+        },
+        {
+          "name": "Right stick Label",
+          "text": "Right stick"
+        },
+        {
+          "name": "Turn and Teleport",
+          "text": "Left/right turns 45 deg\nBack turns 180 deg\nPush forward to aim\nRelease to teleport"
+        },
+        {
+          "name": "A button Label",
+          "text": "A button"
+        },
+        {
+          "name": "Jump",
+          "text": "Jump"
+        },
+        {
+          "name": "A1 Label",
+          "text": "A1 lava trial only"
+        },
+        {
+          "name": "Leap and Glide",
+          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+        },
+        {
+          "name": "Grip button Label",
+          "text": "Grip button"
+        },
+        {
+          "name": "Cancel Teleport",
+          "text": "Cancel while aiming"
+        },
+        {
+          "name": "Scene heading",
+          "text": "A1 lava trial only"
+        },
+        {
+          "name": "Scene instructions",
+          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+        }
+      ],
+      "images": [
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        },
+        {
+          "name": "Left Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Right Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        }
+      ]
+    },
+    "hidden": true,
+    "sceneHint": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1",
+    "originalsPreserved": 1
+  },
+  {
+    "scene": "03_LavaPillar_Blockout",
+    "content": {
+      "text": [
+        {
+          "name": "Title",
+          "text": "Controls"
+        },
+        {
+          "name": "Left X Button",
+          "text": "X"
+        },
+        {
+          "name": "Left Y Button",
+          "text": "Y"
+        },
+        {
+          "name": "Right A Button",
+          "text": "A"
+        },
+        {
+          "name": "Right B Button",
+          "text": "B"
+        },
+        {
+          "name": "Move Label",
+          "text": "Left stick"
+        },
+        {
+          "name": "Move",
+          "text": "Walk where\nyou look"
+        },
+        {
+          "name": "Right stick Label",
+          "text": "Right stick"
+        },
+        {
+          "name": "Turn and Teleport",
+          "text": "Left/right turns 45 deg\nBack turns 180 deg\nPush forward to aim\nRelease to teleport"
+        },
+        {
+          "name": "A button Label",
+          "text": "A button"
+        },
+        {
+          "name": "Jump",
+          "text": "Jump"
+        },
+        {
+          "name": "A1 Label",
+          "text": "A1 lava trial only"
+        },
+        {
+          "name": "Leap and Glide",
+          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+        },
+        {
+          "name": "Grip button Label",
+          "text": "Grip button"
+        },
+        {
+          "name": "Cancel Teleport",
+          "text": "Cancel while aiming"
+        },
+        {
+          "name": "Scene heading",
+          "text": "LEAP WITH YOUR BODY"
+        },
+        {
+          "name": "Scene instructions",
+          "text": "Hop in place to leap\nSpread your arms to glide\nMake sure your play area is clear"
+        }
+      ],
+      "images": [
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        },
+        {
+          "name": "Left Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Right Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        }
+      ]
+    },
+    "hidden": true,
+    "sceneHint": "Hop in place to leap\nSpread your arms to glide\nMake sure your play area is clear",
+    "originalsPreserved": 1
+  },
+  {
+    "scene": "04_Archery_Trial",
+    "content": {
+      "text": [
+        {
+          "name": "Title",
+          "text": "Controls"
+        },
+        {
+          "name": "Left X Button",
+          "text": "X"
+        },
+        {
+          "name": "Left Y Button",
+          "text": "Y"
+        },
+        {
+          "name": "Right A Button",
+          "text": "A"
+        },
+        {
+          "name": "Right B Button",
+          "text": "B"
+        },
+        {
+          "name": "Move Label",
+          "text": "Left stick"
+        },
+        {
+          "name": "Move",
+          "text": "Walk where\nyou look"
+        },
+        {
+          "name": "Right stick Label",
+          "text": "Right stick"
+        },
+        {
+          "name": "Turn and Teleport",
+          "text": "Left/right turns 45 deg\nBack turns 180 deg\nPush forward to aim\nRelease to teleport"
+        },
+        {
+          "name": "A button Label",
+          "text": "A button"
+        },
+        {
+          "name": "Jump",
+          "text": "Jump"
+        },
+        {
+          "name": "A1 Label",
+          "text": "A1 lava trial only"
+        },
+        {
+          "name": "Leap and Glide",
+          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+        },
+        {
+          "name": "Grip button Label",
+          "text": "Grip button"
+        },
+        {
+          "name": "Cancel Teleport",
+          "text": "Cancel while aiming"
+        },
+        {
+          "name": "Scene heading",
+          "text": "ARCHERY TRIAL"
+        },
+        {
+          "name": "Scene instructions",
+          "text": "RESTORE 15 LOST WORDS\nVR  Grip / Other hand pulls\nPC  Hold + release left click\nR / B  Retry at the dais"
+        }
+      ],
+      "images": [
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        },
+        {
+          "name": "Left Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Right Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        }
+      ]
+    },
+    "hidden": true,
+    "sceneHint": "RESTORE 15 LOST WORDS\nVR  Grip / Other hand pulls\nPC  Hold + release left click\nR / B  Retry at the dais",
+    "originalsPreserved": 1
+  },
+  {
+    "scene": "05",
+    "content": {
+      "text": [
+        {
+          "name": "Title",
+          "text": "Controls"
+        },
+        {
+          "name": "Left X Button",
+          "text": "X"
+        },
+        {
+          "name": "Left Y Button",
+          "text": "Y"
+        },
+        {
+          "name": "Right A Button",
+          "text": "A"
+        },
+        {
+          "name": "Right B Button",
+          "text": "B"
+        },
+        {
+          "name": "Move Label",
+          "text": "Left stick"
+        },
+        {
+          "name": "Move",
+          "text": "Walk where\nyou look"
+        },
+        {
+          "name": "Right stick Label",
+          "text": "Right stick"
+        },
+        {
+          "name": "Turn and Teleport",
+          "text": "Left/right turns 45 deg\nBack turns 180 deg\nPush forward to aim\nRelease to teleport"
+        },
+        {
+          "name": "A button Label",
+          "text": "A button"
+        },
+        {
+          "name": "Jump",
+          "text": "Jump"
+        },
+        {
+          "name": "A1 Label",
+          "text": "A1 lava trial only"
+        },
+        {
+          "name": "Leap and Glide",
+          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+        },
+        {
+          "name": "Grip button Label",
+          "text": "Grip button"
+        },
+        {
+          "name": "Cancel Teleport",
+          "text": "Cancel while aiming"
+        }
+      ],
+      "images": [
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        },
+        {
+          "name": "Left Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Right Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        }
+      ]
+    },
+    "hidden": true,
+    "sceneHint": "",
+    "originalsPreserved": 1
+  },
+  {
+    "scene": "Boss",
+    "content": {
+      "text": [
+        {
+          "name": "Title",
+          "text": "Controls"
+        },
+        {
+          "name": "Left X Button",
+          "text": "X"
+        },
+        {
+          "name": "Left Y Button",
+          "text": "Y"
+        },
+        {
+          "name": "Right A Button",
+          "text": "A"
+        },
+        {
+          "name": "Right B Button",
+          "text": "B"
+        },
+        {
+          "name": "Move Label",
+          "text": "Left stick"
+        },
+        {
+          "name": "Move",
+          "text": "Walk where\nyou look"
+        },
+        {
+          "name": "Right stick Label",
+          "text": "Right stick"
+        },
+        {
+          "name": "Turn and Teleport",
+          "text": "Left/right turns 45 deg\nBack turns 180 deg\nPush forward to aim\nRelease to teleport"
+        },
+        {
+          "name": "A button Label",
+          "text": "A button"
+        },
+        {
+          "name": "Jump",
+          "text": "Jump"
+        },
+        {
+          "name": "A1 Label",
+          "text": "A1 lava trial only"
+        },
+        {
+          "name": "Leap and Glide",
+          "text": "Hop in place to leap\nSpread your arms to glide\nThumbstick move is off in A1"
+        },
+        {
+          "name": "Grip button Label",
+          "text": "Grip button"
+        },
+        {
+          "name": "Cancel Teleport",
+          "text": "Cancel while aiming"
+        }
+      ],
+      "images": [
+        {
+          "name": "Notebook Paper",
+          "texture": "793796b876b374728b7c8bcced558c84"
+        },
+        {
+          "name": "Left Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        },
+        {
+          "name": "Right Controller",
+          "texture": "1de0e970fd6524223b653fdb6a1795d0"
+        }
+      ]
+    },
+    "hidden": true,
+    "sceneHint": "",
+    "originalsPreserved": 1
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "path": "Assets/BabelBlockout/Scripts/LavaMovingPlatform.cs.meta",
+    "sha256": "b02ab11dbb4e7411b6530beccd4d60162f04fb67de1989abb7a5ff920776f552",
+    "mtime": "2026-11-15T02:27:18.472677"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/LavaTrialGoal.cs.meta",
+    "sha256": "183a1ee90b26764508f0bc75407a5fe1fa0e85c469004b57e5c88cf51eb4ccd7",
+    "mtime": "2026-11-15T02:31:28.607027"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/MuseumSceneLighting.cs",
+    "sha256": "f6c3fb1ab766da4124ba834ad959f44723653c690b79bbd9ace56b326d1d281f",
+    "mtime": "2026-10-29T02:49:24.152297"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/LavaMovingPlatform.cs",
+    "sha256": "2de3974c0c9a7093320df94dd5ee0423a59cb7bd75686f5c7a68c224405565ca",
+    "mtime": "2026-11-15T02:29:52.068251"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PaintingScenePortal.cs",
+    "sha256": "c1a5f8d41d79701742759cef1c35eaf74a29f0f3f9ac1a47d5b742d2c3d26dbe",
+    "mtime": "2026-10-30T23:16:10.931833"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/LavaTrialFlight.cs",
+    "sha256": "b67397de3909785c2e32f39defd7cabafd67c1514e0f0d88945bcd868a549d83",
+    "mtime": "2026-11-15T02:37:12.268564"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PaintingPortalSuction.cs.meta",
+    "sha256": "95f70a6231eafe9779bf4c09dea1c4dc5beb470be4cc0aea7198881badec3487",
+    "mtime": "2026-10-31T00:02:17.674353"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/LavaTrialGoal.cs",
+    "sha256": "bcfb848d79cfae08fae7428ebd1f684628f3640f12401a2f76bd2b632b69fbb6",
+    "mtime": "2026-11-15T02:27:37.303346"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PaintingPortalEffects.cs",
+    "sha256": "922eb41a07d867d22a617124e3bf41d53f6250737e3f3cbe040422866b15660c",
+    "mtime": "2026-10-31T00:01:19.462719"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/TrialDoorPortal.cs",
+    "sha256": "bf70b2a456686ac26393b83a5eb046e83a2b4daa11c9c0236875911575f39f81",
+    "mtime": "2026-11-15T02:27:37.256713"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/TrialDoorPortal.cs.meta",
+    "sha256": "37041c1a2818fda6780c1bdf615e1a563220dc69b22153ded5e42bf7c920aa89",
+    "mtime": "2026-11-02T22:54:09.426911"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/EditorSimulatorWalking.cs.meta",
+    "sha256": "3694bfeae56a8faec1fa7a1a2eedf66b3ea2950b208c8213b43f7d22820d0ab5",
+    "mtime": "2026-11-01T01:01:09.868518"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/MuseumFlythrough.cs",
+    "sha256": "fd1dd16837f10204d349a59964ffe31329faf7b5e7161138cdea8ec4d73c894f",
+    "mtime": "2026-10-29T04:44:19.687904"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/MuseumSceneLighting.cs.meta",
+    "sha256": "7e07ca26dc92e498c4c9d77e55e9968398dc6e91cbd920705027443c7398221d",
+    "mtime": "2026-10-29T02:49:25.541702"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PaintingScenePortal.cs.meta",
+    "sha256": "63c6061a752900d96b761b90335952ed020c6a182050eeba9f401057ba2fe25a",
+    "mtime": "2026-10-29T04:44:20.297589"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PaintingPortalEffects.cs.meta",
+    "sha256": "9feb62504e7c811f8883682913af13bd6a281b22182312cdc0e0b4d3c693f44a",
+    "mtime": "2026-10-30T23:16:32.890863"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PortalSceneTransition.cs.meta",
+    "sha256": "6f0320290c8b18b72f482ed890b959e3253ccc575fca5dcb80c1d0a95deb17c1",
+    "mtime": "2026-10-30T23:16:49.743717"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PortalArrivalPoint.cs",
+    "sha256": "1e1dbd8f4bd12097f83f15ce2a5daf87f1187ec4fa3f631a661645ffda7a2987",
+    "mtime": "2026-11-15T02:27:37.219030"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/LavaTrialFlight.cs.meta",
+    "sha256": "9e17e296595fc73356288d65378c924ce620958b83fae87aba21d9704402a37e",
+    "mtime": "2026-11-15T02:34:44.564405"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PortalSceneTransition.cs",
+    "sha256": "aed68a527eae3d9e1c9458d68ff288811ff2192e16892cff46396b83151e92e7",
+    "mtime": "2026-11-15T02:32:13.256417"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/TrialPortalSequence.cs",
+    "sha256": "f32e85f7a93e4c23f7614780389682a1cfea1a3f1c23ff27e29aa482664d9350",
+    "mtime": "2026-12-01T02:50:09.098402"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PaintingPortalSuction.cs",
+    "sha256": "6a61025423817642d8994f2839eabb7deebcf22d3788377972be2a0c10997387",
+    "mtime": "2026-10-31T00:05:52.494921"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/MuseumFlythrough.cs.meta",
+    "sha256": "9c2a30a254bdd27a36f221a75314c77fc27af2884a09425693ab0ccc79fc1945",
+    "mtime": "2026-10-29T02:47:04.274937"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/TrialProgress.cs.meta",
+    "sha256": "686da692ba757d37542d553d102f06075d4487e86fec3c55fb2d17cfa3142b38",
+    "mtime": "2026-11-15T02:31:28.607027"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/EditorSimulatorWalking.cs",
+    "sha256": "8f45ec60fca7468bdec6d9acb09b5245a739b48564d517c7b7a4e1ada834ee00",
+    "mtime": "2026-11-01T01:04:04.701960"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/TrialProgress.cs",
+    "sha256": "e47dd292fb7665cef57b371dfff0138316e44f98770bd5d40604c6dd80c40c61",
+    "mtime": "2026-12-01T02:50:09.079209"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/TrialPortalSequence.cs.meta",
+    "sha256": "a3aaf81210557262851ed332c2b2b7ccb2bf722b47cf1adc02887aa9ae5fb8fe",
+    "mtime": "2026-11-02T22:54:09.426911"
+  },
+  {
+    "path": "Assets/BabelBlockout/Scripts/PortalArrivalPoint.cs.meta",
+    "sha256": "04761407588e26dc3f120121c95ecc44edfa64571543d06134251c93e80f6f62",
+    "mtime": "2026-10-31T01:01:24.117481"
+  },
+  {
+    "path": "Assets/Scenes/01_Museum_Blockout.unity",
+    "sha256": "1ade26bc8a24b07d64bbf7c5136cebfd17e7939eb1ce7dfada4f617b235259f5",
+    "mtime": "2026-11-15T03:36:01.346949"
+  },
+  {
+    "path": "Assets/Scenes/01_Museum_Blockout.unity.meta",
+    "sha256": "89cbd9df8e4daec398c845263124290a5767410eaa861691de8eee8d1d932a1a",
+    "mtime": "2026-10-29T02:48:40.598660"
+  },
+  {
+    "path": "Assets/Scenes/02_Village_Blockout.unity",
+    "sha256": "52b576d795a0cc93d0fc8e0713b597d37c59386357d1f13a145f265220f56ec0",
+    "mtime": "2026-12-01T03:05:52.795311"
+  },
+  {
+    "path": "Assets/Scenes/02_Village_Blockout.unity.meta",
+    "sha256": "f32569843a8ab876a959dc26944ef193dafa6fb0660ed3679b42eee5ce7ac872",
+    "mtime": "2026-10-29T04:17:41.606751"
+  },
+  {
+    "path": "Assets/Scenes/03_LavaPillar_Blockout.unity",
+    "sha256": "3d564b735b9b153c2768c4a1901aa37d5a6fc6ba1be203b72936e757a86e53da",
+    "mtime": "2026-11-15T03:08:23.910831"
+  },
+  {
+    "path": "Assets/Scenes/03_LavaPillar_Blockout.unity.meta",
+    "sha256": "c87e73bfa90fbabbc14283fabfcb4caba7adc633e07ccaddf83d95f34345d0aa",
+    "mtime": "2026-11-03T00:49:45.740019"
+  },
+  {
+    "path": "Assets/Scenes/04_Archery_Trial.unity",
+    "sha256": "56ac8c98d7edecc41af48446b4dd53506148d0908860cc6529287570d84871fb",
+    "mtime": "2026-12-01T03:09:52.453295"
+  },
+  {
+    "path": "Assets/Scenes/04_Archery_Trial.unity.meta",
+    "sha256": "68a84cb2783360d56c3053fb135d73db7fcc7396922d13787b7dad50118fc57a",
+    "mtime": "2026-12-01T02:34:26.185260"
+  },
+  {
+    "path": "Assets/Settings/Build Profiles/Quest 3 - Museum and Gardens.asset",
+    "sha256": "60f003f6bd034883826b5ff451268b488b55dbf8189efc85b0a96b4c5bc522d4",
+    "mtime": "2026-12-01T03:01:50.983954"
+  },
+  {
+    "path": "Assets/Settings/Build Profiles/Quest 3 - Museum and Gardens.asset.meta",
+    "sha256": "9ffa535a32c5b52cc364347664cc633f141921bdb8a7ff7af3b8cf29fbc704fc",
+    "mtime": "2026-10-29T20:52:21.689032"
+  },
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "sha256": "e4f13e0b0e5a1f4685f1af5ffdb21684792b81435dcef09f00e367608cc71b9b",
+    "mtime": "2026-11-15T02:25:37.674473"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryTrialController.cs.meta",
+    "sha256": "6330c74281a9b082675d87c4b571de9e82d68edea2cc32f82ba02f131a722c6b",
+    "mtime": "2026-12-01T02:32:04.353853"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryArrow.cs",
+    "sha256": "eb366f5a50c5c2b5ef8401af8a0a6e1684c9e044f8058117ac73d844b3e5bc37",
+    "mtime": "2026-12-01T02:50:45.821709"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryTarget.cs.meta",
+    "sha256": "2f9069d8db0cceb16cc0f410c7239328a454096b5c47cf43eb7c2f04f8c0f303",
+    "mtime": "2026-12-01T02:32:04.353853"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryArrow.cs.meta",
+    "sha256": "f92ee3c18c0806fb09ed83a379fe71be1b8bf7016e60cf8203b0b93b53144912",
+    "mtime": "2026-12-01T02:32:04.353853"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryCourtyardReward.cs.meta",
+    "sha256": "cd2ea5bacccac29f6747191dbbb7b9a8c8fb8227430961747ff77fe5ee58a43d",
+    "mtime": "2026-12-01T02:54:54.112202"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryBow.cs",
+    "sha256": "cca77c896476d50e476ff4e517e81c21a954558b1c31eeca870780e37d3e4ab2",
+    "mtime": "2026-12-01T02:50:20.501252"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryTarget.cs",
+    "sha256": "8f9b9604606cfe58684d1de2afae364c4b00b724f782f07aefef84034d025a38",
+    "mtime": "2026-12-01T02:51:00.777643"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryNpcWordReveal.cs.meta",
+    "sha256": "8d7e1d6e0bee10d4bc08c79de2d8b36b781450fc19ede86718df8aa8b75a7f10",
+    "mtime": "2026-12-01T03:05:25.135060"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryNpcWordReveal.cs",
+    "sha256": "c97f2bc5a9a4c87dad1ae6f918508b985f4cd334151f3408e8cef2ab15ab0421",
+    "mtime": "2026-12-01T03:04:54.543374"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryCourtyardReward.cs",
+    "sha256": "c42e3378dd4d8cee857f9a711e56331389223e5219e5edc9b17d45f9156171c7",
+    "mtime": "2026-12-01T02:54:01.405649"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryTrialController.cs",
+    "sha256": "89c408962797497a3802f55e0dca1b5638118e29e43b5f8e962d2120f45ebdb2",
+    "mtime": "2026-12-01T02:50:03.953598"
+  },
+  {
+    "path": "Assets/ArcheryTrial/Scripts/ArcheryBow.cs.meta",
+    "sha256": "0c9b0a174ee0c98722e3697068d1bde031b48ae9623bb4afb59d63de27ce0b44",
+    "mtime": "2026-12-01T02:32:04.353853"
+  }
+]

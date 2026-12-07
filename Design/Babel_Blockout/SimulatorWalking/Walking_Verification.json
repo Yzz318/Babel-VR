@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "reproducedOriginalPenetration": true,
+  "originalEyeInsideStairs": "(0.000, 1.670, 11.163)",
+  "crossedArrivalCurb": true,
+  "streetEye": "(-0.094, 1.740, -18.129)",
+  "correctedEyeAtWall": "(0.000, 9.125, 30.730)",
+  "minimumEyeClearanceOverStairs": 1.6499995,
+  "wallDrift": 0.0,
+  "trackedDrift": 0.0,
+  "framesAdvanced": 9955,
+  "hardwareTested": false
+}

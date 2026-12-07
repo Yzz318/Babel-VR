@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "source": "Isolated Editor progress fixture; reward pickup tested separately",
+  "before": "... /// ... ||| ...",
+  "after": "... YOU ... RESTORED ... VOICE ...\n... THE TOWER ... REMEMBERS ...",
+  "guidePosition": "(-18.44, 0.03, 2.20)",
+  "bubbleVisible": true
+}

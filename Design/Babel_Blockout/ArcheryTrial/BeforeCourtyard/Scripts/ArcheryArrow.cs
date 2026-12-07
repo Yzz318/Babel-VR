@@ -1,0 +1,106 @@
+using UnityEngine;
+
+namespace ArcheryTrial
+{
+    [DisallowMultipleComponent]
+    public sealed class ArcheryArrow : MonoBehaviour
+    {
+        private const float TipRadius = 0.014f;
+        private const float EmbedDepth = 0.045f;
+        private const float FlightTimeout = 8f;
+
+        private ArcheryTrialController controller;
+        private int runGeneration;
+        private int collisionMask;
+        private Vector3 velocity;
+        private float flightTime;
+
+        public bool IsInFlight { get; private set; }
+
+        internal void Launch(ArcheryTrialController owner, int generation, Vector3 initialVelocity,
+            LayerMask mask, Material material)
+        {
+            controller = owner;
+            runGeneration = generation;
+            collisionMask = mask;
+            velocity = initialVelocity;
+            transform.rotation = Quaternion.LookRotation(velocity);
+            IsInFlight = true;
+
+            AddVisual(PrimitiveType.Cylinder, "Shaft", new Vector3(0f, 0f, -0.32f),
+                Quaternion.Euler(90f, 0f, 0f), new Vector3(0.017f, 0.29f, 0.017f), material);
+            AddVisual(PrimitiveType.Sphere, "Tip", new Vector3(0f, 0f, -0.025f),
+                Quaternion.identity, new Vector3(0.028f, 0.028f, 0.05f), material);
+            AddVisual(PrimitiveType.Cube, "Fletching", new Vector3(0f, 0f, -0.56f),
+                Quaternion.identity, new Vector3(0.006f, 0.062f, 0.10f), material);
+        }
+
+        internal void Remove()
+        {
+            IsInFlight = false;
+            if (gameObject.activeInHierarchy)
+                gameObject.SetActive(false);
+            Destroy(gameObject);
+        }
+
+        private void FixedUpdate()
+        {
+            if (!IsInFlight)
+                return;
+
+            float step = Time.fixedDeltaTime;
+            Vector3 gravity = Physics.gravity;
+            Vector3 stepOffset = velocity * step + gravity * (0.5f * step * step);
+            float distance = stepOffset.magnitude;
+            if (distance > 0f)
+            {
+                Vector3 direction = stepOffset / distance;
+                if (Physics.SphereCast(transform.position, TipRadius, direction, out RaycastHit hit,
+                        distance, collisionMask, QueryTriggerInteraction.Ignore))
+                {
+                    Stick(hit, direction);
+                    return;
+                }
+
+                transform.SetPositionAndRotation(transform.position + stepOffset,
+                    Quaternion.LookRotation(direction));
+            }
+
+            velocity += gravity * step;
+            flightTime += step;
+            if (flightTime >= FlightTimeout)
+                Remove();
+        }
+
+        private void Stick(RaycastHit hit, Vector3 direction)
+        {
+            IsInFlight = false;
+            transform.SetPositionAndRotation(hit.point + direction * EmbedDepth, Quaternion.LookRotation(direction));
+
+            ArcheryTarget target = hit.collider.GetComponentInParent<ArcheryTarget>();
+            Transform door = controller.door;
+            if (target)
+                transform.SetParent(target.transform, true);
+            else if (door && hit.collider.transform.IsChildOf(door))
+                transform.SetParent(door, true);
+
+            controller.RegisterImpact(runGeneration, target, hit.point, direction);
+        }
+
+        private void AddVisual(PrimitiveType shape, string partName, Vector3 localPosition,
+            Quaternion localRotation, Vector3 localScale, Material material)
+        {
+            GameObject part = GameObject.CreatePrimitive(shape);
+            part.name = partName;
+            part.transform.SetParent(transform, false);
+            part.transform.SetLocalPositionAndRotation(localPosition, localRotation);
+            part.transform.localScale = localScale;
+
+            Collider partCollider = part.GetComponent<Collider>();
+            partCollider.enabled = false;
+            Destroy(partCollider);
+            if (material)
+                part.GetComponent<Renderer>().sharedMaterial = material;
+        }
+    }
+}

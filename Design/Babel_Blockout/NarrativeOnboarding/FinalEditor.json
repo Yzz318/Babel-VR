@@ -1,0 +1,52 @@
+{
+  "console": {
+    "entries": [],
+    "cursor": 102276,
+    "session": "5b7fd7147d964f6b9f7bce9582972d29",
+    "returned": 0,
+    "dropped": false,
+    "reset": false,
+    "counts": {
+      "error": 1665,
+      "warn": 90,
+      "log": 245
+    },
+    "groundTruth": {
+      "sampledUtc": "2026-11-30T20:06:47.610865Z",
+      "ageMs": 216,
+      "compilationFailed": false,
+      "compiling": false,
+      "consoleErrors": 0,
+      "consoleWarnings": 2,
+      "consoleLogs": 10,
+      "seeded": true
+    }
+  },
+  "editor": {
+    "status": "ready",
+    "compiling": false,
+    "domainReloadInProgress": false,
+    "playMode": "stopped",
+    "runInBackground": true,
+    "lastHeartbeat": "2026-11-30T20:06:49.011428Z",
+    "projectPath": "/Users/sven/unity project/f",
+    "unityVersion": "6000.6.7f1",
+    "role": "main",
+    "instanceName": "Main Editor"
+  },
+  "scenes": {
+    "count": 1,
+    "scenes": [
+      {
+        "name": "01_Museum_Blockout",
+        "path": "Assets/Scenes/01_Museum_Blockout.unity",
+        "isLoaded": true,
+        "isDirty": false,
+        "isActive": true,
+        "rootCount": 2
+      }
+    ]
+  },
+  "saved": true,
+  "passed": true
+}

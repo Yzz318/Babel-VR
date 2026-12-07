@@ -1,0 +1,10 @@
+[
+  {
+    "path": "Assets/Scenes/01_Museum_Blockout.unity",
+    "enabled": true
+  },
+  {
+    "path": "Assets/Scenes/02_Village_Blockout.unity",
+    "enabled": true
+  }
+]
