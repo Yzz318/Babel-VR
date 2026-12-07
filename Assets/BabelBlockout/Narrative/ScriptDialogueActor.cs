@@ -31,7 +31,7 @@ namespace BabelBlockout.Narrative
             ScriptSpeaker.Museum=>"museum",ScriptSpeaker.Arrival=>"arrival",
             ScriptSpeaker.OldFly=>TrialProgress.WorldReunited?"farewell":TrialProgress.HasPoolFragment?"oldEnglish":"oldUnknown",
             ScriptSpeaker.Short=>TrialProgress.HasA1Fragment?"shortEnglish":"shortUnknown",
-            ScriptSpeaker.Tall=>TrialProgress.HasA3Fragment?"tallEnglish":"tallUnknown",
+            ScriptSpeaker.Tall=>!TrialProgress.HasA3Fragment?"tallUnknown":TrialProgress.HasGodNotes?"tallEnglish":"receiveNotes",
             _=>"god"
         };
         void Awake(){if(role==ScriptSpeaker.Museum)museum=this;}
@@ -44,10 +44,22 @@ namespace BabelBlockout.Narrative
         void Start()
         {
             if(role==ScriptSpeaker.God&&TrialProgress.HasBossFragment&&!TrialProgress.WorldReunited)BeginGod();
+            if(role==ScriptSpeaker.Tall&&TrialProgress.HasA3Fragment)StandAtTower();
             if(role==ScriptSpeaker.OldFly&&poolPickup!=null){
                 bool pending=TrialProgress.DialogueSeen("script:oldUnknown:done")&&!TrialProgress.HasPoolFragment;
                 if(pending)GuideToPool();else SetPoolPickup(false);
             }
+        }
+        // After A3 the tall fly waits beside the Boss portal, so the notes are handed over on the way in.
+        void StandAtTower()
+        {
+            TrialDoorPortal tower=null;
+            foreach(var portal in FindObjectsByType<TrialDoorPortal>())if(portal.requiredGate==NarrativeGate.Tower){tower=portal;break;}
+            if(tower==null)return;
+            var stand=tower.transform.TransformPoint(new Vector3(1.6f,0,-3f));
+            if(Physics.Raycast(stand+Vector3.up*6,Vector3.down,out var hit,30,~0,QueryTriggerInteraction.Ignore))stand.y=hit.point.y+.06f;
+            var face=-tower.transform.forward;face.y=0;
+            transform.SetPositionAndRotation(stand,Quaternion.LookRotation(face));
         }
         void OnEnable(){presenter.ScriptCompleted+=Completed;TrialProgress.FragmentCollected+=FragmentCollected;}
         void OnDisable(){presenter.ScriptCompleted-=Completed;TrialProgress.FragmentCollected-=FragmentCollected;}
@@ -70,8 +82,8 @@ namespace BabelBlockout.Narrative
             if(role==ScriptSpeaker.OldFly&&TrialProgress.TowerFragmentsRestored&&TrialProgress.DialogueSeen("script:oldEnglish:done"))TrialProgress.RevealTruth();
             bool near=role==ScriptSpeaker.Arrival||Vector3.Distance(viewer.position,trigger!=null?trigger.position:transform.position)<triggerDistance;
             string section=SelectedSection;
-            bool oneShot=role==ScriptSpeaker.Museum||role==ScriptSpeaker.Arrival;
-            if(near&&!presenter.ScriptRunning&&(!inRange||lastSection!=section)&&(!oneShot||!TrialProgress.DialogueSeen("script:"+section+":done")))Replay();
+            // Each section plays by itself once; afterwards it only replays from the paper tab.
+            if(near&&!presenter.ScriptRunning&&(!inRange||lastSection!=section)&&!TrialProgress.DialogueSeen("script:"+section+":done"))Replay();
             inRange=near;
         }
         public void Replay()
@@ -79,6 +91,8 @@ namespace BabelBlockout.Narrative
             if(PortalSceneTransition.IsActive||giving)return;
             if(role==ScriptSpeaker.God)return;
             lastSection=SelectedSection;presenter.BeginScript(book,lastSection);
+            // The notes are in hand as soon as the tall fly holds them out; walking off mid-page cannot lose them.
+            if(lastSection=="receiveNotes")TrialProgress.ReceiveGodNotes();
         }
         public void ReplayAtTower()
         {
@@ -108,9 +122,6 @@ namespace BabelBlockout.Narrative
             }
             else if(section=="oldEnglish"){
                 if(TrialProgress.TowerFragmentsRestored)TrialProgress.RevealTruth();
-            }
-            else if(section=="tallEnglish" && role==ScriptSpeaker.Tall && TrialProgress.HasA3Fragment){
-                presenter.BeginScript(book,"receiveNotes");
             }
             else if(section=="receiveNotes" && role==ScriptSpeaker.Tall){
                 TrialProgress.ReceiveGodNotes();

@@ -40,7 +40,7 @@ namespace BabelBlockout.Narrative
         void ShowScriptPage()
         {
             RawText=scriptPages[ScriptPage];CurrentLine="script:"+ScriptSection+":"+ScriptPage;
-            subtitle.text=scriptBook.Display(RawText);readingSeconds=Mathf.Clamp(RawText.Length/10f,3.5f,25f);
+            subtitle.text=scriptBook.Display(RawText);readingSeconds=ShowingNotes?12f:Mathf.Clamp(RawText.Length/10f,3.5f,25f);
             if(actor!=null)actor.SetGesture(NpcGesture.Speak);
         }
         void FinishScript()
@@ -109,11 +109,11 @@ namespace BabelBlockout.Narrative
             var away=bubble.transform.position-viewer.position;away.y=0;if(away.sqrMagnitude>.001f)bubble.transform.rotation=Quaternion.LookRotation(away);
             if(nextButton!=null)nextButton.SetActive(!triggerPaging&&(ReadingTruth||(ScriptMode&&ScriptRunning)));
             if(skipButton!=null)skipButton.SetActive(!triggerPaging&&(ReadingTruth||(ScriptMode&&ScriptRunning)));
-            if(replayButton!=null)replayButton.SetActive(!ScriptRunning&&!ReadingTruth);
-            controls.text=ShowingNotes?"TRIGGER  |  turn the page":triggerPaging?(ScriptRunning||ReadingTruth?"TRIGGER  |  next sentence, or wait":"REPLAY STORY  |  select the paper tab"):
-                ScriptMode?(ScriptRunning?"NEXT / SKIP STORY  |  select a paper tab":"REPLAY STORY  |  select the paper tab"):ReadingTruth?"NEXT / SKIP STORY  |  select a paper tab":"REPLAY / HINT  |  select the paper tab";
+            if(replayButton!=null)replayButton.SetActive(false); // Replay prompt removed from the bubble.
+            controls.text=ShowingNotes?"TRIGGER  |  turn the page":triggerPaging?(ScriptRunning||ReadingTruth?"TRIGGER  |  next sentence, or wait":""):
+                ScriptMode?(ScriptRunning?"NEXT / SKIP STORY  |  select a paper tab":""):ReadingTruth?"NEXT / SKIP STORY  |  select a paper tab":"";
             if((!ScriptMode&&!Application.isFocused)||Time.timeScale<=0)return;
-            if(!ShowingNotes&&readingSeconds>0){readingSeconds-=Time.deltaTime;if(readingSeconds<=0)Next();}
+            if(readingSeconds>0){readingSeconds-=Time.deltaTime;if(readingSeconds<=0)Next();}
         }
     }
 }
